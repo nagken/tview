@@ -1,0 +1,5 @@
+{
+  "symbols": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AMD", "SPY", "QQQ"],
+  "period": "5y",
+  "interval": "1d"
+}

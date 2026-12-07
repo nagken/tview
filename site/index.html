@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tview — Trading Desk</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+:root {
+  --bg: #0e1117; --panel: #161b22; --panel2: #1c2330; --border: #2a3140;
+  --text: #d7dde6; --muted: #8b93a1; --accent: #26a69a; --red: #ef5350;
+  --green: #00e676; --blue: #42a5f5; --amber: #ffb74d;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 14px/1.45 "Segoe UI", system-ui, sans-serif; }
+header { display: flex; align-items: baseline; gap: 14px; padding: 14px 22px;
+  border-bottom: 1px solid var(--border); background: var(--panel); }
+header h1 { margin: 0; font-size: 19px; letter-spacing: .4px; }
+header .sub { color: var(--muted); font-size: 12px; }
+.layout { display: grid; grid-template-columns: 260px 1fr; min-height: calc(100vh - 54px); }
+aside { background: var(--panel); border-right: 1px solid var(--border); padding: 16px; }
+aside h3 { margin: 18px 0 8px; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1px; color: var(--muted); }
+aside h3:first-child { margin-top: 0; }
+label { display: block; font-size: 12px; color: var(--muted); margin: 8px 0 3px; }
+select, input { width: 100%; padding: 7px 9px; background: var(--panel2);
+  color: var(--text); border: 1px solid var(--border); border-radius: 6px; font-size: 13px; }
+select:focus, input:focus { outline: 1px solid var(--accent); }
+main { padding: 18px 22px; overflow-x: hidden; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr));
+  gap: 10px; margin-bottom: 16px; }
+.stat { background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+  padding: 10px 12px; }
+.stat .k { font-size: 11px; color: var(--muted); }
+.stat .v { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.stat .v.pos { color: var(--green); } .stat .v.neg { color: var(--red); }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+  margin-bottom: 16px; overflow: hidden; }
+.card h2 { margin: 0; padding: 10px 14px; font-size: 13px; color: var(--muted);
+  border-bottom: 1px solid var(--border); font-weight: 600; }
+table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+th, td { padding: 7px 10px; text-align: right; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; position: sticky; top: 0; background: var(--panel); }
+td:nth-child(-n+2), th:nth-child(-n+2) { text-align: left; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: var(--panel2); }
+tbody tr.sel { background: #24415c; }
+.pos { color: var(--green); } .neg { color: var(--red); }
+#tradeDetail { padding: 12px 14px; color: var(--text); font-size: 13px;
+  border-top: 1px solid var(--border); display: none; background: var(--panel2); }
+#tradeDetail b { color: var(--accent); }
+.tableWrap { max-height: 360px; overflow-y: auto; }
+.note { color: var(--muted); font-size: 12px; margin-top: 14px; }
+#status { padding: 30px; text-align: center; color: var(--muted); }
+@media (max-width: 860px) { .layout { grid-template-columns: 1fr; }
+  aside { border-right: none; border-bottom: 1px solid var(--border); } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tview</h1>
+  <span class="sub">local quant desk &middot; static &middot; no subscriptions</span>
+  <span class="sub" id="updated" style="margin-left:auto"></span>
+</header>
+<div class="layout">
+  <aside>
+    <h3>Market</h3>
+    <label>Symbol</label>
+    <select id="symbol"></select>
+    <h3>Strategy</h3>
+    <label>Model</label>
+    <select id="strategy"></select>
+    <div id="params"></div>
+    <h3>Costs</h3>
+    <label>Initial cash $</label>
+    <input id="cash" type="number" value="10000" step="1000">
+    <label>Commission %</label>
+    <input id="commission" type="number" value="0.10" step="0.01">
+    <label>Slippage %</label>
+    <input id="slippage" type="number" value="0.05" step="0.01">
+    <p class="note">Signals fill at the <em>next bar's open</em>. All P&amp;L is net of
+      commission + slippage. Data refreshes via GitHub Actions on each trading day.</p>
+  </aside>
+  <main>
+    <div id="status">Loading data…</div>
+    <div id="desk" style="display:none">
+      <div class="stats" id="stats"></div>
+      <div class="card"><h2 id="chartTitle">Price</h2><div id="priceChart"></div></div>
+      <div class="card"><h2>Equity curve (net of fees)</h2><div id="equityChart"></div></div>
+      <div class="card">
+        <h2 id="tradesTitle">Trade log</h2>
+        <div class="tableWrap"><table id="trades"><thead></thead><tbody></tbody></table></div>
+        <div id="tradeDetail"></div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
