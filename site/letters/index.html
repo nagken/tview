@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ES Letter Desk — Daily SPX/ES Plan Dashboard</title>
+<meta name="description" content="Daily dashboard built from Kishore's forwarded Adam Mancini SPX/ES Trade Companion letters: levels, markers, scenarios, setups.">
+<style>
+:root{--bg:#0b0e13;--panel:#12161f;--panel2:#171c28;--line:#232a3a;--text:#dbe2ee;--muted:#8b96ab;--green:#26a69a;--lime:#00e676;--red:#ef5350;--amber:#ffb74d;--blue:#42a5f5;--violet:#ab7df8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1100px 500px at 80% -10%,#16233d 0,var(--bg) 55%);color:var(--text);font:14px/1.5 -apple-system,"Segoe UI",system-ui,sans-serif}
+a{color:var(--blue)}header{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:rgba(11,14,19,.88);border-bottom:1px solid var(--line);padding:12px 20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.4px;font-size:18px}.logo span{color:var(--green)}
+.badge{padding:3px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.8px}
+.bear{background:rgba(239,83,80,.16);color:#ff8a87;border:1px solid rgba(239,83,80,.5)}
+.bull{background:rgba(38,166,154,.16);color:#5eead4;border:1px solid rgba(38,166,154,.5)}
+select,input{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13px}
+button{background:var(--green);color:#04211d;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+button.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+main{max-width:1440px;margin:0 auto;padding:18px}
+h1{font-size:26px;margin:4px 0 2px;line-height:1.2}.sub{color:var(--muted);font-size:12.5px}
+.lean{margin:14px 0;padding:13px 16px;border-left:4px solid var(--amber);background:linear-gradient(90deg,rgba(255,183,77,.12),transparent);border-radius:0 10px 10px 0;font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:14px 0}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi .k{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.kpi .v{font-size:21px;font-weight:800;margin:2px 0;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:12px;color:var(--muted)}
+.red{color:#ff8a87}.green{color:#5eead4}.amber{color:var(--amber)}.blue{color:var(--blue)}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:14px}@media(max-width:980px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px}
+.card h2{margin:0;padding:11px 15px;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.card .body{padding:14px 15px}
+#ladder{width:100%;height:640px;display:block}
+.tv{height:520px}.tv iframe{width:100%;height:100%;border:0}
+.path{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.step{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-weight:700;font-variant-numeric:tabular-nums}
+.arrow{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.6px}
+.q{font-weight:800}.qA{color:var(--lime)}.qC{color:var(--amber)}
+.levels{display:grid;grid-template-columns:1fr 1fr;gap:0}.levels>div{max-height:420px;overflow:auto}
+.lvl{display:flex;justify-content:space-between;padding:5px 12px;border-bottom:1px solid #1a2030;font-variant-numeric:tabular-nums}
+.lvl.major{font-weight:800;background:rgba(66,165,245,.07)}
+.tag{font-size:10px;padding:1px 6px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.tag.major{color:var(--blue);border-color:var(--blue)}
+.dist{color:var(--muted);font-size:11.5px}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:16px}
+.tl div{position:relative;padding:7px 0}.tl div:before{content:"";position:absolute;left:-21px;top:13px;width:8px;height:8px;border-radius:50%;background:var(--green)}
+.tl b{color:#fff}.tl .t{color:var(--amber);font-weight:700;font-size:12px}
+ul{margin:6px 0;padding-left:18px}li{margin:6px 0}
+.flow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-weight:800}
+.flow .f{background:var(--panel2);border:1px solid var(--line);padding:9px 13px;border-radius:10px}
+footer{color:var(--muted);font-size:12px;padding:8px 2px 30px}
+textarea{width:100%;height:150px;background:#0d1119;color:#c9d6ea;border:1px solid var(--line);border-radius:10px;padding:10px;font:12px ui-monospace,monospace;display:none;margin-top:10px}
+</style></head><body>
+<header>
+ <div class="logo">ES<span>·</span>LETTER DESK</div>
+ <span id="bias" class="badge bear">—</span>
+ <span class="sub" id="feedStatus">Feed: Kishore's forwarded letters → inbox → this dashboard</span>
+ <span style="flex:1"></span>
+ <label class="sub">Letter <select id="picker"></select></label>
+ <label class="sub">ES price now <input id="refPrice" type="number" step="0.25" style="width:110px" placeholder="e.g. 7092"></label>
+ <a href="../" class="sub">← Trading desk</a>
+</header>
+<main>
+ <div class="sub" id="planLabel"></div>
+ <h1 id="title">Loading…</h1>
+ <div class="sub" id="source"></div>
+ <div class="lean" id="lean"></div>
+ <div class="kpis" id="kpis"></div>
+
+ <div class="grid">
+  <div>
+   <section class="card"><h2><span>Level ladder · markers &amp; zones</span><span>major = bold · hover a line</span></h2>
+    <svg id="ladder" role="img" aria-label="ES level ladder chart"></svg></section>
+   <section class="card"><h2><span>Live chart · TradingView ES1!</span><a href="https://www.tradingview.com/symbols/CME_MINI-ES1!/" target="_blank" rel="noopener">Open in TradingView ↗</a></h2>
+    <div class="tv" id="tv"></div></section>
+   <section class="card"><h2>Actionable setups</h2><div style="overflow:auto"><table id="setups"></table></div></section>
+  </div>
+  <div>
+   <section class="card"><h2>The read</h2><div class="body"><ul id="summary"></ul></div></section>
+   <section class="card"><h2>Scenario paths</h2><div class="body">
+     <div class="sub">BULL PATH — reclaim by reclaim</div><div class="path" id="bullPath"></div>
+     <div class="sub" style="margin-top:12px">BEAR PATH — support cascade</div><div class="path" id="bearPath"></div>
+     <p class="sub">No prediction: plan the zones, let price pick the path, react level to level.</p></div></section>
+   <section class="card"><h2>How we got here · setup timeline</h2><div class="body"><div class="tl" id="timeline"></div></div></section>
+   <section class="card"><h2>Method in one line</h2><div class="body">
+     <div class="flow"><span class="f">Elevator down</span><span class="arrow">→</span><span class="f">Failed Breakdown</span><span class="arrow">→</span><span class="f">Short squeeze</span><span class="arrow">→</span><span class="f">Back-test the shelf</span></div>
+     <ul id="notes"></ul></div></section>
+  </div>
+ </div>
+
+ <section class="card"><h2><span>All levels</span><span><button class="ghost" id="copyLevels">Copy levels</button>
+   <button id="pineBtn">Generate TradingView Pine Script</button></span></h2>
+  <div class="levels"><div><div class="lvl" style="color:var(--muted)"><b>RESISTANCE ↑</b><span>dist</span></div><div id="res"></div></div>
+  <div><div class="lvl" style="color:var(--muted)"><b>SUPPORT ↓</b><span>dist</span></div><div id="sup"></div></div></div>
+  <div class="body"><textarea id="pine" readonly></textarea></div>
+ </section>
+ <footer id="foot"></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);let DATA=null,cur=null;
+const tone={red:'#ef5350',green:'#26a69a',amber:'#ffb74d',blue:'#42a5f5',violet:'#ab7df8'};
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+async function boot(){
+ DATA=await (await fetch('data.json?ts='+Date.now())).json();
+ const letters=[...DATA.letters].sort((a,b)=>b.planDate.localeCompare(a.planDate));
+ $('picker').innerHTML=letters.map(l=>`<option value="${l.id}">${esc(l.planLabel)}</option>`).join('');
+ $('picker').onchange=()=>render(letters.find(l=>l.id===$('picker').value));
+ $('refPrice').oninput=()=>{drawLadder();drawLevels()};
+ render(letters[0]);
+ $('tv').innerHTML='<iframe title="TradingView ES chart" src="https://www.tradingview.com/widgetembed/?symbol=CME_MINI%3AES1!&interval=15&theme=dark&style=1&timezone=America%2FLos_Angeles&hide_top_toolbar=0&save_image=0" allowfullscreen></iframe>';
+}
+function ref(){const v=parseFloat($('refPrice').value);return isNaN(v)?cur.reference:v}
+function render(l){cur=l;
+ $('bias').textContent=l.bias;$('bias').className='badge '+(l.biasTone==='bull'?'bull':'bear');
+ $('planLabel').textContent=l.planLabel+' · Letter '+l.letterDate;
+ $('title').textContent=l.title;$('source').textContent=l.source;
+ $('lean').textContent=l.lean;
+ $('kpis').innerHTML=l.kpis.map(k=>`<div class="kpi"><div class="k">${esc(k.k)}</div><div class="v ${k.tone}">${esc(k.v)}</div><div class="s">${esc(k.s)}</div></div>`).join('');
+ $('summary').innerHTML=l.summary.map(s=>`<li>${esc(s)}</li>`).join('');
+ const path=a=>a.map((s,i)=>(i?'<span class="arrow">→</span>':'')+`<span class="step">${esc(s)}</span>`).join('');
+ $('bullPath').innerHTML=path(l.bullPath);$('bearPath').innerHTML=path(l.bearPath);
+ $('timeline').innerHTML=l.timeline.map(t=>`<div><span class="t">${esc(t.t)}</span><br><b>${esc(t.label)}</b><br><span class="sub">${esc(t.detail)}</span></div>`).join('');
+ $('notes').innerHTML=l.notes.map(s=>`<li>${esc(s)}</li>`).join('');
+ $('setups').innerHTML='<tr><th>Trigger</th><th>Type</th><th>Q</th><th>Entry protocol</th><th>Targets</th><th>Note</th></tr>'+
+  l.setups.map(s=>`<tr><td><b>${esc(s.trigger)}</b></td><td>${esc(s.type)}</td><td class="q ${s.quality.startsWith('A')?'qA':'qC'}">${esc(s.quality)}</td><td>${esc(s.protocol)}</td><td>${esc(s.targets)}</td><td class="sub">${esc(s.note)}</td></tr>`).join('');
+ $('foot').textContent='Built automatically from the letter forwarded by Kishore into Nag\'s inbox. Summary & levels only — not financial advice, and not the full letter. Archive: '+DATA.letters.length+' letter(s) · data updated '+DATA.updated+'.';
+ drawLadder();drawLevels();makePine();
+}
+function drawLevels(){
+ const r=ref(),row=x=>{const d=x.price-r;return `<div class="lvl ${x.major?'major':''}"><span>${esc(x.label)} ${x.major?'<span class="tag major">MAJOR</span>':''}</span><span class="dist">${d>=0?'+':''}${d.toFixed(0)} pts</span></div>`};
+ $('res').innerHTML=[...cur.resistances].sort((a,b)=>b.price-a.price).map(row).join('');
+ $('sup').innerHTML=[...cur.supports].sort((a,b)=>b.price-a.price).map(row).join('');
+}
+function drawLadder(){
+ const svg=$('ladder'),W=svg.clientWidth||800,H=640,padR=190,padL=54,padT=18,padB=26;
+ const all=[...cur.supports,...cur.resistances].map(x=>x.price);
+ const lo=Math.min(...all)-25,hi=Math.max(...all)+25,y=p=>padT+(hi-p)/(hi-lo)*(H-padT-padB);
+ let s='';
+ const zoneFill={bull:'rgba(38,166,154,.10)',warn:'rgba(255,183,77,.08)',hole:'rgba(171,125,248,.10)',deep:'rgba(66,165,245,.08)'};
+ for(const z of cur.zones){s+=`<rect x="${padL}" y="${y(Math.min(z.to,hi))}" width="${W-padL-padR}" height="${Math.max(2,y(Math.max(z.from,lo))-y(Math.min(z.to,hi)))}" fill="${zoneFill[z.tone]||'none'}"/>
+  <text x="${padL+8}" y="${y(Math.min(z.to,hi))+15}" fill="#8b96ab" font-size="10" letter-spacing="1.5">${esc(z.label)}</text>`}
+ for(let p=Math.ceil(lo/100)*100;p<hi;p+=100){s+=`<line x1="${padL}" x2="${W-padR}" y1="${y(p)}" y2="${y(p)}" stroke="#1c2333"/><text x="6" y="${y(p)+4}" fill="#8b96ab" font-size="11">${p}</text>`}
+ const line=(x,color)=>`<line x1="${padL}" x2="${W-padR}" y1="${y(x.price)}" y2="${y(x.price)}" stroke="${color}" stroke-width="${x.major?1.6:.7}" opacity="${x.major?.95:.45}"><title>${esc(x.label)}${x.major?' (major)':''}</title></line>`;
+ s+=cur.resistances.map(x=>line(x,'#ef5350')).join('')+cur.supports.map(x=>line(x,'#26a69a')).join('');
+ for(const m of cur.markers){const c=tone[m.tone]||'#fff';
+  s+=`<circle cx="${W-padR}" cy="${y(m.price)}" r="4" fill="${c}"/><line x1="${W-padR}" x2="${W-padR+10}" y1="${y(m.price)}" y2="${y(m.price)}" stroke="${c}"/>
+      <text x="${W-padR+14}" y="${y(m.price)+4}" fill="${c}" font-size="11.5" font-weight="700">${esc(m.label)}</text>`}
+ const r=ref();s+=`<line x1="${padL}" x2="${W-padR}" y1="${y(r)}" y2="${y(r)}" stroke="#fff" stroke-dasharray="6 4" stroke-width="1.4"/>
+  <text x="${padL+8}" y="${y(r)-6}" fill="#fff" font-size="11.5" font-weight="800">REF ${r} · ${esc($('refPrice').value?'your ES price':cur.referenceLabel)}</text>`;
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=s;
+}
+function makePine(){
+ const maj=[...cur.resistances.filter(x=>x.major).map(x=>['R '+x.label,x.price,'color.red']),
+            ...cur.supports.filter(x=>x.major).map(x=>['S '+x.label,x.price,'color.teal'])];
+ $('pine').value='//@version=5\nindicator("ES Letter Levels '+cur.planDate+'", overlay=true, max_lines_count=500)\n'+
+  maj.map((m,i)=>`plot(${m[1]}, "${m[0]}", ${m[2]}, 1, plot.style_linebr)`).join('\n')+
+  '\n// Paste into TradingView Pine Editor → Add to chart. Major levels only.';
+}
+$('pineBtn').onclick=()=>{const t=$('pine');t.style.display='block';t.select();navigator.clipboard&&navigator.clipboard.writeText(t.value);$('pineBtn').textContent='Pine Script copied ✓'};
+$('copyLevels').onclick=()=>{const txt='RESISTANCE: '+cur.resistances.map(x=>x.label+(x.major?' (major)':'')).join(', ')+'\nSUPPORT: '+cur.supports.map(x=>x.label+(x.major?' (major)':'')).join(', ');
+ navigator.clipboard&&navigator.clipboard.writeText(txt);$('copyLevels').textContent='Copied ✓'};
+addEventListener('resize',()=>cur&&drawLadder());
+boot().catch(e=>{$('title').textContent='Could not load data.json';console.error(e)});
+</script></body></html>
