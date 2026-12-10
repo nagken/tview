@@ -70,7 +70,7 @@ textarea{width:100%;height:150px;background:#0d1119;color:#c9d6ea;border:1px sol
   <div>
    <section class="card"><h2><span>Level ladder · markers &amp; zones</span><span>major = bold · hover a line</span></h2>
     <svg id="ladder" role="img" aria-label="ES level ladder chart"></svg></section>
-   <section class="card"><h2><span>Live chart · TradingView ES1!</span><a href="https://www.tradingview.com/symbols/CME_MINI-ES1!/" target="_blank" rel="noopener">Open in TradingView ↗</a></h2>
+   <section class="card"><h2><span>Live chart · TradingView SPX (ES proxy)</span><a href="https://www.tradingview.com/symbols/FOREXCOM-SPXUSD/" target="_blank" rel="noopener">Open in TradingView ↗</a></h2>
     <div class="tv" id="tv"></div></section>
    <section class="card"><h2>Actionable setups</h2><div style="overflow:auto"><table id="setups"></table></div></section>
   </div>
@@ -106,7 +106,7 @@ async function boot(){
  $('picker').onchange=()=>render(letters.find(l=>l.id===$('picker').value));
  $('refPrice').oninput=()=>{drawLadder();drawLevels()};
  render(letters[0]);
- $('tv').innerHTML='<iframe title="TradingView ES chart" src="https://www.tradingview.com/widgetembed/?symbol=CME_MINI%3AES1!&interval=15&theme=dark&style=1&timezone=America%2FLos_Angeles&hide_top_toolbar=0&save_image=0" allowfullscreen></iframe>';
+ $('tv').innerHTML='<iframe title="TradingView ES chart" src="https://www.tradingview.com/widgetembed/?symbol=FOREXCOM%3ASPXUSD&interval=15&theme=dark&style=1&timezone=America%2FLos_Angeles&hide_top_toolbar=0&save_image=0" allowfullscreen></iframe>';
 }
 function ref(){const v=parseFloat($('refPrice').value);return isNaN(v)?cur.reference:v}
 function render(l){cur=l;
