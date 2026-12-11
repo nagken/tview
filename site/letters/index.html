@@ -277,10 +277,10 @@ function drawMascot(){
  const bear=cur.biasTone!=='bull';
  const [img,name,raw]=(bear?BEARS:BULLS)[doy%(bear?BEARS:BULLS).length];
  const line=raw.replace('{line}',(cur.kpis[0]||{}).v||'the line');
- const FOCAL={'grizzly-hq':'68% 62%','kodiak-hq':'50% 35%','polar-hq':'50% 45%',
-  'blackbear-hq':'50% 40%','panda-hq':'50% 40%','highland-hq':'50% 40%',
-  'longhorn-hq':'50% 45%','bison-hq':'50% 40%'};
- $('mascot').innerHTML=`<img src="img/${img}.jpg?v=20261210b" alt="${esc(name)}" style="object-position:${FOCAL[img]||'center 45%'}">
+ const FOCAL={'grizzly-hq':'68% 62%','kodiak-hq':'50% 18%','polar-hq':'50% 18%',
+  'blackbear-hq':'35% 55%','panda-hq':'50% 40%','highland-hq':'50% 40%',
+  'longhorn-hq':'58% 45%','bison-hq':'50% 18%'};
+ $('mascot').innerHTML=`<img src="img/${img}.jpg?v=20261210c" alt="${esc(name)}" style="object-position:${FOCAL[img]||'center 45%'}">
   <span class="credit">Photo: Wikimedia Commons</span>
   <div class="cap"><div class="bubble">${esc(line)}</div>
   <span class="species">${bear?'🐻':'🐂'} ${esc(name.toUpperCase())} · MASCOT OF THE DAY</span></div>`;
