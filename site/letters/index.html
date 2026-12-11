@@ -261,22 +261,23 @@ function render(l){cur=l;
  drawAll();makePine();
 }
 const BEARS=[
- ['grizzly','Grizzly bear','Blonde, beautiful, and bearish. Rallies beware.'],
- ['kodiak','Kodiak bear · Alaska','1,500 lbs of bearish. The shelf never stood a chance.'],
- ['polar','Polar bear','Ice cold. Rallies are just seals to me.'],
- ['blackbear','Black bear','I climbed the tree, I saw no bulls.'],
- ['panda','Giant panda','Bearish, but make it cute. Bamboo > bounces.']];
+ ['grizzly-hq','Grizzly bear','Below {line}, every bounce is a loan the bulls have to repay — with interest.'],
+ ['kodiak-hq','Kodiak bear · Alaska','1,500 pounds, zero FOMO. I wait for the flush, then the Failed Breakdown.'],
+ ['polar-hq','Polar bear','Cold tape, colder bids. Rallies into resistance are just seals surfacing.'],
+ ['blackbear-hq','Black bear','Climbed the tree, looked around: no bulls above {line}. Back to the den.'],
+ ['panda-hq','Giant panda','Bearish but disciplined. Bamboo first, breakdowns second.']];
 const BULLS=[
- ['highland','Highland bull','Hair today, higher tomorrow.'],
- ['longhorn','Texas longhorn','Everything is bigger in a bull market.'],
- ['bison','American bison','You cannot stop a bison. You can only watch.'],
- ['highland','Highland bull','Fringe benefits: new highs.']];
+ ['highland-hq','Highland bull','Above {line}, dips are invitations, not warnings.'],
+ ['longhorn-hq','Texas longhorn','Everything is bigger above {line} — including the short squeeze.'],
+ ['bison-hq','American bison','A bison does not reverse on a headline. Neither does a trend above {line}.'],
+ ['highland-hq','Highland bull','Great hair, greater breadth. Bulls keep the shelf, bulls keep control.']];
 function drawMascot(){
  const d=new Date(cur.planDate+'T12:00:00');
  const doy=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5);
  const bear=cur.biasTone!=='bull';
- const [img,name,line]=(bear?BEARS:BULLS)[doy%(bear?BEARS:BULLS).length];
- $('mascot').innerHTML=`<img src="img/${img}.jpg" alt="${esc(name)}">
+ const [img,name,raw]=(bear?BEARS:BULLS)[doy%(bear?BEARS:BULLS).length];
+ const line=raw.replace('{line}',(cur.kpis[0]||{}).v||'the line');
+ $('mascot').innerHTML=`<img src="img/${img}.jpg?v=20261210b" alt="${esc(name)}">
   <span class="credit">Photo: Wikimedia Commons</span>
   <div class="cap"><div class="bubble">${esc(line)}</div>
   <span class="species">${bear?'🐻':'🐂'} ${esc(name.toUpperCase())} · MASCOT OF THE DAY</span></div>`;
