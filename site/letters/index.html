@@ -82,8 +82,8 @@ summary{cursor:pointer;font-weight:800}details p{font-size:13.5px;color:#c6d2e4;
 .clock{font-variant-numeric:tabular-nums;font-weight:800;color:var(--green);white-space:nowrap}
 footer{color:var(--muted);font-size:12.5px;padding:6px 2px 34px;max-width:900px}
 .mascot{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);margin:0 0 15px;min-height:240px;background:var(--panel)}
-.mascot img{width:100%;height:300px;object-fit:cover;object-position:center 35%;display:block}
-@media(max-width:640px){.mascot img{height:230px}}
+.mascot img{width:100%;height:clamp(340px,44vw,480px);object-fit:cover;object-position:center 45%;display:block}
+@media(max-width:640px){.mascot img{height:360px}}
 .mascot .cap{position:absolute;left:14px;bottom:14px;right:14px;display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
 .bubble{background:rgba(255,255,255,.94);color:#14202e;border-radius:16px 16px 16px 4px;padding:11px 15px;font-weight:750;max-width:560px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .species{background:rgba(10,13,18,.78);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:800;letter-spacing:.6px}
@@ -277,7 +277,10 @@ function drawMascot(){
  const bear=cur.biasTone!=='bull';
  const [img,name,raw]=(bear?BEARS:BULLS)[doy%(bear?BEARS:BULLS).length];
  const line=raw.replace('{line}',(cur.kpis[0]||{}).v||'the line');
- $('mascot').innerHTML=`<img src="img/${img}.jpg?v=20261210b" alt="${esc(name)}">
+ const FOCAL={'grizzly-hq':'68% 62%','kodiak-hq':'50% 35%','polar-hq':'50% 45%',
+  'blackbear-hq':'50% 40%','panda-hq':'50% 40%','highland-hq':'50% 40%',
+  'longhorn-hq':'50% 45%','bison-hq':'50% 40%'};
+ $('mascot').innerHTML=`<img src="img/${img}.jpg?v=20261210b" alt="${esc(name)}" style="object-position:${FOCAL[img]||'center 45%'}">
   <span class="credit">Photo: Wikimedia Commons</span>
   <div class="cap"><div class="bubble">${esc(line)}</div>
   <span class="species">${bear?'🐻':'🐂'} ${esc(name.toUpperCase())} · MASCOT OF THE DAY</span></div>`;
