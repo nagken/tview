@@ -584,7 +584,47 @@
     "Acceptance before entry, or the non-acceptance protocol: recover the low by 5 points and hold a few minutes. The 5 points above a low is the danger zone.",
     "Profit-protection mode after a win: sit on the runner; a second trade only if the runner stops out and a pre-planned setup triggers, risking only banked profits.",
     "Housekeeping: ES rolls Dec 14 at 6 PM ET from ESZ2026 to ESH2027. TradingView ticker stays ES1! \u2014 check back-adjust (b-adj) if your chart does not match."
-   ]
+   ],
+   "macro": {
+    "asOf": "Thu Dec 10, 2026 close",
+    "items": [
+     {
+      "tag": "FED",
+      "title": "Fed hikes 25bp to 4.00\u20134.25%, dots jump hawkish",
+      "detail": "Unanimous Dec 9 hike; median end-2027 dot raised to 4.6% from 4.1% \u2014 two more hikes implied next year. Chair Warsh called it removing a second dose of accommodation. Next FOMC Jan 26\u201327.",
+      "source": "AGNC / Fed report",
+      "url": "https://agnc.com/the-fed-report-december-2026/"
+     },
+     {
+      "tag": "TRUMP / CHINA",
+      "title": "Trump: US will extend China trade truce",
+      "detail": "Truce was set to expire Jan 10; extension keeps tariff + critical-minerals deal alive ahead of a Trump\u2013Xi meeting at the G20 in Florida. Tariff cap stays 20% on top of first-term 25%.",
+      "source": "Reuters via MWC",
+      "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/10/trump-says-us-will-extend-trade-truce-with-china/1562000/?refer-section=business"
+     },
+     {
+      "tag": "THU SELLOFF",
+      "title": "Thu: SPX \u22122.9%, Dow \u22123.1%, Nasdaq \u22123.0%, VIX 26.2",
+      "detail": "Inflation + AI-infrastructure funding worries drove the worst Dow day since November. 10Y yield eased to ~4.91\u20134.93% on safe-haven demand, dollar toward 106, gold fell $100+ off its post-Fed high, Bitcoin slipped below $47K.",
+      "source": "CNBC TV18 via TradingView",
+      "url": "https://www.tradingview.com/news/cnbctv:aef6be117094b:0/"
+     },
+     {
+      "tag": "CROSS-ASSET",
+      "title": "10Y ~4.93% \u00b7 BTC ~$47.3K \u00b7 Gold ~$3.70K \u00b7 WTI ~$81",
+      "detail": "Rates stay restrictive, crypto and gold are de-risking with equities, oil is soft \u2014 a risk-off tape into Friday. Watch yields and DXY first: rising yields + rising dollar is the combo that squeezes ES hardest.",
+      "source": "Markets snapshot",
+      "url": "https://www.coinscribed.com/markets"
+     },
+     {
+      "tag": "WATCH NEXT",
+      "title": "G20 Trump\u2013Xi meeting \u00b7 ES contract roll Dec 14",
+      "detail": "Trade-truce details from the Florida G20, plus ES rolls ESZ2026 \u2192 ESH2027 Monday Dec 14 at 6 PM ET. Levels on this page are December-contract ES until the roll.",
+      "source": "Reuters / letter housekeeping",
+      "url": "https://srnnews.com/trump-says-us-will-extend-trade-truce-with-china-2/"
+     }
+    ]
+   }
   }
  ]
 }
