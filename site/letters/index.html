@@ -72,6 +72,14 @@ ul{margin:6px 0;padding-left:19px}li{margin:7px 0}
 .flow .f{background:var(--panel2);border:1px solid var(--line);padding:9px 13px;border-radius:11px}
 textarea{width:100%;height:150px;background:#0b1018;color:#c9d6ea;border:1px solid var(--line);border-radius:11px;padding:11px;font:12px ui-monospace,monospace;display:none;margin-top:11px}
 footer{color:var(--muted);font-size:12.5px;padding:6px 2px 34px;max-width:900px}
+.mascot{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);margin:0 0 15px;min-height:240px;background:var(--panel)}
+.mascot img{width:100%;height:300px;object-fit:cover;object-position:center 35%;display:block}
+@media(max-width:640px){.mascot img{height:230px}}
+.mascot .cap{position:absolute;left:14px;bottom:14px;right:14px;display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+.bubble{background:rgba(255,255,255,.94);color:#14202e;border-radius:16px 16px 16px 4px;padding:11px 15px;font-weight:750;max-width:560px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.species{background:rgba(10,13,18,.78);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:800;letter-spacing:.6px}
+.credit{position:absolute;top:10px;right:12px;font-size:10.5px;color:rgba(255,255,255,.85);background:rgba(0,0,0,.45);padding:2px 8px;border-radius:99px}
+.credit a{color:#fff}
 @media(max-width:640px){main{padding:16px 12px 4px}.hbar{padding:10px 12px}.near{grid-template-columns:1fr 1fr}.near .mid{grid-column:1/-1;order:3}}
 </style></head><body>
 <header><div class="hbar">
@@ -86,6 +94,7 @@ footer{color:var(--muted);font-size:12.5px;padding:6px 2px 34px;max-width:900px}
  <h1 id="title">Loading…</h1>
  <div class="sub" id="source"></div>
  <div class="lean" id="lean"></div>
+ <section class="mascot" id="mascot" aria-label="Mascot of the day"></section>
  <div class="kpis" id="kpis"></div>
  <div class="near" id="near"></div>
 
@@ -155,7 +164,28 @@ function render(l){cur=l;
  $('foot').textContent='Accuracy: every support/resistance and major flag is extracted exactly as printed in the letter; summaries are paraphrased, the full letter is never reproduced. ES levels vs the SPX/SPY chart differ by basis (a few points). Built automatically from Kishore\'s forwarded letter into Nag\'s inbox. Not financial advice. Archive: '+DATA.letters.length+' letter(s) · updated '+DATA.updated+'.';
  drawAll();makePine();
 }
-function drawAll(){drawNear();drawLadder();drawLevels()}
+const BEARS=[
+ ['grizzly','Grizzly bear','We wrestled the shelf down. Twice. For fun.'],
+ ['kodiak','Kodiak bear · Alaska','1,500 lbs of bearish. The shelf never stood a chance.'],
+ ['polar','Polar bear','Ice cold. Rallies are just seals to me.'],
+ ['blackbear','Black bear','I climbed the tree, I saw no bulls.'],
+ ['panda','Giant panda','Bearish, but make it cute. Bamboo > bounces.']];
+const BULLS=[
+ ['highland','Highland bull','Hair today, higher tomorrow.'],
+ ['longhorn','Texas longhorn','Everything is bigger in a bull market.'],
+ ['bison','American bison','You cannot stop a bison. You can only watch.'],
+ ['highland','Highland bull','Fringe benefits: new highs.']];
+function drawMascot(){
+ const d=new Date(cur.planDate+'T12:00:00');
+ const doy=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5);
+ const bear=cur.biasTone!=='bull';
+ const [img,name,line]=(bear?BEARS:BULLS)[doy%(bear?BEARS:BULLS).length];
+ $('mascot').innerHTML=`<img src="img/${img}.jpg" alt="${esc(name)}">
+  <span class="credit">Photo: Wikimedia Commons</span>
+  <div class="cap"><div class="bubble">${esc(line)}</div>
+  <span class="species">${bear?'🐻':'🐂'} ${esc(name.toUpperCase())} · MASCOT OF THE DAY</span></div>`;
+}
+function drawAll(){drawMascot();drawNear();drawLadder();drawLevels()}
 function drawNear(){
  const r=ref(),all=[...cur.supports,...cur.resistances].sort((a,b)=>a.price-b.price);
  const above=all.find(x=>x.price>r),below=[...all].reverse().find(x=>x.price<r);
