@@ -60,6 +60,10 @@ footer li{margin:3px 0}
 #chainCard>h2 .chev{color:#ffd21f;font-size:13px}
 #chainBody{display:none}
 #chainCard.open #chainBody{display:block}
+#gammaCard>h2{cursor:pointer;user-select:none}
+#gammaCard>h2 .chev{color:#ffd21f;font-size:13px}
+#gammaBody{display:none;padding:15px 15px 0}
+#gammaCard.open #gammaBody{display:block}
 .tosbar{background:#262626;color:#ddd;font:12px/1.4 -apple-system,"Segoe UI",system-ui,sans-serif;
  padding:6px 10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;border-bottom:1px solid #000}
 .tosbar select{background:#111;color:#fff;border:1px solid #555;border-radius:2px;
@@ -134,15 +138,6 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
 
  <section class="kpis" id="heroKpis"></section>
 
- <section class="card"><h2><span>All tickers · one month of options</span><span>click a row for detail</span></h2>
-  <div class="scroll"><table id="summary"><thead><tr>
-   <th>Ticker</th><th>Spot</th><th>Net GEX /1%</th><th>Regime</th><th>Gamma flip</th>
-   <th>Call wall</th><th>Put wall</th><th>Max pain</th><th>P/C OI</th><th>GEX balance</th>
-  </tr></thead><tbody></tbody></table></div></section>
-
- <div class="tabs" id="tabs"></div>
- <div id="detail"></div>
-
  <section class="card open" id="chainCard">
   <h2 id="chainToggle" title="Collapse / expand chain"><span><span class="chev" id="chainChev">▼</span> Option Chain · thinkorswim Trade Grid</span><span id="chainAsOf">loading chain…</span></h2>
   <div id="chainBody">
@@ -175,12 +170,27 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
   </div>
  </section>
 
+
+ <section class="card open" id="gammaCard">
+  <h2 id="gammaToggle" title="Hide / show gamma table and history"><span><span class="chev" id="gammaChev">▼</span> Gamma table · one month of options &amp; history</span><span>tap to hide / show</span></h2>
+  <div id="gammaBody">
+ <section class="card"><h2><span>All tickers · one month of options</span><span>click a row for detail</span></h2>
+  <div class="scroll"><table id="summary"><thead><tr>
+   <th>Ticker</th><th>Spot</th><th>Net GEX /1%</th><th>Regime</th><th>Gamma flip</th>
+   <th>Call wall</th><th>Put wall</th><th>Max pain</th><th>P/C OI</th><th>GEX balance</th>
+  </tr></thead><tbody></tbody></table></div></section>
+
+ <div class="tabs" id="tabs"></div>
+ <div id="detail"></div>
+
  <section class="card"><h2><span>Daily history</span><span id="histNote"></span></h2>
   <div class="scroll"><table id="history"><thead><tr>
    <th>Date</th><th>SPY spot</th><th>SPY net GEX</th><th>SPY flip</th><th>SPY regime</th>
    <th>QQQ spot</th><th>QQQ net GEX</th><th>QQQ flip</th><th>QQQ regime</th>
   </tr></thead><tbody></tbody></table></div>
   <div class="body sub">History starts the day this page launched and grows one row per daily run — a month of history accumulates over the next month. No backfilled or invented rows.</div>
+ </section>
+  </div>
  </section>
 </main>
 <footer>
@@ -491,6 +501,8 @@ function initChain(d){
  $('chainToggle').onclick=()=>{const c=$('chainCard');c.classList.toggle('open');
   $('chainChev').textContent=c.classList.contains('open')?'▼':'▶';};
 }
+$('gammaToggle').onclick=()=>{const c=$('gammaCard');c.classList.toggle('open');
+ $('gammaChev').textContent=c.classList.contains('open')?'▼':'▶';};
 fetch('chain.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
  .then(initChain)
  .catch(e=>{$('chainAsOf').textContent='chain.json unavailable ('+e.message+')';});
