@@ -189,35 +189,9 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
  <div class="kpis" id="kpis"></div>
  <div class="near" id="near"></div>
 
- <div class="grid"><div>
-  <section class="card"><h2><span>Level ladder · markers &amp; zones</span><span>ES levels · exact from letter</span></h2>
-   <svg id="ladder" role="img" aria-label="ES level ladder chart"></svg></section>
-  <section class="card"><h2><span>Live chart</span><span class="tabs" id="tabs"></span></h2>
-   <div class="tv" id="tv"></div>
-   <div class="body sub" style="padding-top:10px">Chart is SPX / SPY — the ES futures symbol (ES1!) is not licensed for embedded widgets, so it errors here. SPX tracks ES within a few points of basis; use the ladder and level lists for exact ES prices, and the Pine Script below on your own ES1! chart.</div></section>
-  <section class="card"><h2>Actionable setups</h2><div class="setups" id="setups"></div></section>
- </div><div>
-  <section class="card"><h2>The read</h2><div class="body"><ul id="summary"></ul></div></section>
-  <section class="card"><h2>Scenario paths</h2><div class="body">
-    <div class="sub">BULL PATH — reclaim by reclaim</div><div class="path" id="bullPath"></div>
-    <div class="sub" style="margin-top:13px">BEAR PATH — support cascade</div><div class="path" id="bearPath"></div>
-    <p class="sub">No prediction: plan the zones, let price pick the path, react level to level.</p></div></section>
-  <section class="card"><h2>How we got here</h2><div class="body"><div class="tl" id="timeline"></div></div></section>
-  <section class="card"><h2>Method in one line</h2><div class="body">
-    <div class="flow"><span class="f">Elevator down</span><span class="arrow">→</span><span class="f">Failed Breakdown</span><span class="arrow">→</span><span class="f">Short squeeze</span><span class="arrow">→</span><span class="f">Back-test the shelf</span></div>
-    <ul id="notes"></ul></div></section>
- </div></div>
-
- <section class="card"><h2><span>All levels</span><span>
-   <button class="ghost" id="copyLevels">Copy levels</button>
-   <button id="pineBtn">TradingView Pine Script</button></span></h2>
-  <div class="levels">
-   <div><div class="lvl" style="color:var(--muted)"><b>RESISTANCE ↑</b><span>from ref</span></div><div id="res"></div></div>
-   <div><div class="lvl" style="color:var(--muted)"><b>SUPPORT ↓</b><span>from ref</span></div><div id="sup"></div></div>
-  </div>
-  <div class="body"><textarea id="pine" readonly></textarea></div>
- </section>
-
+ <section class="card"><h2><span>Live chart</span><span class="tabs" id="tabs"></span></h2>
+  <div class="tv" id="tv"></div>
+  <div class="body sub" style="padding-top:10px">Chart is SPX / SPY — the ES futures symbol (ES1!) is not licensed for embedded widgets, so it errors here. SPX tracks ES within a few points of basis; use the ladder and level lists for exact ES prices, and the Pine Script below on your own ES1! chart.</div></section>
  <section class="card" id="chainCard">
   <h2 id="chainToggle" title="Collapse / expand chain"><span><span class="chev" id="chainChev">▶</span> Option Chain · thinkorswim Trade Grid</span><span id="chainAsOf">tap to expand · SPY QQQ DIA IWM + Mag7</span></h2>
   <div id="chainBody">
@@ -248,6 +222,32 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
    <span>Δ Θ Vega Imp Vol computed (Black-Scholes, r=4%); Θ per day ×100 like TOS</span>
    <span>bid/ask/OI Nasdaq delayed</span></div>
   </div>
+ </section>
+
+ <div class="grid"><div>
+  <section class="card"><h2><span>Level ladder · markers &amp; zones</span><span>ES levels · exact from letter</span></h2>
+   <svg id="ladder" role="img" aria-label="ES level ladder chart"></svg></section>
+  <section class="card"><h2>Actionable setups</h2><div class="setups" id="setups"></div></section>
+ </div><div>
+  <section class="card"><h2>The read</h2><div class="body"><ul id="summary"></ul></div></section>
+  <section class="card"><h2>Scenario paths</h2><div class="body">
+    <div class="sub">BULL PATH — reclaim by reclaim</div><div class="path" id="bullPath"></div>
+    <div class="sub" style="margin-top:13px">BEAR PATH — support cascade</div><div class="path" id="bearPath"></div>
+    <p class="sub">No prediction: plan the zones, let price pick the path, react level to level.</p></div></section>
+  <section class="card"><h2>How we got here</h2><div class="body"><div class="tl" id="timeline"></div></div></section>
+  <section class="card"><h2>Method in one line</h2><div class="body">
+    <div class="flow"><span class="f">Elevator down</span><span class="arrow">→</span><span class="f">Failed Breakdown</span><span class="arrow">→</span><span class="f">Short squeeze</span><span class="arrow">→</span><span class="f">Back-test the shelf</span></div>
+    <ul id="notes"></ul></div></section>
+ </div></div>
+
+ <section class="card"><h2><span>All levels</span><span>
+   <button class="ghost" id="copyLevels">Copy levels</button>
+   <button id="pineBtn">TradingView Pine Script</button></span></h2>
+  <div class="levels">
+   <div><div class="lvl" style="color:var(--muted)"><b>RESISTANCE ↑</b><span>from ref</span></div><div id="res"></div></div>
+   <div><div class="lvl" style="color:var(--muted)"><b>SUPPORT ↓</b><span>from ref</span></div><div id="sup"></div></div>
+  </div>
+  <div class="body"><textarea id="pine" readonly></textarea></div>
  </section>
 
  <section class="card"><h2><span>Session clock · Pacific</span><span>All times PT</span></h2><div class="body">
