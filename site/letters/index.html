@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ES Letter Desk — Daily SPX/ES Plan Dashboard</title>
-<meta name="description" content="Daily dashboard from Kishore's forwarded Adam Mancini SPX/ES letters: exact levels, markers, scenarios, setups, Pine Script.">
+<title>ES WAR ROOM — Daily Battle Plan | kgngoldie</title>
+<meta name="description" content="ES WAR ROOM by kgngoldie: daily SPX/ES battle plan, live chart, option chain, level ladder, gamma levels, setups and Pine Script.">
 <style>
 :root{--bg:#0a0d12;--panel:#11161f;--panel2:#171e2b;--line:#222b3d;--text:#e6ecf5;--muted:#93a1b8;--green:#26a69a;--lime:#3ddc97;--red:#ef5350;--amber:#ffb74d;--blue:#5aa9ff;--violet:#b18cff;--r:16px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -158,8 +158,8 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
 .ticket .close{float:right;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:4px 10px;cursor:pointer;font-weight:800}
 </style></head><body>
 <header><div class="hbar">
- <div class="logo">ES<span>·</span>LETTER DESK</div><span id="bias" class="badge bear">—</span>
- <span class="sub">Kishore's forwarded letters → inbox → dashboard</span><span class="spacer"></span>
+ <div class="logo">ES<span>⚔</span>WAR ROOM</div><span id="bias" class="badge bear">—</span>
+ <span class="sub">Daily Battle Plan | kgngoldie</span><span class="spacer"></span>
  <select id="picker" aria-label="Choose letter"></select>
  <input id="refPrice" type="number" step="0.25" style="width:132px" placeholder="ES price now" aria-label="Current ES price">
  <span class="clock" id="clock" title="Pacific time">--:-- PT</span>
@@ -259,7 +259,7 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
    <span class="step">Power hour 12:00–1:00 PM PT</span><span class="arrow">→</span>
    <span class="step">Cash close 1:00 PM PT</span>
   </div>
-  <p class="sub">Letter times are quoted in ET in the original; this page converts the rhythm to Pacific. FOMC decisions land 11:00 AM PT, press conference 11:30 AM PT. Kishore's forward usually arrives around 11:00 AM–12:00 PM PT and the dashboard regenerates after that.</p>
+  <p class="sub">Letter times are quoted in ET in the original; this page converts the rhythm to Pacific. FOMC decisions land 11:00 AM PT, press conference 11:30 AM PT. The daily battle plan usually updates around 11:00 AM–12:00 PM PT.</p>
  </div></section>
 
  <section class="card"><h2><span>Global picture · indices, Mag7, yields, crypto, oil, gold</span><span>Live · TradingView</span></h2>
@@ -340,8 +340,8 @@ function drawTV(){$('tv').innerHTML='<iframe title="TradingView chart" src="http
 function ref(){const v=parseFloat($('refPrice').value);return isNaN(v)?cur.reference:v}
 function render(l){cur=l;
  $('bias').textContent=l.bias;$('bias').className='badge '+(l.biasTone==='bull'?'bull':'bear');
- $('planLabel').textContent=l.planLabel+' · Letter '+l.letterDate;
- $('title').textContent=l.title;$('source').textContent=l.source;$('lean').textContent=l.lean;
+ $('planLabel').textContent=l.planLabel+' · Plan '+l.letterDate;
+ $('title').textContent=l.title;$('source').textContent='Daily SPX/ES battle plan · exact levels, markers and scenarios';$('lean').textContent=l.lean;
  $('kpis').innerHTML=l.kpis.map(k=>`<div class="kpi"><div class="k">${esc(k.k)}</div><div class="v ${k.tone}">${esc(k.v)}</div><div class="s">${esc(k.s)}</div></div>`).join('');
  $('summary').innerHTML=l.summary.map(s=>`<li>${esc(s)}</li>`).join('');
  const path=a=>a.map((s,i)=>(i?'<span class="arrow">→</span>':'')+`<span class="step">${esc(s)}</span>`).join('');
@@ -351,12 +351,12 @@ function render(l){cur=l;
  $('setups').innerHTML=l.setups.map(s=>`<div class="setup"><div class="top"><div><b>${esc(s.trigger)}</b><div class="type">${esc(s.type)}</div></div>
    <span class="q ${s.quality.startsWith('A')?'qA':'qC'}">${esc(s.quality)}</span></div>
    <p>${esc(s.protocol)}</p><p class="tgt">Targets ${esc(s.targets)}</p><p class="sub">${esc(s.note)}</p></div>`).join('');
- $('foot').textContent='Accuracy: every support/resistance and major flag is extracted exactly as printed in the letter; summaries are paraphrased, the full letter is never reproduced. ES levels vs the SPX/SPY chart differ by basis (a few points). Built automatically from Kishore\'s forwarded letter into Nag\'s inbox. Not financial advice. Archive: '+DATA.letters.length+' letter(s) · updated '+DATA.updated+'.';
+ $('foot').textContent='Accuracy: every support/resistance and major flag is extracted exactly from the daily plan; summaries are paraphrased in our own words. ES levels vs the SPX/SPY chart differ by basis (a few points). Updated automatically each trading day by kgngoldie. Not financial advice. Archive: '+DATA.letters.length+' plan(s) · updated '+DATA.updated+'.';
  const m=l.macro;$('macroAsOf').textContent=m?('As of '+m.asOf+' · PT'):'';
  $('macro').innerHTML=m?m.items.map(i=>`<div class="mitem"><span class="tag2">${esc(i.tag)}</span>
    <b>${esc(i.title)}</b><p>${esc(i.detail)}</p>
    <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.source)} ↗</a></div>`).join('')
-  :'<div class="mitem">Macro briefing arrives with the next letter.</div>';
+  :'<div class="mitem">Macro briefing arrives with the next plan.</div>';
  drawAll();makePine();
 }
 const BEARS=[
