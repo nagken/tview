@@ -67,6 +67,23 @@ table.chain td.itm{background:rgba(255,183,77,.06)}
 table.chain tr.atm td{background:rgba(177,140,255,.16)!important;border-top:1px solid var(--violet);border-bottom:1px solid var(--violet)}
 table.chain tr.spotline td{border-top:2px solid var(--blue)}
 table.chain td.dim{color:#5f6d84}
+table.chain td.ba{cursor:pointer;font-weight:750}
+table.chain td.ba:hover{background:rgba(90,169,255,.22);color:#fff}
+table.chain td.ba.sel{background:rgba(177,140,255,.35);color:#fff;outline:1px solid var(--violet)}
+/* Order ticket (preview only) */
+.ticket{display:none;border-bottom:1px solid var(--violet);background:linear-gradient(180deg,rgba(177,140,255,.10),rgba(16,22,35,.4));padding:14px 16px}
+.ticket.open{display:block}
+.ticket h3{margin:0 0 2px;font-size:16px}
+.ticket .warn{color:var(--amber,#ffb74d);font-weight:800;font-size:12.5px}
+.tkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}
+.tkgrid label{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:4px}
+.tkgrid select,.tkgrid input{width:100%;box-sizing:border-box;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:8px 10px;font-weight:800;font-size:14px}
+.tkgrid input:disabled{opacity:.45}
+.tkstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;font-variant-numeric:tabular-nums}
+.tkstats div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+.tkstats b{display:block;font-size:15px;margin-top:2px}
+.tkstats span{font-size:10.5px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.ticket .close{float:right;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:4px 10px;cursor:pointer;font-weight:800}
 @media(max-width:640px){main{padding:16px 12px 4px}.hbar{padding:10px 12px}td,th{padding:7px 8px}}
 </style></head><body>
 <header><div class="hbar">
@@ -99,11 +116,13 @@ table.chain td.dim{color:#5f6d84}
    <span class="sub" id="chainSpot"></span><span class="spacer"></span>
    <span class="sub"><b>Open in broker:</b></span><span id="brokerLinks"></span>
   </div>
+  <div class="ticket" id="ticket" aria-live="polite"></div>
   <div class="chainwrap"><table class="chain" id="chainTable"></table></div>
   <div class="legend"><span><span class="dot" style="background:rgba(177,140,255,.5)"></span>ATM row</span>
    <span><span class="dot" style="background:rgba(255,183,77,.35)"></span>ITM shading</span>
    <span style="color:var(--blue)">━ spot line</span>
-   <span>IV Δ Γ computed (Black-Scholes, r=4%); bid/ask/last/vol/OI Nasdaq delayed</span></div>
+   <span>IV Δ Γ computed (Black-Scholes, r=4%); bid/ask/last/vol/OI Nasdaq delayed</span>
+   <span><b>Click any Bid/Ask</b> for order ticket preview</span></div>
  </section>
 
  <section class="card"><h2><span>Daily history</span><span id="histNote"></span></h2>
@@ -257,8 +276,9 @@ function brokerLinks(sym){
   ['Robinhood',`https://robinhood.com/stocks/${sym}`],
   ['Webull',`https://www.webull.com/quote/${ex}-${sym.toLowerCase()}/options`],
   ['IBKR','https://www.interactivebrokers.com/portal/']];
- $('brokerLinks').innerHTML=links.map(([n,u])=>
+ const html=links.map(([n,u])=>
   `<a class="broker" href="${u}" target="_blank" rel="noopener noreferrer">${n} ↗</a>`).join(' ');
+ $('brokerLinks').innerHTML=html; return html;
 }
 const px=v=>v==null?'—':Number(v).toFixed(2);
 const ivf=v=>v==null?'—':(v*100).toFixed(1)+'%';
@@ -282,7 +302,7 @@ function renderChain(){
   const K=r[0], cItm=K<spot?' itm':'', pItm=K>spot?' itm':'';
   const dim=v=>v==null||v===0?' dim':'';
   return `<tr class="${i===atm?'atm':''}${i===spotIdx?' spotline':''}">
-   <td class="${cItm}${dim(r[1])}">${px(r[1])}</td><td class="${cItm}${dim(r[2])}">${px(r[2])}</td>
+   <td class="ba${cItm}${dim(r[1])}" data-tk="C|bid|${i}" title="Sell to Open preview">${px(r[1])}</td><td class="ba${cItm}${dim(r[2])}" data-tk="C|ask|${i}" title="Buy to Open preview">${px(r[2])}</td>
    <td class="${cItm}${dim(r[3])}">${px(r[3])}</td><td class="${cItm}${dim(r[4])}">${intf(r[4])}</td>
    <td class="${cItm}${dim(r[5])}">${intf(r[5])}</td><td class="${cItm}">${ivf(r[6])}</td>
    <td class="${cItm}">${grk(r[7])}</td><td class="${cItm}">${grk(r[8])}</td>
@@ -290,12 +310,78 @@ function renderChain(){
    <td class="${pItm}">${grk(r[16])}</td><td class="${pItm}">${grk(r[15])}</td>
    <td class="${pItm}">${ivf(r[14])}</td><td class="${pItm}${dim(r[13])}">${intf(r[13])}</td>
    <td class="${pItm}${dim(r[12])}">${intf(r[12])}</td><td class="${pItm}${dim(r[11])}">${px(r[11])}</td>
-   <td class="${pItm}${dim(r[10])}">${px(r[10])}</td><td class="${pItm}${dim(r[9])}">${px(r[9])}</td></tr>`;
+   <td class="ba${pItm}${dim(r[10])}" data-tk="P|ask|${i}" title="Buy to Open preview">${px(r[10])}</td><td class="ba${pItm}${dim(r[9])}" data-tk="P|bid|${i}" title="Sell to Open preview">${px(r[9])}</td></tr>`;
  }).join('');
  $('chainTable').innerHTML=head+'<tbody>'+body+'</tbody>';
  const atmRow=$('chainTable').querySelector('tr.atm'), wrap=document.querySelector('.chainwrap');
  if(atmRow&&wrap) wrap.scrollTop=Math.max(0,atmRow.offsetTop-wrap.clientHeight/2);
 }
+/* --- Order ticket preview (no execution) --- */
+let TK=null;
+const money=v=>v==null||!isFinite(v)?'—':'$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function openTicket(type,side,rowIdx,cell){
+ const t=CHAIN.tickers[CH_SYM], exp=t.expiries.find(e=>e.expiry===CH_EXP)||t.expiries[0];
+ const r=exp.rows[rowIdx], K=r[0], isC=type==='C';
+ const bid=isC?r[1]:r[9], ask=isC?r[2]:r[10], last=isC?r[3]:r[11];
+ const mid=(bid!=null&&ask!=null)?(bid+ask)/2:(last??ask??bid);
+ TK={sym:CH_SYM,exp:exp.expiry,dte:exp.dte,K,type,bid,ask,last,mid,
+  vol:isC?r[4]:r[12],oi:isC?r[5]:r[13],iv:isC?r[6]:r[14],
+  delta:isC?r[7]:r[15],gamma:isC?r[8]:r[16],
+  action:side==='ask'?'Buy to Open':'Sell to Open',qty:1,otype:'Limit',
+  price:mid,tif:'Day'};
+ document.querySelectorAll('td.ba.sel').forEach(x=>x.classList.remove('sel'));
+ if(cell)cell.classList.add('sel');
+ renderTicket();
+ $('ticket').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function renderTicket(){
+ const el=$('ticket'); if(!TK){el.className='ticket';el.innerHTML='';return;}
+ const isC=TK.type==='C', buy=TK.action.startsWith('Buy');
+ const ref=TK.otype==='Market'?(buy?(TK.ask??TK.mid):(TK.bid??TK.mid)):TK.price;
+ const prem=ref, total=(prem==null?null:prem*100*TK.qty);
+ const be=prem==null?null:(isC?TK.K+prem:TK.K-prem);
+ let maxLoss,maxGain;
+ if(buy){maxLoss=total;maxGain=isC?'Unlimited':(prem==null?null:Math.max(0,TK.K-prem)*100*TK.qty);}
+ else{maxGain=total;maxLoss=isC?'Unlimited':(prem==null?null:Math.max(0,TK.K-prem)*100*TK.qty);}
+ const fmtMG=v=>typeof v==='string'?v:money(v);
+ const acts=['Buy to Open','Sell to Open','Buy to Close','Sell to Close'];
+ el.className='ticket open';
+ el.innerHTML=`
+  <button class="close" id="tkClose" aria-label="Close ticket">✕</button>
+  <h3>${buy?'🟢':'🔴'} ${TK.action} · ${TK.sym} ${TK.exp} ${fmtN(TK.K)}${TK.type}
+   <span class="sub">(${TK.dte}d · spot ${fmtN(CHAIN.tickers[TK.sym].spot)})</span></h3>
+  <div class="warn">Preview only — place order in your broker. Delayed quotes; verify live price there.</div>
+  <div class="sub">Bid <b>${px(TK.bid)}</b> · Ask <b>${px(TK.ask)}</b> · Last <b>${px(TK.last)}</b> · Mid <b>${px(TK.mid)}</b>
+   · IV <b>${ivf(TK.iv)}</b> · Δ <b>${grk(TK.delta)}</b> · Γ <b>${grk(TK.gamma)}</b>
+   · OI <b>${intf(TK.oi)}</b> · Vol <b>${intf(TK.vol)}</b></div>
+  <div class="tkgrid">
+   <div><label>Action</label><select id="tkAction">${acts.map(a=>`<option ${a===TK.action?'selected':''}>${a}</option>`).join('')}</select></div>
+   <div><label>Quantity (contracts)</label><input id="tkQty" type="number" min="1" step="1" value="${TK.qty}"></div>
+   <div><label>Order type</label><select id="tkType">${['Limit','Market'].map(a=>`<option ${a===TK.otype?'selected':''}>${a}</option>`).join('')}</select></div>
+   <div><label>Limit price</label><input id="tkPrice" type="number" min="0" step="0.01" value="${TK.price==null?'':TK.price.toFixed(2)}" ${TK.otype==='Market'?'disabled':''}></div>
+   <div><label>Time in force</label><select id="tkTif">${['Day','GTC'].map(a=>`<option ${a===TK.tif?'selected':''}>${a}</option>`).join('')}</select></div>
+  </div>
+  <div class="tkstats">
+   <div><span>Est. ${buy?'debit':'credit'}</span><b class="${buy?'red':'green'}">${money(total)}</b></div>
+   <div><span>Premium / contract</span><b>${money(prem==null?null:prem*100)}</b></div>
+   <div><span>Breakeven at expiry</span><b>${be==null?'—':fmtN(be)}</b></div>
+   <div><span>Max loss</span><b class="red">${fmtMG(maxLoss)}</b></div>
+   <div><span>Max gain</span><b class="green">${fmtMG(maxGain)}</b></div>
+  </div>
+  <div style="margin-top:12px"><span class="sub"><b>Open in broker:</b></span> ${brokerLinks(TK.sym)}</div>`;
+ $('tkClose').onclick=()=>{TK=null;document.querySelectorAll('td.ba.sel').forEach(x=>x.classList.remove('sel'));renderTicket();};
+ $('tkAction').onchange=e=>{TK.action=e.target.value;renderTicket();};
+ $('tkQty').onchange=e=>{TK.qty=Math.max(1,parseInt(e.target.value)||1);renderTicket();};
+ $('tkType').onchange=e=>{TK.otype=e.target.value;renderTicket();};
+ $('tkPrice').onchange=e=>{const v=parseFloat(e.target.value);TK.price=isFinite(v)?v:TK.mid;renderTicket();};
+ $('tkTif').onchange=e=>{TK.tif=e.target.value;};
+}
+document.addEventListener('click',e=>{
+ const cell=e.target.closest&&e.target.closest('td.ba[data-tk]');
+ if(!cell||!CHAIN)return;
+ const [type,side,idx]=cell.dataset.tk.split('|');
+ openTicket(type,side,parseInt(idx),cell);
+});
 function initChain(d){
  CHAIN=d;
  $('chainAsOf').textContent=`as of ${d.asOfPT} · Nasdaq delayed · ≤${d.horizonDays}d expiries`;
