@@ -52,24 +52,58 @@ tbody tr.on{background:rgba(177,140,255,.10)}
 .dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 footer{max-width:1440px;margin:auto;padding:6px 18px 34px;color:var(--muted);font-size:12.5px}
 footer li{margin:3px 0}
-/* TOS-style option chain */
-.chainctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
-.chainctl select{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:7px 10px;font-weight:800;font-size:13.5px}
-.broker{font-weight:800;font-size:12.5px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel2);color:var(--text)}
-.broker:hover{border-color:var(--violet);text-decoration:none}
-.chainwrap{overflow:auto;max-height:72vh}
-table.chain{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;min-width:1180px}
-table.chain th{position:sticky;top:0;background:#141b28;z-index:2;text-align:right;padding:8px 9px}
-table.chain th.grp{text-align:center;color:var(--text);font-size:11px;background:#101623}
-table.chain td{text-align:right;padding:5px 9px;border-bottom:1px solid rgba(34,43,61,.45);cursor:default}
-table.chain td.strike{text-align:center;font-weight:850;background:rgba(90,169,255,.08);color:#cfe4ff}
-table.chain td.itm{background:rgba(255,183,77,.06)}
-table.chain tr.atm td{background:rgba(177,140,255,.16)!important;border-top:1px solid var(--violet);border-bottom:1px solid var(--violet)}
-table.chain tr.spotline td{border-top:2px solid var(--blue)}
-table.chain td.dim{color:#5f6d84}
-table.chain td.ba{cursor:pointer;font-weight:750}
-table.chain td.ba:hover{background:rgba(90,169,255,.22);color:#fff}
-table.chain td.ba.sel{background:rgba(177,140,255,.35);color:#fff;outline:1px solid var(--violet)}
+/* thinkorswim Trade Grid option chain */
+.broker{font-weight:700;font-size:12px;padding:5px 11px;border:1px solid #444;border-radius:3px;background:#2b2b2b;color:#ddd}
+.broker:hover{border-color:#888;text-decoration:none;color:#fff}
+#chainCard{background:#000;border-color:#333;border-radius:6px}
+#chainCard>h2{cursor:pointer;user-select:none;background:#1c1c1c;color:#ccc;border-bottom:1px solid #333}
+#chainCard>h2 .chev{color:#ffd21f;font-size:13px}
+#chainBody{display:none}
+#chainCard.open #chainBody{display:block}
+.tosbar{background:#262626;color:#ddd;font:12px/1.4 -apple-system,"Segoe UI",system-ui,sans-serif;
+ padding:6px 10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;border-bottom:1px solid #000}
+.tosbar select{background:#111;color:#fff;border:1px solid #555;border-radius:2px;
+ padding:3px 5px;font-weight:800;font-size:14px}
+.tosbar .symbox{font-size:15px}
+.tosbar .uname{color:#bbb;font-weight:600}
+.tosbar .ulast{font-size:20px;font-weight:850;font-variant-numeric:tabular-nums}
+.tosbar .uchg{font-weight:800;font-variant-numeric:tabular-nums}
+.tosbar .uquote{color:#aaa;font-variant-numeric:tabular-nums}
+.tosbar .uquote b{color:#eee}
+.up{color:#3ddc68}.dn{color:#ff5252}
+.tostool{background:#333;color:#ccc;font-size:12px;padding:5px 10px;display:flex;gap:14px;
+ flex-wrap:wrap;align-items:center;border-bottom:1px solid #000}
+.tostool b{color:#fff}
+.tostool select{background:#1c1c1c;color:#eee;border:1px solid #555;border-radius:2px;padding:2px 4px;font-weight:700}
+.tostool button{background:#2b2b2b;color:#ffd21f;border:1px solid #555;border-radius:2px;
+ padding:3px 9px;font-weight:800;font-size:11.5px;cursor:pointer}
+.tostool button:hover{background:#3d3d3d}
+.chainwrap{overflow:auto;max-height:76vh;background:#000}
+table.chain{font-family:"SF Mono",ui-monospace,Menlo,Consolas,"Liberation Mono",monospace;
+ font-size:11.5px;min-width:1060px;background:#000;color:#e8e8e8;border-collapse:collapse}
+table.chain th{position:sticky;background:#1e1e1e;color:#a8a8a8;z-index:3;text-align:right;
+ padding:3px 7px;font-weight:600;font-size:11px;letter-spacing:0;text-transform:none;
+ border-right:1px solid #333;border-bottom:1px solid #444;white-space:nowrap}
+table.chain thead tr:first-child th{top:0;text-align:center;color:#ccc;font-size:11.5px;letter-spacing:2px}
+table.chain thead tr:nth-child(2) th{top:21px}
+table.chain td{text-align:right;padding:2px 7px;line-height:1.35;cursor:default;
+ border-right:1px solid #2a2a2a;border-bottom:1px solid #1f1f1f;white-space:nowrap;
+ font-variant-numeric:tabular-nums}
+table.chain td.itm{background:#2a2a5e}
+table.chain td.strike{text-align:right;font-weight:800;background:#2e2e2e;color:#fff}
+table.chain td.expcol{text-align:left;color:#999;background:#161616;font-size:10.5px}
+table.chain tr.exphead td{background:#222;color:#ffd21f;font-weight:800;text-align:left;
+ padding:3px 8px;cursor:pointer;user-select:none;border-bottom:1px solid #444;font-size:11.5px}
+table.chain tr.exphead:hover td{background:#2c2c2c}
+table.chain tr.exphead .cnt{color:#999;font-weight:600}
+table.chain tr.atm td{border-top:1px solid #ffd21f;border-bottom:1px solid #ffd21f}
+table.chain td.bid{color:#ff7b7b}
+table.chain td.ask{color:#3ddc68}
+table.chain td.dim{color:#555}
+table.chain td.ba{cursor:pointer}
+table.chain td.ba:hover{background:#444;color:#fff}
+table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
+#chainCard .legend{background:#111;border-top:1px solid #333;color:#999}
 /* Order ticket (preview only) */
 .ticket{display:none;border-bottom:1px solid var(--violet);background:linear-gradient(180deg,rgba(177,140,255,.10),rgba(16,22,35,.4));padding:14px 16px}
 .ticket.open{display:block}
@@ -109,20 +143,36 @@ table.chain td.ba.sel{background:rgba(177,140,255,.35);color:#fff;outline:1px so
  <div class="tabs" id="tabs"></div>
  <div id="detail"></div>
 
- <section class="card" id="chainCard"><h2><span>Option chain · thinkorswim style</span><span id="chainAsOf">loading chain…</span></h2>
-  <div class="chainctl">
-   <select id="chainTicker" aria-label="Chain ticker"></select>
-   <select id="chainExpiry" aria-label="Chain expiry"></select>
-   <span class="sub" id="chainSpot"></span><span class="spacer"></span>
-   <span class="sub"><b>Open in broker:</b></span><span id="brokerLinks"></span>
+ <section class="card open" id="chainCard">
+  <h2 id="chainToggle" title="Collapse / expand chain"><span><span class="chev" id="chainChev">▼</span> Option Chain · thinkorswim Trade Grid</span><span id="chainAsOf">loading chain…</span></h2>
+  <div id="chainBody">
+  <div class="tosbar">
+   <select id="chainTicker" class="symbox" aria-label="Chain ticker"></select>
+   <span class="uname" id="uName"></span>
+   <span class="ulast" id="uLast"></span>
+   <span class="uchg" id="uChg"></span>
+   <span class="uquote" id="uQuote"></span>
+   <span class="spacer"></span>
+   <span class="uquote"><b>Open in broker:</b></span><span id="brokerLinks"></span>
+  </div>
+  <div class="tostool">
+   <span>▸ <b>Trade Grid</b></span><span>Option Chain</span>
+   <span>Spread: <b>Single</b></span>
+   <span>Strikes: <select id="chainStrikes" aria-label="Strikes shown">
+     <option value="12">12</option><option value="20" selected>20</option>
+     <option value="30">30</option><option value="0">ALL</option></select></span>
+   <span>Layout: <b>Delta, Theta, Vega, Imp Vol, Open Int, Bid X, Ask X</b></span>
+   <button id="expExpandAll" type="button">▼ Expand all</button>
+   <button id="expCollapseAll" type="button">▶ Collapse all</button>
   </div>
   <div class="ticket" id="ticket" aria-live="polite"></div>
   <div class="chainwrap"><table class="chain" id="chainTable"></table></div>
-  <div class="legend"><span><span class="dot" style="background:rgba(177,140,255,.5)"></span>ATM row</span>
-   <span><span class="dot" style="background:rgba(255,183,77,.35)"></span>ITM shading</span>
-   <span style="color:var(--blue)">━ spot line</span>
-   <span>IV Δ Γ computed (Black-Scholes, r=4%); bid/ask/last/vol/OI Nasdaq delayed</span>
-   <span><b>Click any Bid/Ask</b> for order ticket preview</span></div>
+  <div class="legend"><span><span class="dot" style="background:#2a2a5e;border:1px solid #555"></span>ITM (purple)</span>
+   <span style="color:#ffd21f">━ ATM strike</span>
+   <span><span style="color:#ff7b7b">Bid X</span> / <span style="color:#3ddc68">Ask X</span> — click for order ticket preview</span>
+   <span>Δ Θ Vega Imp Vol computed (Black-Scholes, r=4%); Θ per day ×100 like TOS</span>
+   <span>bid/ask/OI Nasdaq delayed</span></div>
+  </div>
  </section>
 
  <section class="card"><h2><span>Daily history</span><span id="histNote"></span></h2>
@@ -265,8 +315,8 @@ function renderHistory(){
 function select(sym){SEL=sym;renderSummary();renderDetail();
  document.querySelector('#detail').scrollIntoView({behavior:'smooth',block:'start'});}
 
-/* --- TOS-style option chain + broker links --- */
-let CHAIN=null, CH_SYM='SPY', CH_EXP=null;
+/* --- thinkorswim Trade Grid option chain + broker links --- */
+let CHAIN=null, CH_SYM='SPY', CH_STRIKES=20, CH_OPEN=new Set();
 const WEBULL_EXCH={SPY:'nysearca',DIA:'nysearca',IWM:'nysearca',QQQ:'nasdaq',
  AAPL:'nasdaq',MSFT:'nasdaq',NVDA:'nasdaq',AMZN:'nasdaq',GOOGL:'nasdaq',META:'nasdaq',TSLA:'nasdaq'};
 function brokerLinks(sym){
@@ -280,53 +330,93 @@ function brokerLinks(sym){
   `<a class="broker" href="${u}" target="_blank" rel="noopener noreferrer">${n} ↗</a>`).join(' ');
  $('brokerLinks').innerHTML=html; return html;
 }
+/* TOS number formats: .022 delta, -.010 vega, 56.64% IV, -2.600 theta (x100) */
 const px=v=>v==null?'—':Number(v).toFixed(2);
-const ivf=v=>v==null?'—':(v*100).toFixed(1)+'%';
-const grk=v=>v==null?'—':Number(v).toFixed(v!==0&&Math.abs(v)<0.01?4:3);
+const ivf=v=>v==null?'—':(v*100).toFixed(2)+'%';
+const grk=v=>v==null?'—':Number(v).toFixed(3).replace(/^(-?)0\./,'$1.');
+const thf=v=>v==null?'—':(v*100).toFixed(3);
 const intf=v=>v==null?'—':Number(v).toLocaleString('en-US');
+const MON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+function expLabel(e){
+ const [y,m,d]=e.expiry.split('-').map(Number);
+ const dt=new Date(Date.UTC(y,m-1,d));
+ const thirdFri=dt.getUTCDay()===5&&d>=15&&d<=21;
+ return `${d} ${MON[m-1]} ${String(y).slice(2)} (${e.dte}) 100${thirdFri?'':' (Weeklys)'}`;
+}
+function expShort(e){
+ const [y,m,d]=e.expiry.split('-').map(Number);
+ return `${d} ${MON[m-1]} ${String(y).slice(2)}`;
+}
+function renderUnderlying(t){
+ const u=t.underlying||{};
+ const last=u.last??t.spot, chg=u.netChange;
+ const dir=chg==null?'':(chg>=0?'up':'dn');
+ $('uName').textContent=(u.name||CH_SYM)+(u.exchange?' · '+u.exchange:'');
+ $('uLast').textContent=last==null?'—':Number(last).toFixed(2);
+ $('uLast').className='ulast '+dir;
+ $('uChg').textContent=chg==null?'':`${chg>=0?'+':''}${Number(chg).toFixed(2)} ${u.pctChange||''}`;
+ $('uChg').className='uchg '+dir;
+ const q=[];
+ if(u.bid!=null&&u.ask!=null)q.push(`B: <b>${px(u.bid)}</b> A: <b>${px(u.ask)}</b>`);
+ if(u.volume)q.push(`Volume <b>${intf(u.volume)}</b>`);
+ if(u.marketStatus)q.push(esc(u.marketStatus));
+ q.push(`chain ${esc(t.chainAsOf||'')}`);
+ $('uQuote').innerHTML=q.join(' · ');
+}
 function renderChain(){
  if(!CHAIN) return;
  const t=CHAIN.tickers[CH_SYM]; if(!t) return;
- brokerLinks(CH_SYM);
- $('chainSpot').innerHTML=`<b>${CH_SYM}</b> spot <b>${fmtN(t.spot)}</b> · strikes ±${CHAIN.strikeBandPct}%`;
- const exp=t.expiries.find(e=>e.expiry===CH_EXP)||t.expiries[0];
- if(!exp){$('chainTable').innerHTML='<tbody><tr><td class="sub">No expiries.</td></tr></tbody>';return;}
- CH_EXP=exp.expiry;
- const rows=exp.rows, spot=t.spot;
- let atm=0; rows.forEach((r,i)=>{if(Math.abs(r[0]-spot)<Math.abs(rows[atm][0]-spot))atm=i;});
- let spotIdx=rows.findIndex(r=>r[0]>spot); if(spotIdx<0)spotIdx=rows.length;
- const head=`<thead><tr><th class="grp" colspan="8">CALLS</th><th class="grp">STRIKE</th><th class="grp" colspan="8">PUTS</th></tr>
- <tr>${['Bid','Ask','Last','Vol','OI','IV','Δ','Γ'].map(h=>`<th>${h}</th>`).join('')}<th></th>
- ${['Γ','Δ','IV','OI','Vol','Last','Ask','Bid'].map(h=>`<th>${h}</th>`).join('')}</tr></thead>`;
- const body=rows.map((r,i)=>{
-  const K=r[0], cItm=K<spot?' itm':'', pItm=K>spot?' itm':'';
-  const dim=v=>v==null||v===0?' dim':'';
-  return `<tr class="${i===atm?'atm':''}${i===spotIdx?' spotline':''}">
-   <td class="ba${cItm}${dim(r[1])}" data-tk="C|bid|${i}" title="Sell to Open preview">${px(r[1])}</td><td class="ba${cItm}${dim(r[2])}" data-tk="C|ask|${i}" title="Buy to Open preview">${px(r[2])}</td>
-   <td class="${cItm}${dim(r[3])}">${px(r[3])}</td><td class="${cItm}${dim(r[4])}">${intf(r[4])}</td>
-   <td class="${cItm}${dim(r[5])}">${intf(r[5])}</td><td class="${cItm}">${ivf(r[6])}</td>
-   <td class="${cItm}">${grk(r[7])}</td><td class="${cItm}">${grk(r[8])}</td>
-   <td class="strike">${fmtN(K)}</td>
-   <td class="${pItm}">${grk(r[16])}</td><td class="${pItm}">${grk(r[15])}</td>
-   <td class="${pItm}">${ivf(r[14])}</td><td class="${pItm}${dim(r[13])}">${intf(r[13])}</td>
-   <td class="${pItm}${dim(r[12])}">${intf(r[12])}</td><td class="${pItm}${dim(r[11])}">${px(r[11])}</td>
-   <td class="ba${pItm}${dim(r[10])}" data-tk="P|ask|${i}" title="Buy to Open preview">${px(r[10])}</td><td class="ba${pItm}${dim(r[9])}" data-tk="P|bid|${i}" title="Sell to Open preview">${px(r[9])}</td></tr>`;
- }).join('');
+ brokerLinks(CH_SYM); renderUnderlying(t);
+ const spot=t.spot;
+ const head=`<thead><tr><th colspan="7">CALLS</th><th colspan="2"></th><th colspan="7">PUTS</th></tr>
+ <tr>${['Delta','Theta','Vega','Imp Vol','Open Int','Bid X','Ask X'].map(h=>`<th>${h}</th>`).join('')}
+ <th>Exp</th><th>Strike</th>
+ ${['Bid X','Ask X','Open Int','Imp Vol','Vega','Theta','Delta'].map(h=>`<th>${h}</th>`).join('')}</tr></thead>`;
+ /* row: [strike, cBid1 cAsk2 cLast3 cVol4 cOI5 cIV6 cDelta7 cGamma8 cTheta9 cVega10,
+          pBid11 pAsk12 pLast13 pVol14 pOI15 pIV16 pDelta17 pGamma18 pTheta19 pVega20] */
+ let body='';
+ for(const exp of t.expiries){
+  const open=CH_OPEN.has(exp.expiry);
+  body+=`<tr class="exphead" data-exp="${exp.expiry}"><td colspan="16">${open?'▼':'▶'} ${expLabel(exp)} <span class="cnt">· ${exp.rows.length} strikes</span></td></tr>`;
+  if(!open) continue;
+  let rows=exp.rows.map((r,i)=>[r,i]);
+  if(CH_STRIKES>0&&rows.length>CH_STRIKES){
+   let atm=0; exp.rows.forEach((r,i)=>{if(Math.abs(r[0]-spot)<Math.abs(exp.rows[atm][0]-spot))atm=i;});
+   const lo=Math.max(0,Math.min(atm-Math.floor(CH_STRIKES/2),rows.length-CH_STRIKES));
+   rows=rows.slice(lo,lo+CH_STRIKES);
+  }
+  let atmK=null; exp.rows.forEach(r=>{if(atmK==null||Math.abs(r[0]-spot)<Math.abs(atmK-spot))atmK=r[0];});
+  for(const [r,i] of rows){
+   const K=r[0], cItm=K<spot?' itm':'', pItm=K>spot?' itm':'';
+   const dim=v=>v==null||v===0?' dim':'';
+   body+=`<tr class="${K===atmK?'atm':''}">
+    <td class="${cItm}">${grk(r[7])}</td><td class="${cItm}">${thf(r[9])}</td>
+    <td class="${cItm}">${grk(r[10])}</td><td class="${cItm}">${ivf(r[6])}</td>
+    <td class="${cItm}${dim(r[5])}">${intf(r[5])}</td>
+    <td class="ba bid${cItm}${dim(r[1])}" data-tk="C|bid|${exp.expiry}|${i}" title="Sell to Open preview">${px(r[1])}</td>
+    <td class="ba ask${cItm}${dim(r[2])}" data-tk="C|ask|${exp.expiry}|${i}" title="Buy to Open preview">${px(r[2])}</td>
+    <td class="expcol">${expShort(exp)}</td><td class="strike">${fmtN(K)}</td>
+    <td class="ba bid${pItm}${dim(r[11])}" data-tk="P|bid|${exp.expiry}|${i}" title="Sell to Open preview">${px(r[11])}</td>
+    <td class="ba ask${pItm}${dim(r[12])}" data-tk="P|ask|${exp.expiry}|${i}" title="Buy to Open preview">${px(r[12])}</td>
+    <td class="${pItm}${dim(r[15])}">${intf(r[15])}</td><td class="${pItm}">${ivf(r[16])}</td>
+    <td class="${pItm}">${grk(r[20])}</td><td class="${pItm}">${thf(r[19])}</td>
+    <td class="${pItm}">${grk(r[17])}</td></tr>`;
+  }
+ }
  $('chainTable').innerHTML=head+'<tbody>'+body+'</tbody>';
- const atmRow=$('chainTable').querySelector('tr.atm'), wrap=document.querySelector('.chainwrap');
- if(atmRow&&wrap) wrap.scrollTop=Math.max(0,atmRow.offsetTop-wrap.clientHeight/2);
 }
 /* --- Order ticket preview (no execution) --- */
 let TK=null;
 const money=v=>v==null||!isFinite(v)?'—':'$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-function openTicket(type,side,rowIdx,cell){
- const t=CHAIN.tickers[CH_SYM], exp=t.expiries.find(e=>e.expiry===CH_EXP)||t.expiries[0];
+function openTicket(type,side,expiry,rowIdx,cell){
+ const t=CHAIN.tickers[CH_SYM], exp=t.expiries.find(e=>e.expiry===expiry)||t.expiries[0];
  const r=exp.rows[rowIdx], K=r[0], isC=type==='C';
- const bid=isC?r[1]:r[9], ask=isC?r[2]:r[10], last=isC?r[3]:r[11];
+ const bid=isC?r[1]:r[11], ask=isC?r[2]:r[12], last=isC?r[3]:r[13];
  const mid=(bid!=null&&ask!=null)?(bid+ask)/2:(last??ask??bid);
  TK={sym:CH_SYM,exp:exp.expiry,dte:exp.dte,K,type,bid,ask,last,mid,
-  vol:isC?r[4]:r[12],oi:isC?r[5]:r[13],iv:isC?r[6]:r[14],
-  delta:isC?r[7]:r[15],gamma:isC?r[8]:r[16],
+  vol:isC?r[4]:r[14],oi:isC?r[5]:r[15],iv:isC?r[6]:r[16],
+  delta:isC?r[7]:r[17],gamma:isC?r[8]:r[18],
+  theta:isC?r[9]:r[19],vega:isC?r[10]:r[20],
   action:side==='ask'?'Buy to Open':'Sell to Open',qty:1,otype:'Limit',
   price:mid,tif:'Day'};
  document.querySelectorAll('td.ba.sel').forEach(x=>x.classList.remove('sel'));
@@ -352,7 +442,7 @@ function renderTicket(){
    <span class="sub">(${TK.dte}d · spot ${fmtN(CHAIN.tickers[TK.sym].spot)})</span></h3>
   <div class="warn">Preview only — place order in your broker. Delayed quotes; verify live price there.</div>
   <div class="sub">Bid <b>${px(TK.bid)}</b> · Ask <b>${px(TK.ask)}</b> · Last <b>${px(TK.last)}</b> · Mid <b>${px(TK.mid)}</b>
-   · IV <b>${ivf(TK.iv)}</b> · Δ <b>${grk(TK.delta)}</b> · Γ <b>${grk(TK.gamma)}</b>
+   · Imp Vol <b>${ivf(TK.iv)}</b> · Δ <b>${grk(TK.delta)}</b> · Θ <b>${thf(TK.theta)}</b> · Vega <b>${grk(TK.vega)}</b> · Γ <b>${grk(TK.gamma)}</b>
    · OI <b>${intf(TK.oi)}</b> · Vol <b>${intf(TK.vol)}</b></div>
   <div class="tkgrid">
    <div><label>Action</label><select id="tkAction">${acts.map(a=>`<option ${a===TK.action?'selected':''}>${a}</option>`).join('')}</select></div>
@@ -377,10 +467,13 @@ function renderTicket(){
  $('tkTif').onchange=e=>{TK.tif=e.target.value;};
 }
 document.addEventListener('click',e=>{
+ const head=e.target.closest&&e.target.closest('tr.exphead[data-exp]');
+ if(head){const x=head.dataset.exp;
+  CH_OPEN.has(x)?CH_OPEN.delete(x):CH_OPEN.add(x);renderChain();return;}
  const cell=e.target.closest&&e.target.closest('td.ba[data-tk]');
  if(!cell||!CHAIN)return;
- const [type,side,idx]=cell.dataset.tk.split('|');
- openTicket(type,side,parseInt(idx),cell);
+ const [type,side,expiry,idx]=cell.dataset.tk.split('|');
+ openTicket(type,side,expiry,parseInt(idx),cell);
 });
 function initChain(d){
  CHAIN=d;
@@ -388,13 +481,15 @@ function initChain(d){
  const syms=Object.keys(d.tickers);
  if(!syms.includes(CH_SYM)) CH_SYM=syms[0];
  $('chainTicker').innerHTML=syms.map(s=>`<option ${s===CH_SYM?'selected':''}>${s}</option>`).join('');
- const fillExp=()=>{const t=d.tickers[CH_SYM];
-  $('chainExpiry').innerHTML=t.expiries.map(e=>
-   `<option value="${e.expiry}">${e.expiry} · ${e.dte}d · ${e.rows.length} strikes</option>`).join('');
-  CH_EXP=t.expiries.length?t.expiries[0].expiry:null;};
- fillExp(); renderChain();
- $('chainTicker').onchange=e=>{CH_SYM=e.target.value;fillExp();renderChain();};
- $('chainExpiry').onchange=e=>{CH_EXP=e.target.value;renderChain();};
+ const resetOpen=()=>{const t=d.tickers[CH_SYM];
+  CH_OPEN=new Set(t.expiries.length?[t.expiries[0].expiry]:[]);};
+ resetOpen(); renderChain();
+ $('chainTicker').onchange=e=>{CH_SYM=e.target.value;resetOpen();renderChain();};
+ $('chainStrikes').onchange=e=>{CH_STRIKES=parseInt(e.target.value)||0;renderChain();};
+ $('expExpandAll').onclick=()=>{CH_OPEN=new Set(d.tickers[CH_SYM].expiries.map(e=>e.expiry));renderChain();};
+ $('expCollapseAll').onclick=()=>{CH_OPEN=new Set();renderChain();};
+ $('chainToggle').onclick=()=>{const c=$('chainCard');c.classList.toggle('open');
+  $('chainChev').textContent=c.classList.contains('open')?'▼':'▶';};
 }
 fetch('chain.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
  .then(initChain)
