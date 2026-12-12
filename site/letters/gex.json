@@ -1,6 +1,6 @@
 {
- "asOfPT": "Fri Dec 11, 2026 \u00b7 10:04 PM PT",
- "generated": "2026-12-11T22:04:29.167857-08:00",
+ "asOfPT": "Fri Dec 11, 2026 \u00b7 10:11 PM PT",
+ "generated": "2026-12-11T22:11:13.097391-08:00",
  "source": "Nasdaq delayed option chains (api.nasdaq.com), open interest as published; spot = last trade in chain header",
  "horizonDays": 35,
  "assumptions": [
@@ -8682,7 +8682,7 @@
  "history": [
   {
    "date": "2026-12-11",
-   "asOfPT": "2026-12-11 22:04 PT",
+   "asOfPT": "2026-12-11 22:11 PT",
    "tickers": {
     "SPY": {
      "spot": 705.37,
