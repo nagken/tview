@@ -176,6 +176,16 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
 .frow{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
 .fcard{flex:0 0 218px;background:var(--panel,#101623);border:1px solid var(--line);border-radius:12px;overflow:hidden;min-height:118px}
 .signal{max-width:1180px;margin:12px auto 0;padding:0 16px}.sigcard{border:2px solid var(--amber);border-radius:16px;padding:16px;background:linear-gradient(135deg,rgba(255,183,77,.14),var(--panel))}.sigbig{font-size:42px;font-weight:900;color:var(--amber)}.siggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:10px}.siggrid table{width:100%;border-collapse:collapse;font-size:13px}.siggrid td{padding:4px 6px;border-bottom:1px solid var(--line)}
+.evwrap{border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.18);overflow:hidden}
+.evhead{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 12px;background:none;border:0;color:var(--text);font:inherit;font-weight:800;cursor:pointer;text-align:left;user-select:none;-webkit-tap-highlight-color:transparent}
+.evhead .chev{color:#ffd21f;font-size:13px;display:inline-block;transition:transform .25s ease}
+.evhead .hint{font-size:11px;font-weight:600;color:var(--muted);white-space:nowrap}
+.evbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .32s ease}
+.evbody>.evinner{overflow:hidden;min-height:0}
+.evbody table{margin:0 12px 10px;width:calc(100% - 24px)}
+.evwrap.open .evbody{grid-template-rows:1fr}
+.evwrap.open .evhead .chev{transform:rotate(90deg)}
+@media(prefers-reduced-motion:reduce){.evbody,.evhead .chev{transition:none}}
 .subscribe{max-width:1180px;margin:18px auto;padding:0 16px}.subcard{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--panel);text-align:center}.subcard input{padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);margin:4px;min-width:200px}.subcard button{padding:11px 22px;border-radius:10px;border:0;background:var(--amber);font-weight:900;cursor:pointer}
 .social{display:inline-flex;gap:7px;align-items:center;flex-wrap:wrap}
 .social a{display:inline-flex;width:32px;height:32px;border:1px solid var(--line);border-radius:999px;align-items:center;justify-content:center;color:var(--muted);background:var(--panel2);transition:color .15s,border-color .15s,transform .15s}
@@ -760,10 +770,12 @@ fetch('signal.json?ts='+Date.now()).then(r=>r.json()).then(g=>{
  <div class="sigbig" style="color:${col}">${esc(g.simple)} · ${esc(g.signal)} <span style="font-size:20px">${g.scorePct}/100</span></div>
  <b>${esc(g.headline)}</b><ul>${g.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
  <div>${g.triggers.map(t=>`<div>▸ ${esc(t)}</div>`).join('')}</div>
- <div class="siggrid"><div><b>📅 Events this week</b><table>${g.events.map(e=>`<tr><td>${esc(e.when)}</td><td>${esc(e.what)}</td></tr>`).join('')}</table></div>
+ <div class="siggrid"><div class="evwrap" id="evWrap"><button type="button" class="evhead" id="evToggle" aria-expanded="false" aria-controls="evBody" title="Collapse / expand events calendar"><span><span class="chev" id="evChev">▶</span> 📅 Events this week</span><span class="hint" id="evHint">tap to expand</span></button><div class="evbody" id="evBody"><div class="evinner"><table>${g.events.map(e=>`<tr><td>${esc(e.when)}</td><td>${esc(e.what)}</td></tr>`).join('')}</table></div></div></div>
  <div><b>🔗 Correlations · ${esc(g.corrAsOf)}</b><table>${g.correlations.map(c=>`<tr><td>${esc(c.asset)}</td><td>${esc(c.close)} ${esc(c.day)}</td><td>${esc(c.read)}</td></tr>`).join('')}</table></div>
  <div><b>Scorecard</b><table>${g.factors.map(f=>`<tr><td>${f.dir>0?'🟢':f.dir<0?'🔴':'🟡'} ${esc(f.name)} ×${f.weight}</td><td>${esc(f.note)}</td></tr>`).join('')}</table></div></div>
- <div class="sub">${esc(g.disclaimer)}</div>`;}).catch(e=>{$('sigCard').textContent='Signal unavailable';});
+ <div class="sub">${esc(g.disclaimer)}</div>`;
+ const evT=$('evToggle');if(evT)evT.onclick=()=>{const w=$('evWrap');w.classList.toggle('open');const open=w.classList.contains('open');evT.setAttribute('aria-expanded',open);$('evHint').textContent=open?'tap to collapse':'tap to expand';};
+}).catch(e=>{$('sigCard').textContent='Signal unavailable';});
 $('subBtn').onclick=()=>{const n=$('subName').value.trim(),e=$('subEmail').value.trim();
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){$('subMsg').textContent='Please enter a valid email.';return;}
  location.href='mailto:kgngoldie@proton.me?subject='+encodeURIComponent('Subscribe ES WAR ROOM newsletter')+'&body='+encodeURIComponent('Name: '+n+'\nEmail: '+e+'\nPlease subscribe me to the ES WAR ROOM daily battle plan.');};
