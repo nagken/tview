@@ -401,7 +401,7 @@ main .card{margin-top:18px}
    <div><div class="lvl" style="color:var(--muted)"><b>RESISTANCE ↑</b><span>from ref</span></div><div id="res"></div></div>
    <div><div class="lvl" style="color:var(--muted)"><b>SUPPORT ↓</b><span>from ref</span></div><div id="sup"></div></div>
   </div>
-  <div class="body"><textarea id="pine" readonly></textarea></div>
+  <div class="body"><button type="button" id="pineBtn">Copy Pine Script</button> <button type="button" id="copyLevels">Copy all levels</button><textarea id="pine" readonly></textarea></div>
  </div></details>
 
  <details class="fold"><summary>🕐 Session clock · Pacific</summary><div class="foldbody"><div class="body">
@@ -444,7 +444,7 @@ main .card{margin-top:18px}
  </div></details>
 
  <details class="fold"><summary>🌍 Macro briefing</summary><div class="foldbody">
-  <div class="macro" id="macro"></div>
+  <div class="sub" id="macroAsOf"></div><div class="macro" id="macro"></div>
   <div class="body sub">Curated each day with the plan. Live headlines below; Trump posts move fast — check
    <a href="https://x.com/realDonaldTrump" target="_blank" rel="noopener">@realDonaldTrump on X</a> and
    <a href="https://www.federalreserve.gov/newsevents/pressreleases.htm" target="_blank" rel="noopener">Federal Reserve press releases</a> for primary sources.</div>
@@ -518,7 +518,7 @@ function render(l){cur=l;
    <span class="q ${s.quality.startsWith('A')?'qA':'qC'}">${esc(s.quality)}</span></div>
    <p>${esc(s.protocol)}</p><p class="tgt">Targets ${esc(s.targets)}</p><p class="sub">${esc(s.note)}</p></div>`).join('');
  $('foot').textContent='Accuracy: every support/resistance and major flag is extracted exactly from the daily plan; summaries are paraphrased in our own words. ES levels vs the SPX/SPY chart differ by basis (a few points). Updated automatically each trading day by kgngoldie. Not financial advice. Archive: '+DATA.letters.length+' plan(s) · updated '+DATA.updated+'.';
- const m=l.macro;$('macroAsOf').textContent=m?('As of '+m.asOf+' · PT'):'';
+ const m=l.macro;if($('macroAsOf'))$('macroAsOf').textContent=m?('As of '+m.asOf+' · PT'):'';
  $('macro').innerHTML=m?m.items.map(i=>`<div class="mitem"><span class="tag2">${esc(i.tag)}</span>
    <b>${esc(i.title)}</b><p>${esc(i.detail)}</p>
    <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.source)} ↗</a></div>`).join('')
@@ -603,9 +603,9 @@ function makePine(){
   maj.map(m=>`plot(${m[1]}, "${m[0]}", ${m[2]}, 1, plot.style_linebr)`).join('\n')+
   '\n// Paste into TradingView Pine Editor on ES1! -> Add to chart. Major levels only.';
 }
-$('pineBtn').onclick=()=>{const t=$('pine');t.style.display='block';t.select();
+if($('pineBtn'))$('pineBtn').onclick=()=>{const t=$('pine');t.style.display='block';t.select();
  navigator.clipboard&&navigator.clipboard.writeText(t.value);$('pineBtn').textContent='Pine Script copied ✓'};
-$('copyLevels').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(
+if($('copyLevels'))$('copyLevels').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(
  'RESISTANCE: '+cur.resistances.map(x=>x.label+(x.major?' (major)':'')).join(', ')+
  '\nSUPPORT: '+cur.supports.map(x=>x.label+(x.major?' (major)':'')).join(', '));
  $('copyLevels').textContent='Copied ✓'};
@@ -788,7 +788,7 @@ function initChain(d){
  $('expCollapseAll').onclick=()=>{CH_OPEN=new Set();renderChain();};
 }
 let CH_LOADED=false;
-$('chainToggle').onclick=()=>{const c=$('chainCard');c.classList.toggle('open');
+if($('chainToggle'))$('chainToggle').onclick=()=>{const c=$('chainCard');c.classList.toggle('open');
  $('chainChev').textContent=c.classList.contains('open')?'▼':'▶';
  if(c.classList.contains('open')&&!CH_LOADED){CH_LOADED=true;
   $('chainAsOf').textContent='loading chain…';
@@ -815,7 +815,7 @@ fetch('signal.json?ts='+Date.now()).then(r=>r.json()).then(g=>{
  <div class="sub" style="margin-top:10px">${esc(g.disclaimer)}</div>`;
  const evT=$('evToggle');if(evT)evT.onclick=()=>{const w=$('evWrap');w.classList.toggle('open');const open=w.classList.contains('open');evT.setAttribute('aria-expanded',open);$('evHint').textContent=open?'tap to collapse':'tap to expand';};
 }).catch(e=>{$('sigCard').textContent='Signal unavailable';});
-$('subBtn').onclick=()=>{const n=$('subName').value.trim(),e=$('subEmail').value.trim();
+if($('subBtn'))$('subBtn').onclick=()=>{const n=$('subName').value.trim(),e=$('subEmail').value.trim();
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){$('subMsg').textContent='Please enter a valid email.';return;}
  location.href='mailto:kgngoldie@proton.me?subject='+encodeURIComponent('Subscribe ES WAR ROOM newsletter')+'&body='+encodeURIComponent('Name: '+n+'\nEmail: '+e+'\nPlease subscribe me to the ES WAR ROOM daily battle plan.');};
 </script><script data-goatcounter="https://kgngoldie.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><div style="text-align:center;padding:6px"><a href="https://kgngoldie.goatcounter.com/" target="_blank" rel="noopener" style="color:#5aa9ff">📊 Visitor tracking</a></div><div id="visitorLoc" style="text-align:center;padding:14px;color:#96a3bd;font-size:13px"></div>
@@ -927,6 +927,93 @@ function calc(){
 ['rcAcct','rcRisk','rcEntry','rcStop'].forEach(id=>{const e=$(id);if(e)e.addEventListener('input',calc)});
 const rp=$('refPrice');if(rp)rp.addEventListener('input',drawCheck);
 calc();
+})();
+</script>
+<style>
+.wc{position:absolute;top:6px;right:6px;display:flex;gap:3px;z-index:5;opacity:.35;transition:opacity .15s}
+*:hover>.wc,.wc:focus-within{opacity:1}
+.wc button{width:22px;height:22px;padding:0;border-radius:6px;border:1px solid var(--line,#26314a);background:rgba(10,15,26,.75);color:#aebbd2;font-size:12px;line-height:1;cursor:pointer}
+.wc button:hover{color:#fff;border-color:#4a5f8a}
+.wc-host{position:relative}
+.wc-collapsed>.wc-body{display:none!important}
+#wcModal{position:fixed;inset:0;background:rgba(3,6,12,.82);z-index:99;display:none;align-items:center;justify-content:center;padding:18px}
+#wcModal.open{display:flex}
+#wcModalBox{background:#0d1424;border:1px solid #33456b;border-radius:16px;max-width:920px;width:100%;max-height:88vh;overflow:auto;padding:26px;position:relative}
+#wcToast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);background:#16213a;border:1px solid #3b5285;color:#e8eefb;border-radius:12px;padding:10px 14px;z-index:100;display:flex;gap:12px;align-items:center;transition:transform .25s;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+#wcToast.show{transform:translateX(-50%)}
+#wcToast button,#wcRestore{background:#22345c;color:#fff;border:1px solid #4a6db3;border-radius:8px;padding:5px 12px;cursor:pointer}
+#wcRestore{position:fixed;right:14px;bottom:14px;z-index:98;display:none}
+#wcZoomBar{position:absolute;top:10px;left:10px;display:flex;gap:4px;z-index:2}#wcZoomBar button{background:#22345c;color:#fff;border:1px solid #4a6db3;border-radius:8px;padding:6px 11px;cursor:pointer;font-size:15px}#wcZoomWrap{transform-origin:top center}
+@media(hover:none){.wc{opacity:.65}}
+</style>
+<div id="wcModal" role="dialog" aria-modal="true"><div id="wcModalBox"></div></div>
+<div id="wcToast"><span id="wcToastMsg">Card hidden</span><button type="button" id="wcUndo">Undo</button></div>
+<button type="button" id="wcRestore">↺ Restore hidden cards</button>
+<script>
+(function(){
+var KEY='kg-wc-hidden-'+location.pathname;
+function hidden(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}
+function save(a){localStorage.setItem(KEY,JSON.stringify(a));document.getElementById('wcRestore').style.display=a.length?'block':'none'}
+var lastHidden=null,toastT=null;
+function slug(s){return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,40)}
+function apply(){
+ var sel='.kpi,.sigcard,.subcard,.card,details.fold,.setup,.mitem,.near .box,.hero,.panel,section';
+ var hid=hidden(),counts={};
+ document.querySelectorAll(sel).forEach(function(el){
+  if(el.closest('#wcModal')||el.id==='wcModal')return;
+  if(el.querySelector(':scope > .wc'))return;
+  // skip plain wrapper sections whose only job is containing cards
+  if(el.tagName==='SECTION'&&el.querySelector('.kpi,.sigcard,.card,.subcard'))return;
+  var head=(el.querySelector('h1,h2,h3,summary,.k,.sub,b')||{}).textContent||el.className;
+  var base=el.tagName.toLowerCase()+'.'+(el.className||'').split(' ')[0]+':'+slug(head);
+  counts[base]=(counts[base]||0)+1;var id=base+'#'+counts[base];
+  el.dataset.wcId=id;el.classList.add('wc-host');
+  if(hid.indexOf(id)>-1)el.style.display='none';
+  var body;
+  if(el.tagName==='DETAILS'){body=el} // summary must stay direct child
+  else{body=document.createElement('div');body.className='wc-body';
+   while(el.firstChild)body.appendChild(el.firstChild);
+   el.appendChild(body)}
+  var bar=document.createElement('div');bar.className='wc';
+  bar.innerHTML='<button type="button" data-a="col" title="Collapse / expand" aria-label="Collapse or expand card">–</button><button type="button" data-a="pop" title="Pop out enlarged" aria-label="Pop out card">⧉</button><button type="button" data-a="x" title="Hide card" aria-label="Hide card">✕</button>';
+  el.appendChild(bar);
+  bar.addEventListener('click',function(e){
+   var b=e.target.closest('button');if(!b)return;e.stopPropagation();e.preventDefault();
+   if(b.dataset.a==='col'){el.classList.toggle('wc-collapsed');b.textContent=el.classList.contains('wc-collapsed')?'+':'–';if(el.tagName==='DETAILS')el.open=!el.classList.contains('wc-collapsed')}
+   if(b.dataset.a==='pop'){var m=document.getElementById('wcModal'),box=document.getElementById('wcModalBox');
+    box.innerHTML='';var c=body.cloneNode(true);c.querySelectorAll('.wc').forEach(function(x){x.remove()});
+    var zw=document.createElement('div');zw.id='wcZoomWrap';zw.appendChild(c);box.appendChild(zw);
+    var zb=document.createElement('div');zb.id='wcZoomBar';
+    zb.innerHTML='<button type="button" id="wcZOut" aria-label="Zoom out">−</button><button type="button" id="wcZoomLvl" title="Reset zoom">115%</button><button type="button" id="wcZIn" aria-label="Zoom in">+</button>';
+    box.appendChild(zb);setZoom(1.15);
+    zb.querySelector('#wcZIn').onclick=function(){setZoom(Z+.15)};
+    zb.querySelector('#wcZOut').onclick=function(){setZoom(Z-.15)};
+    zb.querySelector('#wcZoomLvl').onclick=function(){setZoom(1.15)};
+    var x=document.createElement('button');x.textContent='✕ Close';x.style.cssText='position:absolute;top:10px;right:10px;background:#22345c;color:#fff;border:1px solid #4a6db3;border-radius:8px;padding:6px 12px;cursor:pointer';
+    x.onclick=function(){m.classList.remove('open')};box.appendChild(x);m.classList.add('open')}
+   if(b.dataset.a==='x'){el.style.display='none';lastHidden=id;var a=hidden();if(a.indexOf(id)<0)a.push(id);save(a);
+    var t=document.getElementById('wcToast');document.getElementById('wcToastMsg').textContent='Card hidden';t.classList.add('show');
+    clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('show')},6000)}
+  });
+ });
+ save(hid);
+}
+document.getElementById('wcUndo').onclick=function(){
+ if(!lastHidden)return;save(hidden().filter(function(x){return x!==lastHidden}));
+ document.querySelectorAll('[data-wc-id="'+CSS.escape(lastHidden)+'"]').forEach(function(el){el.style.display=''});
+ document.getElementById('wcToast').classList.remove('show');lastHidden=null};
+document.getElementById('wcRestore').onclick=function(){save([]);
+ document.querySelectorAll('[data-wc-id]').forEach(function(el){el.style.display=''})};
+var _mb=document.getElementById('wcModalBox');
+_mb.addEventListener('wheel',function(e){if(e.ctrlKey||e.metaKey){e.preventDefault();setZoom(Z+(e.deltaY<0?.1:-.1))}},{passive:false});
+var _pd=0;_mb.addEventListener('touchmove',function(e){if(e.touches.length===2){e.preventDefault();var d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(_pd)setZoom(Z*d/_pd);_pd=d}},{passive:false});
+_mb.addEventListener('touchend',function(){_pd=0});
+document.getElementById('wcModal').addEventListener('click',function(e){if(e.target.id==='wcModal')e.target.classList.remove('open')});
+addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('wcModal').classList.remove('open')});
+var Z=1.15;
+function setZoom(z){Z=Math.max(.5,Math.min(3,z));var w=document.getElementById('wcZoomWrap');if(w)w.style.transform='scale('+Z+')';var l=document.getElementById('wcZoomLvl');if(l)l.textContent=Math.round(Z*100)+'%'}
+apply();
+var deb;new MutationObserver(function(){clearTimeout(deb);deb=setTimeout(apply,250)}).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
 </body></html>
