@@ -166,6 +166,12 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
 .fcard{flex:0 0 218px;background:var(--panel,#101623);border:1px solid var(--line);border-radius:12px;overflow:hidden;min-height:118px}
 .signal{max-width:1180px;margin:12px auto 0;padding:0 16px}.sigcard{border:2px solid var(--amber);border-radius:16px;padding:16px;background:linear-gradient(135deg,rgba(255,183,77,.14),var(--panel))}.sigbig{font-size:42px;font-weight:900;color:var(--amber)}.siggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:10px}.siggrid table{width:100%;border-collapse:collapse;font-size:13px}.siggrid td{padding:4px 6px;border-bottom:1px solid var(--line)}
 .subscribe{max-width:1180px;margin:18px auto;padding:0 16px}.subcard{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--panel);text-align:center}.subcard input{padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);margin:4px;min-width:200px}.subcard button{padding:11px 22px;border-radius:10px;border:0;background:var(--amber);font-weight:900;cursor:pointer}
+.social{display:inline-flex;gap:7px;align-items:center;flex-wrap:wrap}
+.social a{display:inline-flex;width:32px;height:32px;border:1px solid var(--line);border-radius:999px;align-items:center;justify-content:center;color:var(--muted);background:var(--panel2);transition:color .15s,border-color .15s,transform .15s}
+.social a:hover{color:var(--hc,#ffb74d);border-color:var(--hc,#ffb74d);transform:translateY(-1px)}
+.social svg{width:16px;height:16px;fill:currentColor}
+.social .stroke svg{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.foot-social{display:flex;justify-content:center;padding:14px 0 4px}
 </style></head><body>
 <header><div class="hbar">
  <div class="logo">ES<span>⚔</span>WAR ROOM</div><span id="bias" class="badge bear">—</span>
@@ -175,6 +181,14 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
  <span class="clock" id="clock" title="Pacific time">--:-- PT</span>
  <a class="gexlink" href="gex.html" style="font-weight:800;font-size:13.5px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--panel2)">GEX Desk γ</a>
  <a href="../" class="sub">Trading desk ↗</a>
+<nav class="social" aria-label="kgngoldie on social media">
+<a href="https://www.facebook.com/kgngoldie" target="_blank" rel="noopener" aria-label="kgngoldie on Facebook" title="Facebook" style="--hc:#1877f2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21.5v-7.2h2.4l.4-2.9h-2.8V9.5c0-.8.3-1.4 1.5-1.4h1.4V5.5c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5v2.5H8.6v2.9H11v7.2h2.5z"/></svg></a>
+<a class="stroke" href="https://www.instagram.com/kgngoldie" target="_blank" rel="noopener" aria-label="kgngoldie on Instagram" title="Instagram" style="--hc:#e1306c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://x.com/kgngoldie" target="_blank" rel="noopener" aria-label="kgngoldie on X" title="X" style="--hc:#ffffff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3l-6.7 7.7L22 21h-6.2l-4.8-6.3L5.4 21h-3l7.2-8.2L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.1h1.7L7.4 4.8H5.6l11.1 14.3z"/></svg></a>
+<a href="https://www.youtube.com/@kgngoldie" target="_blank" rel="noopener" aria-label="kgngoldie on YouTube" title="YouTube" style="--hc:#ff0033"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a>
+<a href="https://www.tiktok.com/@kgngoldie" target="_blank" rel="noopener" aria-label="kgngoldie on TikTok" title="TikTok" style="--hc:#25f4ee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.7 3.9 4v3c-1.5 0-2.9-.5-3.9-1.3v6.5c0 3.3-2.4 5.8-5.6 5.8A5.5 5.5 0 1 1 16.6 3zm0 3.4v8.8c0 1.6-1.1 2.8-2.6 2.8a2.5 2.5 0 1 1 2.6-2.5V6.4z"/></svg></a>
+<a class="stroke" href="mailto:kgngoldie@proton.me?subject=Subscribe%20ES%20WAR%20ROOM%20newsletter" aria-label="Subscribe to the kgngoldie newsletter by email" title="Newsletter" style="--hc:#ffb74d"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+</nav>
 </div></header>
 <section class="heart" aria-label="Key levels">
  <div class="kpis" id="kpis"></div>
@@ -359,6 +373,14 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
 <input id="subName" placeholder="Your name" aria-label="Name"><input id="subEmail" type="email" placeholder="Your email" aria-label="Email">
 <button id="subBtn">Subscribe</button><div class="sub" id="subMsg"></div></div></section>
 <footer id="foot"></footer>
+<div class="foot-social"><nav class="social" aria-label="kgngoldie on social media">
+<a href="https://www.facebook.com/kgngoldie" target="_blank" rel="noopener" aria-label="kgngoldie on Facebook" title="Facebook" style="--hc:#1877f2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21.5v-7.2h2.4l.4-2.9h-2.8V9.5c0-.8.3-1.4 1.5-1.4h1.4V5.5c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5v2.5H8.6v2.9H11v7.2h2.5z"/></svg></a>
+<a class="stroke" href="https://www.instagram.com/kgngoldie" target="_blank" rel="noopener" aria-label="kgngoldie on Instagram" title="Instagram" style="--hc:#e1306c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://x.com/kgngoldie" target="_blank" rel="noopener" aria-label="kgngoldie on X" title="X" style="--hc:#ffffff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3l-6.7 7.7L22 21h-6.2l-4.8-6.3L5.4 21h-3l7.2-8.2L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.1h1.7L7.4 4.8H5.6l11.1 14.3z"/></svg></a>
+<a href="https://www.youtube.com/@kgngoldie" target="_blank" rel="noopener" aria-label="kgngoldie on YouTube" title="YouTube" style="--hc:#ff0033"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a>
+<a href="https://www.tiktok.com/@kgngoldie" target="_blank" rel="noopener" aria-label="kgngoldie on TikTok" title="TikTok" style="--hc:#25f4ee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.7 3.9 4v3c-1.5 0-2.9-.5-3.9-1.3v6.5c0 3.3-2.4 5.8-5.6 5.8A5.5 5.5 0 1 1 16.6 3zm0 3.4v8.8c0 1.6-1.1 2.8-2.6 2.8a2.5 2.5 0 1 1 2.6-2.5V6.4z"/></svg></a>
+<a class="stroke" href="mailto:kgngoldie@proton.me?subject=Subscribe%20ES%20WAR%20ROOM%20newsletter" aria-label="Subscribe to the kgngoldie newsletter by email" title="Newsletter" style="--hc:#ffb74d"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+</nav></div>
 </main>
 <script>
 const $=id=>document.getElementById(id);let DATA=null,cur=null;
