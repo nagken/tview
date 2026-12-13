@@ -1,25 +1,25 @@
 {
- "asOfPT": "Sun Dec 13, 2026 \u00b7 12:20 PM PT",
+ "asOfPT": "Sun Dec 13, 2026 · 12:20 PM PT",
  "planDate": "2026-12-14",
- "signal": "HOLD \u2014 WAIT",
+ "signal": "HOLD — WAIT",
  "simple": "HOLD",
  "score": -9,
  "maxScore": 18,
  "scorePct": -50,
- "headline": "Short bias below 7,210 \u2014 but do not chase into 7,085 support",
+ "headline": "Short bias below 7,210 — but do not chase into 7,085 support",
  "reasons": [
-  "Bears control below 7210\u201315; 7316 above",
+  "Bears control below 7210–15; 7316 above",
   "SPY net GEX $-7.9bn/1% short gamma, flip 7,233 SPX-proxy",
-  "Hiked to 4.00\u20134.25%, 2027 dot 4.6% \u2014 hawkish",
-  "Nasdaq +1.09% Fri, Broadcom +9% \u2014 follow-through is the tell",
-  "Shutdown averted to Mar 19; G20/trade-truce headlines Mon\u2013Tue"
+  "Hiked to 4.00–4.25%, 2027 dot 4.6% — hawkish",
+  "Nasdaq +1.09% Fri, Broadcom +9% — follow-through is the tell",
+  "Shutdown averted to Mar 19; G20/trade-truce headlines Mon–Tue"
  ],
  "factors": [
   {
    "name": "Battle plan bias",
    "dir": -1,
    "weight": 3,
-   "note": "Bears control below 7210\u201315; 7316 above"
+   "note": "Bears control below 7210–15; 7316 above"
   },
   {
    "name": "Dealer gamma (GEX)",
@@ -31,13 +31,13 @@
    "name": "Fed / rates",
    "dir": -1,
    "weight": 2,
-   "note": "Hiked to 4.00\u20134.25%, 2027 dot 4.6% \u2014 hawkish"
+   "note": "Hiked to 4.00–4.25%, 2027 dot 4.6% — hawkish"
   },
   {
    "name": "Weekly trend / breadth",
    "dir": -1,
    "weight": 2,
-   "note": "SPX \u22123.2% week, Dow/Russell lag, narrow bounce"
+   "note": "SPX −3.2% week, Dow/Russell lag, narrow bounce"
   },
   {
    "name": "Dollar + yields",
@@ -49,31 +49,31 @@
    "name": "VIX / fear",
    "dir": 0,
    "weight": 1,
-   "note": "VIX 23.3 elevated but \u221211% Fri; extreme fear = contrarian fuel"
+   "note": "VIX 23.3 elevated but −11% Fri; extreme fear = contrarian fuel"
   },
   {
    "name": "Chips / AI bounce",
    "dir": 1,
    "weight": 2,
-   "note": "Nasdaq +1.09% Fri, Broadcom +9% \u2014 follow-through is the tell"
+   "note": "Nasdaq +1.09% Fri, Broadcom +9% — follow-through is the tell"
   },
   {
    "name": "Weekend policy relief",
    "dir": 1,
    "weight": 1,
-   "note": "Shutdown averted to Mar 19; G20/trade-truce headlines Mon\u2013Tue"
+   "note": "Shutdown averted to Mar 19; G20/trade-truce headlines Mon–Tue"
   },
   {
    "name": "Oil / geopolitics",
    "dir": 1,
    "weight": 1,
-   "note": "WTI \u22125.8% to $77.20 drains war premium, helps inflation optics"
+   "note": "WTI −5.8% to $77.20 drains war premium, helps inflation optics"
   },
   {
    "name": "BTC / risk appetite",
    "dir": -1,
    "weight": 1,
-   "note": "BTC ~$46.8K, well below averages \u2014 no risk-on confirm"
+   "note": "BTC ~$46.8K, well below averages — no risk-on confirm"
   },
   {
    "name": "Event risk this week",
@@ -83,14 +83,14 @@
   }
  ],
  "triggers": [
-  "BUY trigger: test 7,085 \u2192 recover 7,096 (Failed Breakdown), then 7,108/7,136 reclaim",
-  "SELL/HOLD: rallies fail below 7,210\u201315 shelf; 7,316 flips control to bulls",
-  "Danger: lose 7,015 and 6,994 FB fails \u2192 deep quality 6,785\u201390"
+  "BUY trigger: test 7,085 → recover 7,096 (Failed Breakdown), then 7,108/7,136 reclaim",
+  "SELL/HOLD: rallies fail below 7,210–15 shelf; 7,316 flips control to bulls",
+  "Danger: lose 7,015 and 6,994 FB fails → deep quality 6,785–90"
  ],
  "levels": {
-  "bearLine": "7,210\u201315",
-  "actionable": "7,085 \u2192 7,096",
-  "defend": "7,015 \u00b7 6,994",
+  "bearLine": "7,210–15",
+  "actionable": "7,085 → 7,096",
+  "defend": "7,015 · 6,994",
   "gexFlip": 7233,
   "putWall": 7000,
   "callWall": 7200
@@ -98,28 +98,33 @@
  "events": [
   {
    "when": "Mon Dec 14",
-   "what": "ES contract roll 3:00 PM PT \u00b7 Oracle earnings after close \u00b7 G20 Miami",
-   "why": "AI/financing test"
+   "what": "ES contract roll 3:00 PM PT · Oracle earnings after close · G20 Miami",
+   "why": "AI/financing test",
+   "at": "2026-12-14T15:00:00-08:00"
   },
   {
-   "when": "Tue Dec 15 \u00b7 5:30 AM PT",
+   "when": "Tue Dec 15 · 5:30 AM PT",
    "what": "November PPI + Empire State",
-   "why": "Inflation after hawkish Fed"
+   "why": "Inflation after hawkish Fed",
+   "at": "2026-12-15T05:30:00-08:00"
   },
   {
-   "when": "Wed Dec 16 \u00b7 5:30 AM PT",
-   "what": "Retail sales \u00b7 industrial production \u00b7 flash PMIs",
-   "why": "Consumer + growth"
+   "when": "Wed Dec 16 · 5:30 AM PT",
+   "what": "Retail sales · industrial production · flash PMIs",
+   "why": "Consumer + growth",
+   "at": "2026-12-16T05:30:00-08:00"
   },
   {
    "when": "Thu Dec 17",
-   "what": "BoE 4:00 AM PT \u00b7 ECB 5:15 AM PT \u00b7 jobless claims/housing 5:30 AM PT \u00b7 Micron + Nike after close",
-   "why": "3 central banks + chips"
+   "what": "BoE 4:00 AM PT · ECB 5:15 AM PT · jobless claims/housing 5:30 AM PT · Micron + Nike after close",
+   "why": "3 central banks + chips",
+   "at": "2026-12-17T04:00:00-08:00"
   },
   {
    "when": "Fri Dec 18",
-   "what": "Quad witching + index rebalance \u00b7 Michigan sentiment 7:00 AM PT",
-   "why": "Gamma reset, heavy volume"
+   "what": "Quad witching + index rebalance · Michigan sentiment 7:00 AM PT",
+   "why": "Gamma reset, heavy volume",
+   "at": "2026-12-18T07:00:00-08:00"
   }
  ],
  "correlations": [
@@ -132,8 +137,8 @@
   {
    "asset": "BTC",
    "close": "~$46,800",
-   "day": "\u22120.3%",
-   "read": "No confirm \u2014 fragile"
+   "day": "−0.3%",
+   "read": "No confirm — fragile"
   },
   {
    "asset": "Gold",
@@ -144,25 +149,25 @@
   {
    "asset": "WTI Oil",
    "close": "$77.20",
-   "day": "\u22125.8%",
+   "day": "−5.8%",
    "read": "War premium out"
   },
   {
    "asset": "DXY",
    "close": "105.49",
-   "day": "\u22120.2%",
+   "day": "−0.2%",
    "read": "Still near highs = headwind"
   },
   {
    "asset": "US 10Y",
    "close": "4.88%",
-   "day": "\u22125bp",
+   "day": "−5bp",
    "read": "Relief, watch reversal"
   },
   {
    "asset": "VIX",
    "close": "23.25",
-   "day": "\u221211.4%",
+   "day": "−11.4%",
    "read": "Fear easing, still >20"
   }
  ],
@@ -172,5 +177,6 @@
   "https://terraworldnews.com/en/news/2026/12/13/wallstreet",
   "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-11/"
  ],
- "disclaimer": "Education only, not financial advice. Signal is a transparent scorecard, not a guarantee."
+ "disclaimer": "Education only, not financial advice. Signal is a transparent scorecard, not a guarantee.",
+ "asOfISO": "2026-12-13T12:20:00-08:00"
 }

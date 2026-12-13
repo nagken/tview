@@ -185,6 +185,7 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
  .hbar .social{order:9;width:100%;justify-content:flex-start}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fresh{display:inline-flex;font-size:11px;font-weight:750;padding:3px 9px;border-radius:999px;border:1px solid rgba(61,220,151,.45);color:#3ddc97;background:rgba(61,220,151,.08)}.fresh.stale{border-color:rgba(255,183,77,.7);color:#ffb74d;background:rgba(255,183,77,.12)}
 </style></head><body>
 <header><div class="hbar">
  <div class="logo">ES<span>⚔</span>WAR ROOM</div><span class="badge short" id="regimeBadge">GEX</span>
@@ -203,7 +204,7 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
 <main>
  <div class="eyebrow">Options positioning · next ~35 days of expirations</div>
  <h1>GEX Desk — where dealer hedging pushes price</h1>
- <div class="sub" id="asof">Loading…</div>
+ <div class="sub" id="asof">Loading…</div><div style="margin:8px 0"><span class="fresh" id="gexFresh">GEX · Nasdaq delayed · SPX = SPY×10 proxy</span></div>
  <div class="lean" id="headline">Loading gamma levels…</div>
 
  <section class="kpis" id="heroKpis" aria-busy="true"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></section>
@@ -587,6 +588,11 @@ fetch('chain.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);re
 
 fetch('gex.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
  .then(d=>{DATA=d;
+  (function(){var el=document.getElementById('gexFresh');if(el&&d.generated){var ymd=d.generated.slice(0,10);
+   var today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+   var dt=new Date(ymd+'T12:00:00Z'),tt=new Date(today+'T12:00:00Z'),n=0;
+   while(dt<tt){dt=new Date(dt.getTime()+864e5);var w=dt.getUTCDay();if(w>0&&w<6)n++}
+   el.classList.toggle('stale',n>1);el.textContent=(n>1?'⚠ STALE · ':'● FRESH · ')+'GEX + chain · Nasdaq delayed · '+d.asOfPT+' · SPX = SPY×10 proxy';}})();
   $('asof').textContent=`As of ${d.asOfPT} · ${d.tickers.length} tickers · expirations ≤${d.horizonDays} days`+
    (d.failures&&d.failures.length?` · failed: ${d.failures.map(f=>f.symbol).join(', ')}`:'');
   $('assumptions').innerHTML=(d.assumptions||[]).map(a=>`<li>${esc(a)}</li>`).join('');

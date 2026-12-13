@@ -238,6 +238,33 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
  .hbar .social{order:9;width:100%;justify-content:flex-start}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ===== P0/P1 trust + declutter ===== */
+.fresh{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:750;padding:3px 9px;border-radius:999px;border:1px solid rgba(61,220,151,.45);color:#3ddc97;background:rgba(61,220,151,.08);white-space:nowrap}
+.fresh.stale{border-color:rgba(255,183,77,.7);color:#ffb74d;background:rgba(255,183,77,.12)}
+.fresh.proxy{border-color:var(--line);color:var(--muted);background:rgba(255,255,255,.04)}
+.freshrow{display:flex;gap:7px;flex-wrap:wrap;margin:2px 0 10px}
+.tools{max-width:1180px;margin:14px auto 0;padding:0 16px}
+.toolgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.toolcard{border:1px solid var(--line);border-radius:16px;padding:18px;background:linear-gradient(175deg,rgba(255,255,255,.035),transparent 34%),rgba(17,22,31,.92);box-shadow:0 12px 32px rgba(0,0,0,.30)}
+.toolcard h3{margin:0 0 4px;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}
+.regimebig{font-size:34px;font-weight:900;letter-spacing:-.5px;margin:4px 0}
+.countbig{font-size:30px;font-weight:900;font-variant-numeric:tabular-nums;margin:4px 0}
+.why{color:var(--muted);font-size:13.5px;line-height:1.55;margin:6px 0 0}
+.calcgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.calcgrid label{font-size:11px;font-weight:750;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);display:block}
+.calcgrid input{width:100%;box-sizing:border-box;margin-top:4px;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}
+.calcres{margin-top:14px;font-size:15px;line-height:1.7}.calcres b{font-size:19px}
+.check{list-style:none;margin:12px 0 0;padding:0}.check li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:14px}
+.check li:last-child{border-bottom:0}.check .st{font-weight:850;white-space:nowrap}
+details.fold{border:1px solid var(--line);border-radius:14px;background:rgba(0,0,0,.16);margin-top:12px;overflow:hidden}
+details.fold>summary{cursor:pointer;padding:13px 15px;font-weight:850;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:44px}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary:after{content:"▶";color:#ffd21f;font-size:12px;transition:transform .25s}
+details.fold[open]>summary:after{transform:rotate(90deg)}
+details.fold .foldbody{padding:2px 15px 15px}
+main .card{margin-top:18px}
+@media(max-width:760px){.toolgrid{grid-template-columns:1fr}.regimebig{font-size:29px}.countbig{font-size:26px}}
 </style></head><body>
 <header><div class="hbar">
  <div class="logo">ES<span>⚔</span>WAR ROOM</div><span id="bias" class="badge bear">—</span>
@@ -256,11 +283,22 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
 <a class="stroke" href="mailto:kgngoldie@proton.me?subject=Subscribe%20ES%20WAR%20ROOM%20newsletter" aria-label="Subscribe to the kgngoldie newsletter by email" title="Newsletter" style="--hc:#ffb74d"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
 </nav>
 </div></header>
-<section class="heart" aria-label="Key levels">
+<section class="heart" aria-label="Key levels"><div class="freshrow" id="freshPlan" aria-label="Data freshness"></div>
  <div class="kpis" id="kpis" aria-busy="true"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
  <div class="near" id="near"></div>
 </section>
 <section class="signal" aria-label="Buy hold sell signal"><div class="sigcard skel" id="sigCard" aria-busy="true" style="padding:16px">Loading signal…</div></section>
+<section class="tools" aria-label="Regime, countdown and risk tools"><div class="toolgrid">
+<div class="toolcard" id="regimeCard"><h3>🧭 Market regime</h3><div class="regimebig" id="regimeBig">Loading…</div><p class="why" id="regimeWhy"></p><div class="freshrow" id="freshRegime" style="margin-top:12px"></div></div>
+<div class="toolcard"><h3>⏳ Next event · Pacific</h3><div class="countbig" id="evCount">—</div><p class="why" id="evNext">Loading calendar…</p></div>
+<div class="toolcard"><h3>🎯 Setup validity · vs your ES price</h3><ul class="check" id="setupCheck"><li>Enter ES price above ↑</li></ul><p class="why">Uses the ES price box in the header. No price entered = plan reference.</p></div>
+<div class="toolcard"><h3>🧮 Position size · risk first</h3><div class="calcgrid">
+<div><label>Account $</label><input id="rcAcct" type="number" value="25000" min="0"></div>
+<div><label>Risk %</label><input id="rcRisk" type="number" value="1" step="0.1" min="0"></div>
+<div><label>Entry</label><input id="rcEntry" type="number" step="0.25" placeholder="7096"></div>
+<div><label>Stop</label><input id="rcStop" type="number" step="0.25" placeholder="7085"></div></div>
+<div class="calcres" id="rcOut">Enter entry + stop.</div><p class="why">ES = $50/pt · MES = $5/pt. Size rounds down. Education only.</p></div>
+</div></section>
 <div class="tape"><div class="tradingview-widget-container">
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
 {"symbols":[
@@ -276,7 +314,7 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
  "showSymbolLogo":true,"colorTheme":"dark","isTransparent":true,"displayMode":"adaptive","locale":"en"}
 </script></div></div>
 <section class="futures" aria-label="Futures prices">
- <div class="flabel">⚔ Futures · /ES /NQ /BTC /GC Gold /CL Oil · live <span style="text-transform:none;letter-spacing:0;font-weight:600">(CFD proxy — futures symbols unlicensed for embed)</span></div>
+ <div class="flabel">⚔ Futures · /ES /NQ /BTC /GC Gold /CL Oil · live <span style="text-transform:none;letter-spacing:0;font-weight:600">(CFD proxy — futures symbols unlicensed for embed)</span> <span class="fresh proxy">PROXY · not tradable ES</span></div>
  <div class="frow">
   <div class="fcard"><div style="padding:7px 10px 0;font-size:11px;font-weight:800;letter-spacing:1px;color:var(--muted)">/ES · S&P 500</div><div class="tradingview-widget-container">
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
@@ -307,11 +345,11 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
  <div class="lean" id="lean"></div>
  <section class="mascot" id="mascot" aria-label="Mascot of the day"></section>
 
- <section class="card"><h2><span>Live chart</span><span class="tabs" id="tabs"></span></h2>
+ <section class="card"><h2><span>Live chart <span class="fresh proxy">SPX/SPY proxy · basis differs</span></span><span class="tabs" id="tabs"></span></h2>
   <div class="tv" id="tv"></div>
   <div class="body sub" style="padding-top:10px">Chart is SPX / SPY — the ES futures symbol (ES1!) is not licensed for embedded widgets, so it errors here. SPX tracks ES within a few points of basis; use the ladder and level lists for exact ES prices, and the Pine Script below on your own ES1! chart.</div></section>
  <section class="card" id="chainCard">
-  <h2 id="chainToggle" title="Collapse / expand chain"><span><span class="chev" id="chainChev">▶</span> Option Chain · thinkorswim Trade Grid</span><span id="chainAsOf">tap to expand · SPY QQQ DIA IWM + Mag7</span></h2>
+  <h2 id="chainToggle" title="Collapse / expand chain"><span><span class="chev" id="chainChev">▶</span> Option Chain · thinkorswim Trade Grid</span><span><span class="fresh proxy" data-fresh="chain">chain · delayed</span> <span id="chainAsOf">tap to expand</span></span></h2>
   <div id="chainBody">
   <div class="tosbar">
    <select id="chainTicker" class="symbox" aria-label="Chain ticker"></select>
@@ -343,32 +381,30 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
  </section>
 
  <div class="grid"><div>
-  <section class="card"><h2><span>Level ladder · markers &amp; zones</span><span>ES levels · exact from plan</span></h2>
+  <section class="card"><h2><span>Level ladder</span><span class="fresh" data-fresh="plan">ES levels · exact</span></h2>
    <svg id="ladder" role="img" aria-label="ES level ladder chart"></svg></section>
   <section class="card"><h2>Actionable setups</h2><div class="setups" id="setups"></div></section>
  </div><div>
-  <section class="card"><h2>The read</h2><div class="body"><ul id="summary"></ul></div></section>
-  <section class="card"><h2>Scenario paths</h2><div class="body">
+  <details class="fold"><summary>📖 The read</summary><div class="foldbody"><div class="body"><ul id="summary"></ul></div></div></details>
+  <details class="fold"><summary>🛣 Scenario paths</summary><div class="foldbody"><div class="body">
     <div class="sub">BULL PATH — reclaim by reclaim</div><div class="path" id="bullPath"></div>
     <div class="sub" style="margin-top:13px">BEAR PATH — support cascade</div><div class="path" id="bearPath"></div>
-    <p class="sub">No prediction: plan the zones, let price pick the path, react level to level.</p></div></section>
-  <section class="card"><h2>How we got here</h2><div class="body"><div class="tl" id="timeline"></div></div></section>
-  <section class="card"><h2>Method in one line</h2><div class="body">
+    <p class="sub">No prediction: plan the zones, let price pick the path, react level to level.</p></div></div></details>
+  <details class="fold"><summary>🕘 How we got here</summary><div class="foldbody"><div class="body"><div class="tl" id="timeline"></div></div></div></details>
+  <details class="fold"><summary>🧠 Method in one line</summary><div class="foldbody"><div class="body">
     <div class="flow"><span class="f">Elevator down</span><span class="arrow">→</span><span class="f">Failed Breakdown</span><span class="arrow">→</span><span class="f">Short squeeze</span><span class="arrow">→</span><span class="f">Back-test the shelf</span></div>
-    <ul id="notes"></ul></div></section>
+    <ul id="notes"></ul></div></div></details>
  </div></div>
 
- <section class="card"><h2><span>All levels</span><span>
-   <button class="ghost" id="copyLevels">Copy levels</button>
-   <button id="pineBtn">TradingView Pine Script</button></span></h2>
+ <details class="fold"><summary>📐 All levels + Pine Script</summary><div class="foldbody">
   <div class="levels">
    <div><div class="lvl" style="color:var(--muted)"><b>RESISTANCE ↑</b><span>from ref</span></div><div id="res"></div></div>
    <div><div class="lvl" style="color:var(--muted)"><b>SUPPORT ↓</b><span>from ref</span></div><div id="sup"></div></div>
   </div>
   <div class="body"><textarea id="pine" readonly></textarea></div>
- </section>
+ </div></details>
 
- <section class="card"><h2><span>Session clock · Pacific</span><span>All times PT</span></h2><div class="body">
+ <details class="fold"><summary>🕐 Session clock · Pacific</summary><div class="foldbody"><div class="body">
   <div class="path">
    <span class="step">ES Globex opens 3:00 PM PT</span><span class="arrow">→</span>
    <span class="step">Cash open 6:30 AM PT</span><span class="arrow">→</span>
@@ -378,9 +414,9 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
    <span class="step">Cash close 1:00 PM PT</span>
   </div>
   <p class="sub">Plan times are quoted in ET in the original; this page converts the rhythm to Pacific. FOMC decisions land 11:00 AM PT, press conference 11:30 AM PT. The daily battle plan usually updates around 11:00 AM–12:00 PM PT.</p>
- </div></section>
+ </div></div></details>
 
- <section class="card"><h2><span>Global picture · indices, Mag7, yields, crypto, oil, gold</span><span>Live · TradingView</span></h2>
+ <details class="fold"><summary>🌐 Global picture</summary><div class="foldbody">
   <div class="tradingview-widget-container" style="height:560px">
   <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js" async>
   {"colorTheme":"dark","dateRange":"1D","showChart":true,"locale":"en","isTransparent":true,
@@ -405,9 +441,9 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
       {"s":"TVC:USOIL","d":"WTI crude oil"},{"s":"TVC:UKOIL","d":"Brent crude"}]}]}
   </script></div>
   <div class="body sub">How to read it in 10 seconds: yields up + dollar up = headwind for ES. VIX above 20 = nervous tape, smaller size. Mag7 green while SPX red = narrow leadership, rallies fragile. Oil spiking on geopolitics = inflation fear, Fed stays hawkish.</div>
- </section>
+ </div></details>
 
- <section class="card"><h2><span>Macro briefing · Fed, Trump, geopolitics</span><span id="macroAsOf"></span></h2>
+ <details class="fold"><summary>🌍 Macro briefing</summary><div class="foldbody">
   <div class="macro" id="macro"></div>
   <div class="body sub">Curated each day with the plan. Live headlines below; Trump posts move fast — check
    <a href="https://x.com/realDonaldTrump" target="_blank" rel="noopener">@realDonaldTrump on X</a> and
@@ -417,9 +453,9 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
   {"feedMode":"all_symbols","isTransparent":true,"displayMode":"regular","width":"100%","height":"480",
    "colorTheme":"dark","locale":"en"}
   </script></div>
- </section>
+ </div></details>
 
- <section class="card"><h2>Learn the method · 60-second education</h2>
+ <details class="fold"><summary>🎓 Learn the method</summary><div class="foldbody">
   <div class="body"><b>Read this page in 60 seconds:</b> 1) Bias badge — who controls. 2) Lean — the one path that matters. 3) Nearest support/resistance — where you are. 4) Ladder — zones and markers. 5) Setups — only trade a trigger, never a prediction. 6) Global picture — is the wind with you or against you?</div>
   <div class="learn">
    <details><summary>Failed Breakdown — the core setup</summary><p>Price flushes below a well-known low, traps breakout shorts, then recovers the low. Institutions use those trapped shorts as fuel and price rips the other way. Entry is on the recovery, never by catching the falling knife before it.</p></details>
@@ -433,7 +469,7 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
    <details><summary>Contract roll</summary><p>ES futures expire quarterly. Volume rolls to the next contract (Dec → Mar) around the third Friday. Prices can gap a few points between contracts, so levels get re-based after the roll. TradingView ticker stays ES1!.</p></details>
    <details><summary>Risk rules that keep you alive</summary><p>One or two A+ trades a day. After a win, profit-protection mode: ride the runner, do nothing. Two losses, quit for the day. Never let a green trade go red. Size so a normal stop is boring, not emotional.</p></details>
   </div>
- </section>
+ </div></details>
  <section class="subscribe"><div class="subcard"><h2>📬 Subscribe to our newsletter</h2>
 <p class="sub">Daily battle plan, no spam, unsubscribe anytime</p>
 <input id="subName" placeholder="Your name" aria-label="Name"><input id="subEmail" type="email" placeholder="Your email" aria-label="Email">
@@ -766,14 +802,17 @@ boot().catch(e=>{$('title').textContent='Could not load data.json';console.error
 fetch('signal.json?ts='+Date.now()).then(r=>r.json()).then(g=>{
  const col=g.simple==='BUY'?'#26a69a':g.simple==='SELL'?'#ef5350':'#ffb74d';
  $('sigCard').classList.remove('skel');$('sigCard').style.borderColor=col;
- $('sigCard').innerHTML=`<div class="sub">⚔ SIGNAL · ${esc(g.asOfPT)} · scorecard, education only</div>
+ const whyHold=g.simple==='HOLD'?'No trade worth chasing here: bias is down, but price is near support — shorting into it is poor location, buying needs a reclaim first.':g.simple==='BUY'?'Trade only on the trigger, sized by risk — not on hope.':'Short bias, but only on failed rallies at resistance — never chase breakdowns into support.';
+ $('sigCard').innerHTML=`<div class="sub">⚔ SIGNAL · education only</div>
  <div class="sigbig" style="color:${col}">${esc(g.simple)} · ${esc(g.signal)} <span style="font-size:20px">${g.scorePct}/100</span></div>
- <b>${esc(g.headline)}</b><ul>${g.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
- <div>${g.triggers.map(t=>`<div>▸ ${esc(t)}</div>`).join('')}</div>
+ <b>${esc(g.headline)}</b>
+ <p class="why" style="color:var(--text)"><b>Trade / no-trade:</b> ${whyHold}</p>
+ <div style="margin-top:8px">${g.triggers.map(t=>`<div>▸ ${esc(t)}</div>`).join('')}</div>
+ <div class="freshrow" style="margin-top:12px"><span class="fresh" data-fresh="signal">signal · ${esc(g.asOfPT)}</span><span class="fresh proxy">scorecard · not a guarantee</span></div>
  <div class="siggrid"><div class="evwrap" id="evWrap"><button type="button" class="evhead" id="evToggle" aria-expanded="false" aria-controls="evBody" title="Collapse / expand events calendar"><span><span class="chev" id="evChev">▶</span> 📅 Events this week</span><span class="hint" id="evHint">tap to expand</span></button><div class="evbody" id="evBody"><div class="evinner"><table>${g.events.map(e=>`<tr><td>${esc(e.when)}</td><td>${esc(e.what)}</td></tr>`).join('')}</table></div></div></div>
- <div><b>🔗 Correlations · ${esc(g.corrAsOf)}</b><table>${g.correlations.map(c=>`<tr><td>${esc(c.asset)}</td><td>${esc(c.close)} ${esc(c.day)}</td><td>${esc(c.read)}</td></tr>`).join('')}</table></div>
- <div><b>Scorecard</b><table>${g.factors.map(f=>`<tr><td>${f.dir>0?'🟢':f.dir<0?'🔴':'🟡'} ${esc(f.name)} ×${f.weight}</td><td>${esc(f.note)}</td></tr>`).join('')}</table></div></div>
- <div class="sub">${esc(g.disclaimer)}</div>`;
+ <details class="fold"><summary>🔗 Correlations · ${esc(g.corrAsOf)}</summary><div class="foldbody"><table>${g.correlations.map(c=>`<tr><td>${esc(c.asset)}</td><td>${esc(c.close)} ${esc(c.day)}</td><td>${esc(c.read)}</td></tr>`).join('')}</table></div></details>
+ <details class="fold"><summary>🧾 Scorecard · why this score</summary><div class="foldbody"><ul>${g.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul><table>${g.factors.map(f=>`<tr><td>${f.dir>0?'🟢':f.dir<0?'🔴':'🟡'} ${esc(f.name)} ×${f.weight}</td><td>${esc(f.note)}</td></tr>`).join('')}</table></div></details></div>
+ <div class="sub" style="margin-top:10px">${esc(g.disclaimer)}</div>`;
  const evT=$('evToggle');if(evT)evT.onclick=()=>{const w=$('evWrap');w.classList.toggle('open');const open=w.classList.contains('open');evT.setAttribute('aria-expanded',open);$('evHint').textContent=open?'tap to collapse':'tap to expand';};
 }).catch(e=>{$('sigCard').textContent='Signal unavailable';});
 $('subBtn').onclick=()=>{const n=$('subName').value.trim(),e=$('subEmail').value.trim();
@@ -800,6 +839,94 @@ var cp=document.getElementById('copyLink');
 if(cp)cp.onclick=function(){var u='https://nagken.github.io/tview/letters/';
  if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){cp.textContent='Copied ✓';setTimeout(function(){cp.textContent='Copy link'},1800)});
  else prompt('Copy this link:',u);};
+})();
+</script>
+
+<script>
+(function(){
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function ptToday(){return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}
+function tradingAge(ymd){ // weekdays after ymd up to PT today
+ if(!ymd)return 99;let d=new Date(ymd.slice(0,10)+'T12:00:00Z');const t=new Date(ptToday()+'T12:00:00Z');let n=0;
+ while(d<t){d=new Date(d.getTime()+864e5);const w=d.getUTCDay();if(w>0&&w<6)n++}return n}
+function badge(label,ymd,extra){const a=tradingAge(ymd),stale=a>1;
+ return `<span class="fresh${stale?' stale':''}" title="Trading days old: ${a}">${stale?'⚠ STALE':'● FRESH'} · ${esc(label)}${extra?' · '+esc(extra):''}</span>`}
+function paintFresh(kind,label,ymd){document.querySelectorAll('[data-fresh="'+kind+'"]').forEach(el=>{
+ const a=tradingAge(ymd);el.classList.toggle('stale',a>1);el.classList.remove('proxy');
+ el.textContent=(a>1?'⚠ STALE · ':'● ')+label;})}
+let SIG=null,PLAN=null;
+Promise.all([fetch('data.json?ts='+Date.now()).then(r=>r.json()).catch(()=>null),
+ fetch('signal.json?ts='+Date.now()).then(r=>r.json()).catch(()=>null),
+ fetch('gex.json?ts='+Date.now()).then(r=>r.json()).catch(()=>null)]).then(([data,sig,gex])=>{
+ SIG=sig;PLAN=data&&data.letters?[...data.letters].sort((a,b)=>b.planDate.localeCompare(a.planDate))[0]:null;
+ const fp=$('freshPlan');let fh='';
+ if(PLAN)fh+=badge('plan for '+PLAN.planDate,PLAN.planDate,'letter '+(data.updated||''));
+ if(sig)fh+=badge('signal',sig.asOfISO||sig.planDate,sig.asOfPT);
+ if(gex)fh+=badge('GEX + chain · Nasdaq delayed',(gex.generated||'').slice(0,10),gex.asOfPT);
+ fh+='<span class="fresh proxy">charts/futures = CFD proxy · not real-time ES</span>';
+ if(fp)fp.innerHTML=fh;
+ if(PLAN)paintFresh('plan','plan '+PLAN.planDate,PLAN.planDate);
+ if(sig)paintFresh('signal','signal · '+sig.asOfPT,sig.asOfISO||sig.planDate);
+ if(gex)paintFresh('chain','chain delayed · '+gex.asOfPT,(gex.generated||'').slice(0,10));
+ // regime
+ const spy=gex&&gex.tickers?gex.tickers.find(t=>t.symbol==='SPY'):null;
+ const vixC=sig&&sig.correlations?sig.correlations.find(c=>/VIX/.test(c.asset)):null;
+ const vix=vixC?parseFloat(vixC.close):null,score=sig?sig.scorePct:0;
+ const shortG=spy&&spy.netGEX<0;
+ let regime,rc,why;
+ if(score<=-35&&(vix==null||vix>=20)) {regime='🔴 Risk-Off';rc='#ff8a87';
+  why=`Score ${score}/100, ${shortG?'dealers short gamma (moves amplify)':'gamma neutral'}, VIX ${vix??'—'} elevated. Defense first: smaller size, wait for triggers, no chasing.`}
+ else if(score>=35&&(!shortG)) {regime='🟢 Risk-On';rc='#3ddc97';
+  why=`Score ${score}/100 with supportive gamma${vix!=null?', VIX '+vix:''}. Dips are buyable at levels — still size by risk.`}
+ else {regime='🟡 Chop / Transition';rc='#ffb74d';
+  why=`Score ${score}/100${shortG?', short gamma underneath':''}${vix!=null?', VIX '+vix:''}. Mixed tape: trade levels only, expect false breaks both ways.`}
+ $('regimeBig').textContent=regime;$('regimeBig').style.color=rc;$('regimeWhy').textContent=why;
+ $('freshRegime').innerHTML=(gex?badge('GEX delayed',(gex.generated||'').slice(0,10),gex.asOfPT):'')+
+  (spy?`<span class="fresh proxy">SPY flip ${spy.flip} · SPX-proxy ≈ ${Math.round(spy.flip*10).toLocaleString()}</span>`:'');
+ // countdown
+ const evs=(sig&&sig.events||[]).filter(e=>e.at).map(e=>({...e,t:new Date(e.at)})).sort((a,b)=>a.t-b.t);
+ function tick(){const now=new Date(),nx=evs.find(e=>e.t>now);
+  if(!nx){$('evCount').textContent='—';$('evNext').textContent='No upcoming event in calendar.';return}
+  let ms=nx.t-now;const d=Math.floor(ms/864e5),hh=Math.floor(ms%864e5/36e5),mm=Math.floor(ms%36e5/6e4),ss=Math.floor(ms%6e4/1e3);
+  $('evCount').textContent=(d?d+'d ':'')+String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0')+':'+String(ss).padStart(2,'0');
+  $('evNext').innerHTML='<b>'+esc(nx.what)+'</b><br>'+esc(nx.when)+' · '+esc(nx.why||'');}
+ tick();setInterval(tick,1000);
+ drawCheck();
+});
+function num(x){const m=String(x||'').replace(/,/g,'').match(/[0-9]+(\.[0-9]+)?/g);return m?m.map(Number):[]}
+function drawCheck(){
+ const el=$('setupCheck');if(!el||!SIG)return;
+ const inp=parseFloat(($('refPrice')||{}).value);
+ const refP=isNaN(inp)?(PLAN?PLAN.reference:null):inp;
+ const L=SIG.levels||{},bear=num(L.bearLine)[0],act=num(L.actionable),def=num(L.defend),flip=L.gexFlip;
+ if(refP==null){el.innerHTML='<li>Enter ES price above ↑</li>';return}
+ const d=(x)=>x==null?'—':((x-refP>=0?'+':'')+Math.round(x-refP)+' pts');
+ const row=(label,ok,detail)=>`<li><span>${label}<br><span class="why">${detail}</span></span><span class="st" style="color:${ok?'#3ddc97':'#ffb74d'}">${ok?'✓ YES':'✗ NO'}</span></li>`;
+ el.innerHTML=
+  row('Below bear line '+(L.bearLine||''),bear!=null&&refP<bear,'ref '+refP.toLocaleString()+' · line '+d(bear))+
+  row('At first actionable '+(L.actionable||''),act.length&&Math.abs(refP-act[0])<=15,'trigger '+d(act[0])+' · recover '+(act[1]||'—'))+
+  row('Defense intact '+(L.defend||''),def.length&&refP>def[def.length-1],'defense '+d(def[0])+' · line in sand '+(def[def.length-1]||'—'))+
+  row('Above gamma flip '+(flip?flip.toLocaleString():''),flip!=null&&refP>flip,'flip '+d(flip)+' · SPX-proxy, basis excluded');
+ const en=$('rcEntry');if(en&&!en.value&&act[1])en.value=act[1];
+ const st=$('rcStop');if(st&&!st.value&&act[0])st.value=act[0]-5;
+ calc();
+}
+function calc(){
+ const out=$('rcOut');if(!out)return;
+ const acct=parseFloat($('rcAcct').value),risk=parseFloat($('rcRisk').value),
+       en=parseFloat($('rcEntry').value),st=parseFloat($('rcStop').value);
+ if(!(acct>0&&risk>0&&en>0&&st>0&&en!==st)){out.textContent='Enter account, risk %, entry + stop.';return}
+ const pts=Math.abs(en-st),budget=acct*risk/100;
+ const es=Math.floor(budget/(pts*50)),mes=Math.floor(budget/(pts*5));
+ out.innerHTML=`Risk budget <b>$${budget.toLocaleString(undefined,{maximumFractionDigits:0})}</b> · stop ${pts.toFixed(2)} pts<br>`+
+  `ES: <b>${es}</b> contract${es===1?'':'s'} (max loss $${(es*pts*50).toLocaleString()})<br>`+
+  `MES: <b>${mes}</b> contract${mes===1?'':'s'} (max loss $${(mes*pts*5).toLocaleString()})`+
+  (es===0?'<br><span style="color:#ffb74d">⚠ 1 ES risks more than budget — use MES or skip.</span>':'');
+}
+['rcAcct','rcRisk','rcEntry','rcStop'].forEach(id=>{const e=$(id);if(e)e.addEventListener('input',calc)});
+const rp=$('refPrice');if(rp)rp.addEventListener('input',drawCheck);
+calc();
 })();
 </script>
 </body></html>
