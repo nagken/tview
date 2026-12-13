@@ -186,6 +186,11 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 .fresh{display:inline-flex;font-size:11px;font-weight:750;padding:3px 9px;border-radius:999px;border:1px solid rgba(61,220,151,.45);color:#3ddc97;background:rgba(61,220,151,.08)}.fresh.stale{border-color:rgba(255,183,77,.7);color:#ffb74d;background:rgba(255,183,77,.12)}
+.zbar{display:grid;grid-template-columns:64px 1fr 92px;gap:10px;align-items:center;font-size:13px;padding:3px 0;font-variant-numeric:tabular-nums}
+.ztrack{height:14px;background:rgba(255,255,255,.05);border-radius:4px;position:relative;overflow:hidden}
+.zfill{position:absolute;top:0;bottom:0;border-radius:4px}
+.zkpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}
+.zkpi{border:1px solid var(--line,#26314a);border-radius:12px;padding:12px}.zkpi .k{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted,#96a3bd)}.zkpi .v{font-size:21px;font-weight:900;margin-top:3px}.zkpi .s{font-size:12px;color:var(--muted,#96a3bd)}
 </style></head><body>
 <header><div class="hbar">
  <div class="logo">ES<span>⚔</span>WAR ROOM</div><span class="badge short" id="regimeBadge">GEX</span>
@@ -209,6 +214,11 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
  <div class="lean" id="headline">Loading gamma levels…</div>
 
  <section class="kpis" id="heroKpis" aria-busy="true"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></section>
+
+ <section class="card open" id="zeroCard">
+ <h2><span>⚡ 0DTE / nearest-expiry GEX</span><span id="zeroAsOf">loading…</span></h2>
+ <div id="zeroBody" style="padding:4px 2px">Loading nearest expiry…</div>
+</section>
 
  <section class="card open" id="chainCard">
   <h2 id="chainToggle" title="Collapse / expand chain"><span><span class="chev" id="chainChev">▼</span> Option Chain · thinkorswim Trade Grid</span><span id="chainAsOf">loading chain…</span></h2>
@@ -583,7 +593,7 @@ function initChain(d){
 }
 $('gammaToggle').onclick=()=>{const c=$('gammaCard');c.classList.toggle('open');
  $('gammaChev').textContent=c.classList.contains('open')?'▼':'▶';};
-fetch('chain.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+fetch('chain.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(c=>{try{drawZero(c)}catch(e){const z=document.getElementById('zeroBody');if(z)z.textContent='0DTE view unavailable: '+e.message}return c})
  .then(initChain)
  .catch(e=>{$('chainAsOf').textContent='chain.json unavailable ('+e.message+')';});
 
@@ -656,7 +666,7 @@ function save(a){localStorage.setItem(KEY,JSON.stringify(a));document.getElement
 var lastHidden=null,toastT=null;
 function slug(s){return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,40)}
 function apply(){
- var sel='.kpi,.sigcard,.subcard,.card,details.fold,.setup,.mitem,.near .box,.hero,.panel,section';
+ var sel='.kpi,.sigcard,.toolcard,.subcard,.card,details.fold,.setup,.mitem,.near .box,.hero,.panel,section';
  var hid=hidden(),counts={};
  document.querySelectorAll(sel).forEach(function(el){
   if(el.closest('#wcModal')||el.id==='wcModal')return;
@@ -749,5 +759,43 @@ if(reset)reset.addEventListener('click',function(){
   setTimeout(function(){t.classList.remove('show');if(u)u.style.display=''},3000)}
 });
 })();
+</script>
+
+<script>
+function drawZero(c){
+ const el=document.getElementById('zeroBody'),asof=document.getElementById('zeroAsOf');if(!el)return;
+ const t=c.tickers&&c.tickers.SPY;if(!t||!t.expiries||!t.expiries.length){el.textContent='No SPY chain data.';return}
+ const S=t.spot,e=t.expiries[0],rows=e.rows;
+ const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+ const dte=Math.round((new Date(e.expiry+'T12:00:00Z')-new Date(today+'T12:00:00Z'))/864e5);
+ const dteLabel=dte<=0?'0DTE — expires today':dte+'d to expiry — not 0DTE today; becomes 0DTE on '+e.expiry;
+ const G=(r,spot,T)=>{let out=[0,0];[[8,5,6,1],[18,15,16,-1]].forEach((a,i)=>{
+   let g=r[a[0]];const oi=r[a[1]],iv=r[a[2]];
+   if(T!=null){if(!iv||!oi)return;const d1=(Math.log(spot/r[0])+(0.04+iv*iv/2)*T)/(iv*Math.sqrt(T));
+     g=Math.exp(-d1*d1/2)/Math.sqrt(2*Math.PI)/(spot*iv*Math.sqrt(T));}
+   if(g&&oi)out[i]=a[3]*g*oi*100*spot*spot*0.01;});return out};
+ const byK=rows.map(r=>{const g=G(r,S,null);return{k:r[0],call:g[0],put:g[1],net:g[0]+g[1]}});
+ const net=byK.reduce((a,x)=>a+x.net,0);
+ const cw=byK.reduce((a,x)=>x.call>a.call?x:a,byK[0]),pw=byK.reduce((a,x)=>x.put<a.put?x:a,byK[0]);
+ let mp=null,mpVal=1e30;rows.forEach(r=>{const K=r[0];let v=0;rows.forEach(x=>{v+=((x[5]||0)*Math.max(0,K-x[0])+(x[15]||0)*Math.max(0,x[0]-K))*100});if(v<mpVal){mpVal=v;mp=K}});
+ const T=Math.max(dte,0.5)/365;let flip=null,prev=null;
+ for(let i=0;i<=300;i++){const sp=S*(0.85+0.30*i/300);const v=rows.reduce((a,r)=>a+G(r,sp,T)[0]+G(r,sp,T)[1],0);
+   if(prev&&prev[1]*v<0){flip=prev[0]+(sp-prev[0])*(-prev[1])/(v-prev[1]);break}prev=[sp,v]}
+ const near=byK.filter(x=>Math.abs(x.k-S)/S<=0.06).sort((a,b)=>Math.abs(a.k-S)-Math.abs(b.k-S)).slice(0,25).sort((a,b)=>b.k-a.k);
+ const maxAbs=Math.max(...near.map(x=>Math.abs(x.net)),1);
+ const bn=v=>(v<0?'−$':'$')+Math.abs(v/1e9).toFixed(2)+'bn';
+ if(asof)asof.textContent='SPY '+e.expiry+' · '+dteLabel+' · Nasdaq delayed · '+c.asOfPT;
+ el.innerHTML=`<div class="sub">Nearest expiry only (${e.expiry}) — intraday pinning lens. SPY spot ${S} · SPX-proxy ×10 in brackets. Delayed OI, modelled dealer sign (long calls / short puts).</div>
+ <div class="zkpis">
+  <div class="zkpi"><div class="k">Net GEX /1%</div><div class="v" style="color:${net<0?'#ff8a87':'#3ddc97'}">${bn(net)}</div><div class="s">${net<0?'short gamma — moves amplify':'long gamma — moves dampen'}</div></div>
+  <div class="zkpi"><div class="k">Gamma flip</div><div class="v">${flip?flip.toFixed(1):'—'}</div><div class="s">SPX-proxy ≈ ${flip?Math.round(flip*10).toLocaleString():'—'}</div></div>
+  <div class="zkpi"><div class="k">Call wall</div><div class="v">${cw.k}</div><div class="s">${bn(cw.call)} · SPX ≈ ${(cw.k*10).toLocaleString()}</div></div>
+  <div class="zkpi"><div class="k">Put wall</div><div class="v">${pw.k}</div><div class="s">${bn(pw.put)} · SPX ≈ ${(pw.k*10).toLocaleString()}</div></div>
+  <div class="zkpi"><div class="k">Max pain</div><div class="v">${mp}</div><div class="s">SPX-proxy ≈ ${(mp*10).toLocaleString()}</div></div>
+  <div class="zkpi"><div class="k">Days to expiry</div><div class="v">${dte<=0?'0DTE':dte+'d'}</div><div class="s">${e.expiry}</div></div>
+ </div>
+ ${near.map(x=>`<div class="zbar"><span>${x.k}${Math.abs(x.k-S)<2.5?' ◀ spot':''}</span><div class="ztrack"><div class="zfill" style="left:${x.net<0?50-Math.abs(x.net)/maxAbs*50:50}%;width:${Math.abs(x.net)/maxAbs*50}%;background:${x.net<0?'#ff5c5c':'#3ddc97'}"></div></div><span style="text-align:right;color:${x.net<0?'#ff8a87':'#3ddc97'}">${bn(x.net)}</span></div>`).join('')}
+ <div class="sub" style="margin-top:8px">Net GEX by strike, 25 strikes nearest spot, nearest expiry only. Flip = zero-crossing scan ±15% (IV held, r=4%). Education only.</div>`;
+}
 </script>
 </body></html>

@@ -265,6 +265,14 @@ details.fold[open]>summary:after{transform:rotate(90deg)}
 details.fold .foldbody{padding:2px 15px 15px}
 main .card{margin-top:18px}
 @media(max-width:760px){.toolgrid{grid-template-columns:1fr}.regimebig{font-size:29px}.countbig{font-size:26px}}
+.confbig{font-size:40px;font-weight:950;letter-spacing:-.5px;line-height:1.05}
+.confbar{height:12px;border-radius:999px;background:linear-gradient(90deg,#ff5c5c,#ffb74d 50%,#3ddc97);position:relative;margin:14px 0 6px}
+.confpin{position:absolute;top:-4px;width:4px;height:20px;background:#fff;border-radius:2px;box-shadow:0 0 8px #000;transform:translateX(-50%)}
+.conffac{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin-top:10px;font-size:13.5px}
+.conffac div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:6px 0}
+.fbbig{font-size:30px;font-weight:950;letter-spacing:-.4px;margin:4px 0}
+.calcgrid select{width:100%;box-sizing:border-box;margin-top:4px;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}
+@media(max-width:760px){.conffac{grid-template-columns:1fr}.confbig{font-size:34px}}
 </style></head><body>
 <header><div class="hbar">
  <div class="logo">ES<span>⚔</span>WAR ROOM</div><span id="bias" class="badge bear">—</span>
@@ -289,16 +297,23 @@ main .card{margin-top:18px}
  <div class="near" id="near"></div>
 </section>
 <section class="signal" aria-label="Buy hold sell signal"><div class="sigcard skel" id="sigCard" aria-busy="true" style="padding:16px">Loading signal…</div></section>
+<section class="tools" aria-label="Unified confluence"><div class="toolcard" id="confCard"><h3>⚔️ Unified confluence · Battle Plan + GEX + Regime + Signal + Quant</h3><div id="confBody">Loading confluence…</div></div></section>
 <section class="tools" aria-label="Regime, countdown and risk tools"><div class="toolgrid">
 <div class="toolcard" id="regimeCard"><h3>🧭 Market regime</h3><div class="regimebig" id="regimeBig">Loading…</div><p class="why" id="regimeWhy"></p><div class="freshrow" id="freshRegime" style="margin-top:12px"></div></div>
 <div class="toolcard"><h3>⏳ Next event · Pacific</h3><div class="countbig" id="evCount">—</div><p class="why" id="evNext">Loading calendar…</p></div>
 <div class="toolcard"><h3>🎯 Setup validity · vs your ES price</h3><ul class="check" id="setupCheck"><li>Enter ES price above ↑</li></ul><p class="why">Uses the ES price box in the header. No price entered = plan reference.</p></div>
+<div class="toolcard" id="fbCard"><h3>🪤 Failed-breakdown detector</h3><div class="fbbig" id="fbState">—</div><p class="why" id="fbWhy">Loading plan levels…</p>
+<div class="calcgrid"><div><label>Current ES price</label><input id="fbPrice" type="number" step="0.25" placeholder="7096"></div>
+<div><label>Session low</label><input id="fbLow" type="number" step="0.25" placeholder="7085"></div></div>
+<p class="why">Clue: sellers push below a level, fail, price reclaims the trigger = trapped shorts. Education only.</p></div>
 <div class="toolcard"><h3>🧮 Position size · risk first</h3><div class="calcgrid">
 <div><label>Account $</label><input id="rcAcct" type="number" value="25000" min="0"></div>
 <div><label>Risk %</label><input id="rcRisk" type="number" value="1" step="0.1" min="0"></div>
 <div><label>Entry</label><input id="rcEntry" type="number" step="0.25" placeholder="7096"></div>
-<div><label>Stop</label><input id="rcStop" type="number" step="0.25" placeholder="7085"></div></div>
-<div class="calcres" id="rcOut">Enter entry + stop.</div><p class="why">ES = $50/pt · MES = $5/pt. Size rounds down. Education only.</p></div>
+<div><label>Stop</label><input id="rcStop" type="number" step="0.25" placeholder="7085"></div>
+<div><label>Contract</label><select id="rcContract" aria-label="Contract"><option value="ES" selected>ES · $50/pt</option><option value="MES">MES · $5/pt</option><option value="NQ">NQ · $20/pt</option><option value="MNQ">MNQ · $2/pt</option></select></div>
+<div><label>Target (optional)</label><input id="rcTarget" type="number" step="0.25" placeholder="7210"></div></div>
+<div class="calcres" id="rcOut">Enter entry + stop.</div><p class="why">Point values: ES $50 · MES $5 · NQ $20 · MNQ $2 per point. Size rounds down. Education only.</p></div>
 </div></section>
 <div class="tape"><div class="tradingview-widget-container">
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
@@ -893,8 +908,57 @@ Promise.all([fetch('data.json?ts='+Date.now()).then(r=>r.json()).catch(()=>null)
   $('evCount').textContent=(d?d+'d ':'')+String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0')+':'+String(ss).padStart(2,'0');
   $('evNext').innerHTML='<b>'+esc(nx.what)+'</b><br>'+esc(nx.when)+' · '+esc(nx.why||'');}
  tick();setInterval(tick,1000);
- drawCheck();
+ drawCheck();drawConf(regime,spy);drawFB();
 });
+function drawConf(regime,spy){
+ const el=$('confBody');if(!el)return;
+ const tone=PLAN?PLAN.biasTone:'',planDir=tone==='bear'?-1:tone==='bull'?1:0;
+ const flipSPX=spy?Math.round(spy.flip*10):null;
+ const gexDir=spy?(spy.netGEX<0?-1:1):0;
+ const regDir=/Risk-Off/.test(regime||'')?-1:/Risk-On/.test(regime||'')?1:0;
+ const sigDir=SIG?Math.max(-1,Math.min(1,SIG.scorePct/100)):0;
+ const F=[
+  {n:'Battle Plan bias',w:25,d:planDir,note:PLAN?PLAN.bias:'—'},
+  {n:'GEX regime / flip',w:25,d:gexDir,note:spy?((spy.netGEX<0?'short gamma':'long gamma')+' · flip ≈'+flipSPX.toLocaleString()+' ('+(spy.flipDistPct>=0?'+':'')+spy.flipDistPct+'% away)'):'—'},
+  {n:'Market regime',w:20,d:regDir,note:(regime||'—').replace(/^[🔴🟢🟡]\s*/,'')+' (from signal+GEX+VIX)'},
+  {n:'Signal score',w:20,d:sigDir,note:SIG?(SIG.simple+' · '+SIG.scorePct+'/100'):'—'},
+  {n:'Quant desk',w:10,d:0,note:'linked, not scored — no live feed'}];
+ const score=Math.round(F.reduce((a,f)=>a+f.d*f.w,0));
+ const verdict=score>=40?'🟢 LONG':score<=-40?'🔴 SHORT':'🟡 WAIT';
+ const vc=score>=40?'#3ddc97':score<=-40?'#ff8a87':'#ffb74d';
+ const agree=F.filter(f=>f.d!==0&&Math.sign(f.d)===Math.sign(score)).map(f=>f.n);
+ const conflict=F.filter(f=>f.d!==0&&Math.sign(f.d)!==Math.sign(score)).map(f=>f.n);
+ const neutral=F.filter(f=>f.d===0).map(f=>f.n);
+ el.innerHTML=`<div class="confbig" style="color:${vc}">${verdict} <span style="font-size:22px;color:var(--muted)">${score>0?'+':''}${score} / 100</span></div>
+ <div class="confbar"><div class="confpin" style="left:${(score+100)/2}%"></div></div>
+ <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted)"><span>−100 SHORT</span><span>0 WAIT</span><span>+100 LONG</span></div>
+ <p class="why"><b style="color:${vc}">Bias only — entry still needs a trigger.</b> ${score<=-40?'Do not chase into support; short rallies that fail, or wait for the failed-breakdown reclaim.':score>=40?'Buy dips at levels, size by risk.':'No edge either way — trade levels only.'}<br>
+ ✅ Agreeing: ${agree.join(' · ')||'none'}${conflict.length?'<br>⚠️ Conflicting: '+conflict.join(' · '):''}${neutral.length?'<br>➖ Neutral: '+neutral.join(' · '):''} · <a href="../" style="color:#5aa9ff">Quant / Trading desk ↗</a></p>
+ <div class="conffac">${F.map(f=>`<div><span>${f.d<0?'🔴':f.d>0?'🟢':'➖'} ${esc(f.n)} <span class="why">(${f.w}%)</span></span><span class="why" style="text-align:right">${esc(f.note)}</span></div>`).join('')}</div>
+ <p class="why">Weights transparent: Plan 25 · GEX 25 · Regime 20 · Signal 20 · Quant 10. Regime overlaps signal/GEX by design — confluence, not independence. Education only.</p>`;
+}
+function drawFB(){
+ const st=$('fbState'),why=$('fbWhy');if(!st||!SIG)return;
+ const L=SIG.levels||{},act=num(L.actionable),def=num(L.defend);
+ const trig=act[1]||7096,level=act[0]||7085,deep=def[def.length-1]||6994,def0=def[0]||7015;
+ const pIn=parseFloat(($('fbPrice')||{}).value),lIn=parseFloat(($('fbLow')||{}).value);
+ const hdr=parseFloat(($('refPrice')||{}).value);
+ const price=!isNaN(pIn)?pIn:(!isNaN(hdr)?hdr:(PLAN?PLAN.reference:null));
+ const low=!isNaN(lIn)?lIn:level;
+ if(price==null){st.textContent='—';why.textContent='Enter current ES price + session low.';return}
+ let state,color,msg;
+ if(low<deep&&price>=deep){state='🟢 DETECTED · deep';color='#3ddc97';
+  msg=`Session low ${low.toLocaleString()} broke the ${deep.toLocaleString()} line-in-sand and price reclaimed it at ${price.toLocaleString()} — deep failed breakdown. Next clue: reclaim ${def0.toLocaleString()}, then ${trig.toLocaleString()}.`;}
+ else if(low<=level&&price>=trig){state='🟢 DETECTED';color='#3ddc97';
+  msg=`Low ${low.toLocaleString()} tested/broke ${level.toLocaleString()}, price back above trigger ${trig.toLocaleString()} (${price.toLocaleString()}) — sellers trapped. Next: 7,108 / 7,136 reclaim toward bear line.`;}
+ else if(low<=level&&price<trig){state='🟡 ARMED';color='#ffb74d';
+  msg=`Low ${low.toLocaleString()} reached ${level.toLocaleString()} but price ${price.toLocaleString()} has not reclaimed ${trig.toLocaleString()} yet (${Math.round(trig-price)} pts to trigger). No reclaim = no trap, do not front-run.`;}
+ else if(price<deep){state='🔴 INVALIDATED';color='#ff8a87';
+  msg=`Price ${price.toLocaleString()} below ${deep.toLocaleString()} with no reclaim — breakdown is working, not failing. Deep quality zone is next, stand aside.`;}
+ else{state='⚪ NOT YET';color='#aebbd2';
+  msg=`Low ${low.toLocaleString()} never tested ${level.toLocaleString()} (price ${price.toLocaleString()}). Detector arms on a test of ${level.toLocaleString()}, fires on reclaim of ${trig.toLocaleString()}; deep version: break ${deep.toLocaleString()} then reclaim it.`;}
+ st.textContent=state;st.style.color=color;why.innerHTML=msg;
+}
 function num(x){const m=String(x||'').replace(/,/g,'').match(/[0-9]+(\.[0-9]+)?/g);return m?m.map(Number):[]}
 function drawCheck(){
  const el=$('setupCheck');if(!el||!SIG)return;
@@ -916,17 +980,24 @@ function drawCheck(){
 function calc(){
  const out=$('rcOut');if(!out)return;
  const acct=parseFloat($('rcAcct').value),risk=parseFloat($('rcRisk').value),
-       en=parseFloat($('rcEntry').value),st=parseFloat($('rcStop').value);
+       en=parseFloat($('rcEntry').value),st=parseFloat($('rcStop').value),
+       tg=parseFloat(($('rcTarget')||{}).value),
+       sym=($('rcContract')||{}).value||'ES';
+ const PV={ES:50,MES:5,NQ:20,MNQ:2},pv=PV[sym]||50;
  if(!(acct>0&&risk>0&&en>0&&st>0&&en!==st)){out.textContent='Enter account, risk %, entry + stop.';return}
  const pts=Math.abs(en-st),budget=acct*risk/100;
- const es=Math.floor(budget/(pts*50)),mes=Math.floor(budget/(pts*5));
- out.innerHTML=`Risk budget <b>$${budget.toLocaleString(undefined,{maximumFractionDigits:0})}</b> · stop ${pts.toFixed(2)} pts<br>`+
-  `ES: <b>${es}</b> contract${es===1?'':'s'} (max loss $${(es*pts*50).toLocaleString()})<br>`+
-  `MES: <b>${mes}</b> contract${mes===1?'':'s'} (max loss $${(mes*pts*5).toLocaleString()})`+
-  (es===0?'<br><span style="color:#ffb74d">⚠ 1 ES risks more than budget — use MES or skip.</span>':'');
+ const n=Math.floor(budget/(pts*pv)),micro={ES:'MES',NQ:'MNQ'}[sym];
+ const microN=micro?Math.floor(budget/(pts*PV[micro])):0;
+ let h=`Risk budget <b>$${budget.toLocaleString(undefined,{maximumFractionDigits:0})}</b> · stop ${pts.toFixed(2)} pts · ${sym} $${pv}/pt<br>`+
+  `${sym}: <b>${n}</b> contract${n===1?'':'s'} · max loss $${(n*pts*pv).toLocaleString()} · P&L per point $${(n*pv).toLocaleString()}`;
+ if(micro)h+=`<br>${micro} alternative: <b>${microN}</b> contracts · max loss $${(microN*pts*PV[micro]).toLocaleString()}`;
+ if(tg>0&&tg!==en){const tp=Math.abs(tg-en);h+=`<br>Target ${tg.toLocaleString()}: +${tp.toFixed(2)} pts · reward $${(n*tp*pv).toLocaleString()} · R:R <b>${(tp/pts).toFixed(2)} : 1</b>`;}
+ if(n===0)h+=`<br><span style="color:#ffb74d">⚠ 1 ${sym} risks $${(pts*pv).toLocaleString()} &gt; budget${micro?' — use '+micro+' or skip':' — skip'}.</span>`;
+ out.innerHTML=h;
 }
-['rcAcct','rcRisk','rcEntry','rcStop'].forEach(id=>{const e=$(id);if(e)e.addEventListener('input',calc)});
-const rp=$('refPrice');if(rp)rp.addEventListener('input',drawCheck);
+['rcAcct','rcRisk','rcEntry','rcStop','rcTarget','rcContract'].forEach(id=>{const e=$(id);if(e)e.addEventListener('input',calc)});
+const rp=$('refPrice');if(rp)rp.addEventListener('input',()=>{drawCheck();drawFB()});
+['fbPrice','fbLow'].forEach(id=>{const e=$(id);if(e)e.addEventListener('input',drawFB)});
 calc();
 })();
 </script>
@@ -958,7 +1029,7 @@ function save(a){localStorage.setItem(KEY,JSON.stringify(a));document.getElement
 var lastHidden=null,toastT=null;
 function slug(s){return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,40)}
 function apply(){
- var sel='.kpi,.sigcard,.subcard,.card,details.fold,.setup,.mitem,.near .box,.hero,.panel,section';
+ var sel='.kpi,.sigcard,.toolcard,.subcard,.card,details.fold,.setup,.mitem,.near .box,.hero,.panel,section';
  var hid=hidden(),counts={};
  document.querySelectorAll(sel).forEach(function(el){
   if(el.closest('#wcModal')||el.id==='wcModal')return;
