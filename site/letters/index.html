@@ -689,6 +689,6 @@ fetch('signal.json?ts='+Date.now()).then(r=>r.json()).then(g=>{
 $('subBtn').onclick=()=>{const n=$('subName').value.trim(),e=$('subEmail').value.trim();
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){$('subMsg').textContent='Please enter a valid email.';return;}
  location.href='mailto:kgngoldie@proton.me?subject='+encodeURIComponent('Subscribe ES WAR ROOM newsletter')+'&body='+encodeURIComponent('Name: '+n+'\nEmail: '+e+'\nPlease subscribe me to the ES WAR ROOM daily battle plan.');};
-</script><script data-goatcounter="https://kgngoldie.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><div id="visitorLoc" style="text-align:center;padding:14px;color:#96a3bd;font-size:13px"></div>
+</script><script data-goatcounter="https://kgngoldie.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><div style="text-align:center;padding:6px"><a href="https://kgngoldie.goatcounter.com/" target="_blank" rel="noopener" style="color:#5aa9ff">📊 Visitor tracking</a></div><div id="visitorLoc" style="text-align:center;padding:14px;color:#96a3bd;font-size:13px"></div>
 <script>fetch('https://ipapi.co/json/').then(r=>r.json()).then(d=>{if(d&&(d.region||d.country_name))document.getElementById('visitorLoc').textContent='👋 Visiting from '+[d.region,d.country_name].filter(Boolean).join(', ');}).catch(()=>{});</script>
 </body></html>
