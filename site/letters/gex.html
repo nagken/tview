@@ -190,6 +190,7 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
 <header><div class="hbar">
  <div class="logo">ES<span>⚔</span>WAR ROOM</div><span class="badge short" id="regimeBadge">GEX</span>
  <span class="sub">Dealer gamma · flip · walls · max pain</span><span class="spacer"></span>
+ <button type="button" id="hardRefresh" class="hardRefresh" title="Clear cache and reload the latest version" aria-label="Hard refresh: clear cache and reload">↻ Hard refresh</button>
  <a class="navlink" href="./">← Daily plan</a>
  <a href="../" class="sub">Trading desk ↗</a>
 <nav class="social" aria-label="kgngoldie on social media">
@@ -712,6 +713,41 @@ var Z=1.15;
 function setZoom(z){Z=Math.max(.5,Math.min(3,z));var w=document.getElementById('wcZoomWrap');if(w)w.style.transform='scale('+Z+')';var l=document.getElementById('wcZoomLvl');if(l)l.textContent=Math.round(Z*100)+'%'}
 apply();
 var deb;new MutationObserver(function(){clearTimeout(deb);deb=setTimeout(apply,250)}).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+<style>
+.hardRefresh{font-weight:850;font-size:13.5px;padding:8px 14px;border:1px solid rgba(255,210,31,.65);border-radius:999px;background:linear-gradient(180deg,rgba(255,210,31,.22),rgba(255,210,31,.08));color:#ffd21f;cursor:pointer;white-space:nowrap;min-height:38px}
+.hardRefresh:hover{background:rgba(255,210,31,.3);color:#ffe873}
+.hardRefresh:active{transform:scale(.97)}
+.hardRefresh:disabled{opacity:.6;cursor:wait}
+.hardRefresh:focus-visible,#wcResetLayout:focus-visible{outline:2px solid #ffd21f;outline-offset:2px}
+#wcRestore{bottom:58px!important}
+#wcResetLayout{position:fixed;right:14px;bottom:14px;z-index:98;background:rgba(22,33,58,.85);color:#96a3bd;border:1px solid #33456b;border-radius:8px;padding:5px 12px;cursor:pointer;font-size:12.5px}
+#wcResetLayout:hover{color:#fff;border-color:#4a6db3}
+@media(max-width:760px){.hardRefresh{padding:8px 12px}}
+</style>
+<button type="button" id="wcResetLayout" title="Show all hidden cards again">Reset layout</button>
+<script>
+(function(){
+var btn=document.getElementById('hardRefresh');
+if(btn)btn.addEventListener('click',function(){
+ btn.disabled=true;btn.textContent='↻ Refreshing…';
+ var jobs=[];
+ try{if(window.caches&&caches.keys)jobs.push(caches.keys().then(function(ks){return Promise.all(ks.map(function(k){return caches.delete(k)}))}).catch(function(){}));}catch(e){}
+ try{if('serviceWorker' in navigator&&navigator.serviceWorker.getRegistrations)jobs.push(navigator.serviceWorker.getRegistrations().then(function(rs){return Promise.all(rs.map(function(r){return r.unregister()}))}).catch(function(){}));}catch(e){}
+ // NOTE: hidden-cards localStorage (kg-wc-hidden-*) intentionally NOT cleared here.
+ Promise.all(jobs).then(go,go);
+ function go(){location.replace(location.pathname+'?v='+Date.now()+location.hash)}
+});
+var reset=document.getElementById('wcResetLayout');
+if(reset)reset.addEventListener('click',function(){
+ try{Object.keys(localStorage).filter(function(k){return k.indexOf('kg-wc-hidden-')===0}).forEach(function(k){localStorage.removeItem(k)})}catch(e){}
+ document.querySelectorAll('[data-wc-id]').forEach(function(el){el.style.display=''});
+ var r=document.getElementById('wcRestore');if(r)r.style.display='none';
+ var t=document.getElementById('wcToast'),m=document.getElementById('wcToastMsg'),u=document.getElementById('wcUndo');
+ if(t&&m){m.textContent='Layout reset — all cards shown';if(u)u.style.display='none';t.classList.add('show');
+  setTimeout(function(){t.classList.remove('show');if(u)u.style.display=''},3000)}
+});
 })();
 </script>
 </body></html>
