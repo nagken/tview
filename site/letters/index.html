@@ -164,6 +164,8 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
 .futures .flabel{font-size:11px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);margin:0 2px 6px}
 .frow{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
 .fcard{flex:0 0 218px;background:var(--panel,#101623);border:1px solid var(--line);border-radius:12px;overflow:hidden;min-height:118px}
+.signal{max-width:1180px;margin:12px auto 0;padding:0 16px}.sigcard{border:2px solid var(--amber);border-radius:16px;padding:16px;background:linear-gradient(135deg,rgba(255,183,77,.14),var(--panel))}.sigbig{font-size:42px;font-weight:900;color:var(--amber)}.siggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:10px}.siggrid table{width:100%;border-collapse:collapse;font-size:13px}.siggrid td{padding:4px 6px;border-bottom:1px solid var(--line)}
+.subscribe{max-width:1180px;margin:18px auto;padding:0 16px}.subcard{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--panel);text-align:center}.subcard input{padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);margin:4px;min-width:200px}.subcard button{padding:11px 22px;border-radius:10px;border:0;background:var(--amber);font-weight:900;cursor:pointer}
 </style></head><body>
 <header><div class="hbar">
  <div class="logo">ES<span>⚔</span>WAR ROOM</div><span id="bias" class="badge bear">—</span>
@@ -178,6 +180,7 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
  <div class="kpis" id="kpis"></div>
  <div class="near" id="near"></div>
 </section>
+<section class="signal" aria-label="Buy hold sell signal"><div class="sigcard" id="sigCard">Loading signal…</div></section>
 <div class="tape"><div class="tradingview-widget-container">
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
 {"symbols":[
@@ -351,7 +354,11 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
    <details><summary>Risk rules that keep you alive</summary><p>One or two A+ trades a day. After a win, profit-protection mode: ride the runner, do nothing. Two losses, quit for the day. Never let a green trade go red. Size so a normal stop is boring, not emotional.</p></details>
   </div>
  </section>
- <footer id="foot"></footer>
+ <section class="subscribe"><div class="subcard"><h2>📬 Subscribe to our newsletter</h2>
+<p class="sub">Daily battle plan, no spam, unsubscribe anytime</p>
+<input id="subName" placeholder="Your name" aria-label="Name"><input id="subEmail" type="email" placeholder="Your email" aria-label="Email">
+<button id="subBtn">Subscribe</button><div class="sub" id="subMsg"></div></div></section>
+<footer id="foot"></footer>
 </main>
 <script>
 const $=id=>document.getElementById(id);let DATA=null,cur=null;
@@ -667,4 +674,19 @@ $('chainToggle').onclick=()=>{const c=$('chainCard');c.classList.toggle('open');
 
 
 boot().catch(e=>{$('title').textContent='Could not load data.json';console.error(e)});
+
+fetch('signal.json?ts='+Date.now()).then(r=>r.json()).then(g=>{
+ const col=g.simple==='BUY'?'#26a69a':g.simple==='SELL'?'#ef5350':'#ffb74d';
+ $('sigCard').style.borderColor=col;
+ $('sigCard').innerHTML=`<div class="sub">⚔ SIGNAL · ${esc(g.asOfPT)} · scorecard, education only</div>
+ <div class="sigbig" style="color:${col}">${esc(g.simple)} · ${esc(g.signal)} <span style="font-size:20px">${g.scorePct}/100</span></div>
+ <b>${esc(g.headline)}</b><ul>${g.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
+ <div>${g.triggers.map(t=>`<div>▸ ${esc(t)}</div>`).join('')}</div>
+ <div class="siggrid"><div><b>📅 Events this week</b><table>${g.events.map(e=>`<tr><td>${esc(e.when)}</td><td>${esc(e.what)}</td></tr>`).join('')}</table></div>
+ <div><b>🔗 Correlations · ${esc(g.corrAsOf)}</b><table>${g.correlations.map(c=>`<tr><td>${esc(c.asset)}</td><td>${esc(c.close)} ${esc(c.day)}</td><td>${esc(c.read)}</td></tr>`).join('')}</table></div>
+ <div><b>Scorecard</b><table>${g.factors.map(f=>`<tr><td>${f.dir>0?'🟢':f.dir<0?'🔴':'🟡'} ${esc(f.name)} ×${f.weight}</td><td>${esc(f.note)}</td></tr>`).join('')}</table></div></div>
+ <div class="sub">${esc(g.disclaimer)}</div>`;}).catch(e=>{$('sigCard').textContent='Signal unavailable';});
+$('subBtn').onclick=()=>{const n=$('subName').value.trim(),e=$('subEmail').value.trim();
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){$('subMsg').textContent='Please enter a valid email.';return;}
+ location.href='mailto:kgngoldie@proton.me?subject='+encodeURIComponent('Subscribe ES WAR ROOM newsletter')+'&body='+encodeURIComponent('Name: '+n+'\nEmail: '+e+'\nPlease subscribe me to the ES WAR ROOM daily battle plan.');};
 </script></body></html>

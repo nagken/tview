@@ -516,4 +516,8 @@ fetch('gex.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);retu
   renderHero();renderSummary();renderDetail();renderHistory();
  })
  .catch(e=>{$('headline').textContent='Could not load gex.json ('+e.message+').';});
-</script></body></html>
+</script><section class="subscribe"><div class="subcard"><h2>📬 Subscribe to our newsletter</h2>
+<p class="sub">Daily battle plan, no spam, unsubscribe anytime</p>
+<input id="gsubName" placeholder="Your name" aria-label="Name"><input id="gsubEmail" type="email" placeholder="Your email" aria-label="Email">
+<button id="gsubBtn">Subscribe</button><div class="sub" id="gsubMsg"></div></div></section>
+<script>document.getElementById('gsubBtn').onclick=()=>{const n=document.getElementById('gsubName').value.trim(),e=document.getElementById('gsubEmail').value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){document.getElementById('gsubMsg').textContent='Please enter a valid email.';return;}location.href='mailto:kgngoldie@proton.me?subject='+encodeURIComponent('Subscribe ES WAR ROOM newsletter')+'&body='+encodeURIComponent('Name: '+n+'\nEmail: '+e);};<\/script></body></html>
