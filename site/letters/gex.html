@@ -2,6 +2,17 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>GEX WAR ROOM — Dealer Gamma, Flip &amp; Walls | kgngoldie</title>
+<meta name="theme-color" content="#0a0d12">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="ES WAR ROOM">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest"><link rel="canonical" href="https://nagken.github.io/tview/letters/gex.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ES WAR ROOM | kgngoldie">
+<meta property="og:title" content="GEX WAR ROOM — Dealer Gamma, Flip & Walls | kgngoldie"><meta property="og:description" content="Dealer gamma, gamma flip, call/put walls and max pain for SPY, QQQ and Mag7. Education only, not financial advice.">
+<meta property="og:url" content="https://nagken.github.io/tview/letters/gex.html"><meta property="og:image" content="https://nagken.github.io/tview/letters/img/signal-card.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="GEX WAR ROOM — Dealer Gamma, Flip & Walls | kgngoldie">
+<meta name="twitter:description" content="Dealer gamma, gamma flip, call/put walls and max pain for SPY, QQQ and Mag7. Education only, not financial advice."><meta name="twitter:image" content="https://nagken.github.io/tview/letters/img/signal-card.png">
+
 <meta name="description" content="Dealer gamma exposure (GEX), gamma flip, call/put walls, max pain for SPY, QQQ, DIA, IWM and Mag7 — next ~35 days of options, Nasdaq delayed chains.">
 <style>
 :root{--bg:#0a0d12;--panel:#11161f;--panel2:#171e2b;--line:#222b3d;--text:#e6ecf5;--muted:#93a1b8;--green:#26a69a;--lime:#3ddc97;--red:#ef5350;--amber:#ffb74d;--blue:#5aa9ff;--violet:#b18cff;--r:16px}
@@ -129,6 +140,51 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
 .social svg{width:16px;height:16px;fill:currentColor}
 .social .stroke svg{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .foot-social{display:flex;justify-content:center;padding:14px 0 4px}
+
+/* ===== premium-v1 flagship polish ===== */
+:root{--muted:#a9b7cc;--line:#2a3650;--glass:rgba(23,30,43,.72);--gold:#ffb74d}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;letter-spacing:.1px}
+body:has(.badge.bear){background:radial-gradient(1000px 460px at 85% -90px,rgba(239,83,80,.20),transparent 62%),radial-gradient(820px 420px at -10% 0,rgba(90,169,255,.15),transparent 55%),var(--bg)}
+body:has(.badge.bull),body:has(.badge.long){background:radial-gradient(1000px 460px at 85% -90px,rgba(38,166,154,.24),transparent 62%),radial-gradient(820px 420px at -10% 0,rgba(90,169,255,.15),transparent 55%),var(--bg)}
+::selection{background:rgba(255,183,77,.35)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:8px}
+header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
+.logo{letter-spacing:.6px;background:linear-gradient(92deg,#fff,#ffd9a0 55%,#ffb74d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo span{-webkit-text-fill-color:var(--green)}
+.badge{box-shadow:0 0 18px rgba(239,83,80,.18)}
+.kpi,.near .box,.card,.setup,.mitem,details,.subcard{backdrop-filter:blur(10px);box-shadow:0 12px 32px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.05)}
+.kpi{position:relative;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,.055),rgba(255,255,255,0) 42%),var(--glass);transition:transform .18s ease,border-color .18s ease}
+.kpi:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.55}
+.kpi:hover,.setup:hover,.mitem:hover{transform:translateY(-2px);border-color:#3b4c6e}
+.kpi .v{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.near .box{background:var(--glass)}
+.card{background:linear-gradient(175deg,rgba(255,255,255,.035),transparent 34%),rgba(17,22,31,.92)}
+.sigcard{box-shadow:0 0 0 1px rgba(255,183,77,.14),0 18px 48px rgba(0,0,0,.42),0 0 44px rgba(255,183,77,.10);backdrop-filter:blur(10px)}
+.sigbig{letter-spacing:-.5px;text-shadow:0 4px 26px rgba(255,183,77,.28)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.heart .kpi,.signal,.near .box{animation:fadeUp .55s ease both}
+.heart .kpi:nth-child(2){animation-delay:.05s}.heart .kpi:nth-child(3){animation-delay:.1s}
+.heart .kpi:nth-child(4){animation-delay:.15s}.heart .kpi:nth-child(5){animation-delay:.2s}.heart .kpi:nth-child(6){animation-delay:.25s}
+.skel{min-height:74px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(100deg,var(--panel) 40%,var(--panel2) 50%,var(--panel) 60%);background-size:200% 100%;animation:shimmer 1.3s infinite}
+@keyframes shimmer{to{background-position:-200% 0}}
+.share{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px 16px 2px}
+.share a,.share button{display:inline-flex;align-items:center;min-height:40px;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--text);font-weight:800;font-size:13px;cursor:pointer}
+.share a:hover,.share button:hover{border-color:var(--gold);color:var(--gold);text-decoration:none}
+#miniBar{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:60;display:flex;gap:10px;align-items:center;max-width:min(94vw,760px);padding:9px 12px 9px 16px;border-radius:999px;border:1px solid rgba(255,183,77,.5);background:rgba(13,17,25,.92);backdrop-filter:blur(14px);box-shadow:0 18px 46px rgba(0,0,0,.55);transition:transform .32s cubic-bezier(.2,.9,.25,1);white-space:nowrap}
+#miniBar.show{transform:translate(-50%,0)}
+#miniBar b{font-size:15px;letter-spacing:.4px}#miniBar .lv{color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums;overflow:hidden;text-overflow:ellipsis}
+#miniBar a{background:linear-gradient(135deg,#ffc46b,#ff9d2e);color:#241300;font-weight:900;border-radius:999px;padding:8px 14px;font-size:13px}
+#miniBar a:hover{text-decoration:none}
+.ritual{text-align:center;color:var(--muted);font-size:13px;padding:16px 16px 0}
+.ritual b{color:var(--gold)}
+@media(max-width:640px){
+ .social a{width:38px;height:38px}.share a,.share button{min-height:44px}
+ input,select{font-size:16px!important}button{min-height:44px}
+ #miniBar .lv{display:none}.sigbig{font-size:34px}
+ .hbar .social{order:9;width:100%;justify-content:flex-start}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="hbar">
  <div class="logo">ES<span>⚔</span>WAR ROOM</div><span class="badge short" id="regimeBadge">GEX</span>
@@ -150,7 +206,7 @@ table.chain td.ba.sel{background:#5a4a00;color:#fff;outline:1px solid #ffd21f}
  <div class="sub" id="asof">Loading…</div>
  <div class="lean" id="headline">Loading gamma levels…</div>
 
- <section class="kpis" id="heroKpis"></section>
+ <section class="kpis" id="heroKpis" aria-busy="true"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></section>
 
  <section class="card open" id="chainCard">
   <h2 id="chainToggle" title="Collapse / expand chain"><span><span class="chev" id="chainChev">▼</span> Option Chain · thinkorswim Trade Grid</span><span id="chainAsOf">loading chain…</span></h2>
@@ -542,6 +598,27 @@ fetch('gex.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);retu
 <p class="sub">Daily battle plan, no spam, unsubscribe anytime</p>
 <input id="gsubName" placeholder="Your name" aria-label="Name"><input id="gsubEmail" type="email" placeholder="Your email" aria-label="Email">
 <button id="gsubBtn">Subscribe</button><div class="sub" id="gsubMsg"></div></div></section>
-<script>document.getElementById('gsubBtn').onclick=()=>{const n=document.getElementById('gsubName').value.trim(),e=document.getElementById('gsubEmail').value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){document.getElementById('gsubMsg').textContent='Please enter a valid email.';return;}location.href='mailto:kgngoldie@proton.me?subject='+encodeURIComponent('Subscribe ES WAR ROOM newsletter')+'&body='+encodeURIComponent('Name: '+n+'\nEmail: '+e);};<\/script><script data-goatcounter="https://kgngoldie.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><div style="text-align:center;padding:6px"><a href="https://kgngoldie.goatcounter.com/" target="_blank" rel="noopener" style="color:#5aa9ff">📊 Visitor tracking</a></div><div id="visitorLoc" style="text-align:center;padding:14px;color:#96a3bd;font-size:13px"></div>
+<script>document.getElementById('gsubBtn').onclick=()=>{const n=document.getElementById('gsubName').value.trim(),e=document.getElementById('gsubEmail').value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){document.getElementById('gsubMsg').textContent='Please enter a valid email.';return;}location.href='mailto:kgngoldie@proton.me?subject='+encodeURIComponent('Subscribe ES WAR ROOM newsletter')+'&body='+encodeURIComponent('Name: '+n+'\nEmail: '+e);};</script><script data-goatcounter="https://kgngoldie.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><div style="text-align:center;padding:6px"><a href="https://kgngoldie.goatcounter.com/" target="_blank" rel="noopener" style="color:#5aa9ff">📊 Visitor tracking</a></div><div id="visitorLoc" style="text-align:center;padding:14px;color:#96a3bd;font-size:13px"></div>
 <script>fetch('https://ipapi.co/json/').then(r=>r.json()).then(d=>{if(d&&(d.region||d.country_name))document.getElementById('visitorLoc').textContent='👋 Visiting from '+[d.region,d.country_name].filter(Boolean).join(', ');}).catch(()=>{});</script>
+<div class="share" aria-label="Share today's battle plan">
+<a target="_blank" rel="noopener" href="https://x.com/intent/post?text=ES%20WAR%20ROOM%20%E2%80%94%20today%27s%20SPX%2FES%20battle%20plan%2C%20signal%20%26%20gamma%20levels%20%40kgngoldie&amp;url=https%3A%2F%2Fnagken.github.io%2Ftview%2Fletters%2F">Share on X</a>
+<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fnagken.github.io%2Ftview%2Fletters%2F">Share on Facebook</a>
+<a target="_blank" rel="noopener" href="https://wa.me/?text=ES%20WAR%20ROOM%20battle%20plan%3A%20https%3A%2F%2Fnagken.github.io%2Ftview%2Fletters%2F">WhatsApp</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<div class="ritual">Your daily ritual: <b>levels first, signal second, trade last.</b> Add ES WAR ROOM to your home screen — fresh plan every trading day.</div>
+<div id="miniBar" role="status" aria-label="Today's signal"><b id="miniSig">ES WAR ROOM</b><span class="lv" id="miniLv">Loading signal…</span><a href="./">Battle plan</a></div>
+<script>
+(function(){var bar=document.getElementById('miniBar');
+addEventListener('scroll',function(){bar.classList.toggle('show',scrollY>420)},{passive:true});
+fetch('signal.json?ts='+Date.now()).then(function(r){return r.json()}).then(function(g){
+ var c=g.simple==='BUY'?'#3ddc97':g.simple==='SELL'?'#ff8a87':'#ffb74d';
+ var s=document.getElementById('miniSig');s.textContent=g.simple+' · '+g.scorePct+'/100';s.style.color=c;
+ document.getElementById('miniLv').textContent=g.headline;bar.style.borderColor=c;
+}).catch(function(){});
+var cp=document.getElementById('copyLink');
+if(cp)cp.onclick=function(){var u='https://nagken.github.io/tview/letters/';
+ if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){cp.textContent='Copied ✓';setTimeout(function(){cp.textContent='Copy link'},1800)});
+ else prompt('Copy this link:',u);};
+})();
+</script>
 </body></html>
