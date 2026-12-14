@@ -801,4 +801,326 @@ function drawZero(c){
  <div class="sub" style="margin-top:8px">Net GEX by strike, 25 strikes nearest spot, nearest expiry only. Flip = zero-crossing scan ±15% (IV held, r=4%). Education only.</div>`;
 }
 </script>
+<!-- kg-worldclass-v2 -->
+<style>
+:root{--muted:#b3c0d6;--kg-gold:#ffb74d;--kg-line:#33456b}
+body{line-height:1.6}
+body::before{content:"";position:fixed;inset:-20% -10% auto;height:62vh;pointer-events:none;z-index:0;opacity:.55;filter:blur(8px);
+ background:radial-gradient(55% 90% at 78% 0%,var(--kg-aura,rgba(255,183,77,.20)),transparent 65%),radial-gradient(45% 80% at 12% 0%,rgba(90,169,255,.13),transparent 60%);
+ animation:kgAura 9s ease-in-out infinite alternate}
+@keyframes kgAura{from{transform:translate3d(-1.5%,0,0) scale(1)}to{transform:translate3d(1.5%,2%,0) scale(1.06)}}
+body[data-kg-aura="bear"]{--kg-aura:rgba(239,83,80,.22)}
+body[data-kg-aura="bull"]{--kg-aura:rgba(38,166,154,.24)}
+body[data-kg-aura="hold"]{--kg-aura:rgba(255,183,77,.22)}
+header,main,section,.tape,.futures,.tools,.signal,.heart,.subscribe,footer{position:relative;z-index:1}
+h1,h2,h3{letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--kg-gold)!important;outline-offset:2px}
+.kg-skip{position:absolute;left:-9999px;top:0;background:#ffb74d;color:#241300;font-weight:900;padding:10px 16px;border-radius:0 0 12px 0;z-index:200}
+.kg-skip:focus{left:0}
+.kg-bar{max-width:1440px;margin:0 auto;padding:8px 18px 0;display:flex;gap:7px;align-items:center;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.kg-bar::-webkit-scrollbar{display:none}
+.kg-bar .kg-lbl{font-size:10.5px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.kg-chip{flex:0 0 auto;min-height:36px;padding:7px 13px;border-radius:999px;border:1px solid var(--line,#2a3650);background:rgba(23,30,43,.78);color:var(--text,#e6ecf5);font-weight:800;font-size:12.5px;cursor:pointer;white-space:nowrap}
+.kg-chip:hover{border-color:var(--kg-gold);color:var(--kg-gold)}
+.kg-chip[aria-pressed="true"]{background:linear-gradient(135deg,#ffc46b,#ff9d2e);color:#241300;border-color:transparent}
+.kg-streak{flex:0 0 auto;font-size:12.5px;font-weight:850;color:var(--kg-gold);white-space:nowrap;padding:7px 4px}
+.kg-10s{max-width:1180px;margin:12px auto 0;padding:0 16px}
+.kg-10s-in{border:1px solid rgba(255,183,77,.45);border-radius:16px;padding:13px 16px;background:linear-gradient(120deg,rgba(255,183,77,.13),rgba(17,22,31,.92) 55%);box-shadow:0 14px 36px rgba(0,0,0,.35)}
+.kg-10s h2{margin:0 0 5px;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--kg-gold)}
+.kg-10s p{margin:0;font-size:15px;line-height:1.55}
+.kg-10s .kg-lv{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+.kg-10s .kg-lv span{font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums;border:1px solid var(--line,#2a3650);border-radius:999px;padding:4px 11px;background:rgba(0,0,0,.25)}
+.kgp-hide{display:none!important}
+.kg-flash{outline:3px solid var(--kg-gold)!important;outline-offset:3px;transition:outline-color .4s}
+.kg-reveal{opacity:0;transform:translateY(14px)}
+.kg-reveal.kg-in{opacity:1;transform:none;transition:opacity .55s ease,transform .55s ease}
+.kg-modal{position:fixed;inset:0;z-index:150;display:none;align-items:flex-start;justify-content:center;padding:9vh 16px 16px;background:rgba(3,6,12,.78);backdrop-filter:blur(8px)}
+.kg-modal.open{display:flex}
+.kg-box{width:min(640px,100%);max-height:76vh;overflow:auto;background:#0d1424;border:1px solid var(--kg-line);border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.65);padding:16px}
+.kg-box h2{margin:0 0 10px;font-size:17px}
+.kg-box input{width:100%;box-sizing:border-box;padding:13px 15px;border-radius:12px;border:1px solid var(--kg-line);background:#111a2c;color:#fff;font-size:16px}
+.kg-item{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;padding:11px 12px;margin-top:6px;border-radius:11px;border:1px solid transparent;background:transparent;color:var(--text,#e6ecf5);font-weight:750;cursor:pointer;min-height:44px}
+.kg-item small{color:var(--muted);font-weight:650}
+.kg-item.sel,.kg-item:hover{background:#18233c;border-color:var(--kg-line)}
+.kg-keys{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:14px}
+.kg-keys kbd{background:#1c2947;border:1px solid var(--kg-line);border-bottom-width:3px;border-radius:7px;padding:2px 9px;font:700 12.5px ui-monospace,monospace;white-space:nowrap}
+.kg-onboard{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(70px + env(safe-area-inset-bottom));z-index:140;width:min(560px,calc(100vw - 28px));background:rgba(13,20,36,.97);border:1px solid rgba(255,183,77,.55);border-radius:18px;padding:16px 18px;box-shadow:0 26px 70px rgba(0,0,0,.65)}
+.kg-onboard h2{margin:0 0 6px;font-size:16px}.kg-onboard p{margin:0;color:#c6d2e4;font-size:13.5px;line-height:1.6}
+.kg-onboard button{margin-top:12px;min-height:42px}
+@media(max-width:640px){.kg-bar{padding:7px 12px 0}.kg-chip{min-height:40px}.kg-10s{padding:0 12px}.kg-10s p{font-size:14px}}
+@media(prefers-reduced-motion:reduce){body::before{animation:none}.kg-reveal{opacity:1;transform:none;transition:none}}
+</style>
+<script>
+(function(){
+'use strict';
+var REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var PAGE=location.pathname.indexOf('gex')>-1?'gex':'index';
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function slug(s){return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,48)}
+/* perf: preconnect + lazy embeds + a11y labels */
+['https://s3.tradingview.com','https://www.tradingview.com'].forEach(function(h){var l=document.createElement('link');l.rel='preconnect';l.href=h;document.head.appendChild(l)});
+function polish(root){
+ (root||document).querySelectorAll('iframe:not([loading])').forEach(function(f){f.loading='lazy';if(!f.title)f.title='Embedded market chart'});
+ (root||document).querySelectorAll('img:not([alt])').forEach(function(i){i.alt='';i.loading='lazy'});
+ (root||document).querySelectorAll('button:not([aria-label])').forEach(function(b){var t=(b.textContent||'').trim();if(t&&t.length<3)b.setAttribute('aria-label',b.title||t)});
+}
+polish(document);
+new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1)polish(n.parentNode||document)})})}).observe(document.body,{childList:true,subtree:true});
+/* skip link */
+var skip=document.createElement('a');skip.className='kg-skip';skip.href='#kgMain';skip.textContent='Skip to key levels';
+document.body.insertBefore(skip,document.body.firstChild);
+var heart=document.querySelector('.heart')||document.querySelector('main');if(heart&&!heart.id)heart.id='kgMain';
+/* ---- tag cards for presets / palette ---- */
+function cardTitle(el){
+ var h=el.querySelector(':scope h2,:scope h3,:scope summary,:scope .k, :scope h1');
+ if(h&&h.textContent.trim())return h.textContent.trim().replace(/\s+/g,' ').slice(0,64);
+ if(el.classList.contains('heart'))return 'Key levels (KPI)';
+ if(el.classList.contains('signal'))return 'BUY / HOLD / SELL signal';
+ if(el.classList.contains('tape'))return 'Ticker tape';
+ if(el.classList.contains('futures'))return 'Futures strip';
+ if(el.classList.contains('subscribe'))return 'Newsletter subscribe';
+ return (el.id||el.className||el.tagName).toString().slice(0,64);
+}
+function tagCards(){
+ var seen=[],out=[];
+ var sel='body > section, body > .tape, body > .futures, body > main > *, .toolgrid > .toolcard, main > section, main > details';
+ document.querySelectorAll(sel).forEach(function(el){
+  if(seen.indexOf(el)>-1)return;seen.push(el);
+  if(el.closest('.kg-modal,.kg-onboard,#wcModal'))return;
+  if(/^(SCRIPT|STYLE|LINK)$/.test(el.tagName))return;
+  if(el.classList.contains('kg-bar')||el.classList.contains('kg-10s'))return;
+  if(!el.dataset.kgCard){var base=slug(el.id||cardTitle(el))||'card';var k=base,n=2;
+   while(document.querySelector('[data-kg-card="'+k+'"]'))k=base+'-'+(n++);
+   el.dataset.kgCard=k;el.dataset.kgTitle=cardTitle(el);}
+  out.push(el);
+ });
+ return out;
+}
+function keyOf(el){return (el.dataset.kgCard||'')+' '+(el.dataset.kgTitle||'')+' '+el.className+' '+el.id}
+var PRESETS={
+ scalper:{label:'⚡ Scalper',hide:/tape|mascot|chain|macro|learn|subscribe|the-read|how-we|scenarios|timeline|method|global|session|all-levels|pine|eyebrow|lean|title|source|history|assumptions/},
+ day:{label:'📈 Day Trader',hide:null},
+ swing:{label:'🌊 Swing',hide:/tape|futures|live-chart|chain|failed-breakdown|position-size|setup-validity|ticker/},
+ minimal:{label:'◐ Minimal',hide:/.*/ ,keep:/heart|signal|sigcard|conf|confluence|hero|headline|lean/}
+};
+function applyPreset(name,announce){
+ var p=PRESETS[name]||PRESETS.day;
+ tagCards().forEach(function(el){
+  var k=keyOf(el),hide=false;
+  if(name==='minimal')hide=!p.keep.test(k);
+  else if(p.hide)hide=p.hide.test(k);
+  el.classList.toggle('kgp-hide',hide);
+ });
+ ls('kg-preset-'+PAGE,name);
+ document.querySelectorAll('.kg-chip[data-preset]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.preset===name?'true':'false')});
+ if(announce)toast(p.label+' layout — saved for next visit');
+}
+var toastT=null;
+function toast(msg){
+ var t=document.getElementById('wcToast'),m=document.getElementById('wcToastMsg'),u=document.getElementById('wcUndo');
+ if(t&&m){m.textContent=msg;if(u)u.style.display='none';t.classList.add('show');
+  clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('show');if(u)u.style.display=''},3200)}
+}
+/* ---- ritual streak (Pacific days) ---- */
+function ptDay(d){return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}
+function streak(){
+ var days=[];try{days=JSON.parse(ls('kg-ritual-days')||'[]')}catch(e){}
+ var today=ptDay(new Date());if(days.indexOf(today)<0){days.push(today);days=days.slice(-120);ls('kg-ritual-days',JSON.stringify(days))}
+ var set={};days.forEach(function(d){set[d]=1});var n=0,d=new Date();
+ if(!set[ptDay(d)])d=new Date(d-864e5);
+ while(set[ptDay(d)]){n++;d=new Date(d-864e5)}
+ return Math.max(n,1);
+}
+/* ---- top bar: presets + search + share card + streak ---- */
+var bar=document.createElement('div');bar.className='kg-bar';bar.setAttribute('role','toolbar');bar.setAttribute('aria-label','Layout presets and tools');
+bar.innerHTML='<span class="kg-lbl">Layout</span>'+
+ Object.keys(PRESETS).map(function(k){return '<button type="button" class="kg-chip" data-preset="'+k+'" aria-pressed="false">'+PRESETS[k].label+'</button>'}).join('')+
+ '<button type="button" class="kg-chip" id="kgSearch" aria-haspopup="dialog">⌕ Search <small>Ctrl K</small></button>'+
+ '<button type="button" class="kg-chip" id="kgCardBtn">⬇ Share card</button>'+
+ '<button type="button" class="kg-chip" id="kgHelp" aria-haspopup="dialog" aria-label="Keyboard shortcuts help">? Keys</button>'+
+ '<span class="kg-streak" id="kgStreak" title="Daily ritual streak — levels first, signal second, trade last">🔥 '+streak()+'-day ritual</span>';
+var header=document.querySelector('header');
+if(header&&header.parentNode)header.parentNode.insertBefore(bar,header.nextSibling);else document.body.insertBefore(bar,document.body.firstChild);
+bar.addEventListener('click',function(e){
+ var p=e.target.closest('[data-preset]');if(p){applyPreset(p.dataset.preset,true);return}
+ if(e.target.closest('#kgSearch'))openPalette();
+ if(e.target.closest('#kgCardBtn'))downloadCard();
+ if(e.target.closest('#kgHelp'))openHelp();
+});
+applyPreset(ls('kg-preset-'+PAGE)||'day',false);
+/* re-apply after dynamic renders add cards (debounced, only preset hiding) */
+var reT=null;new MutationObserver(function(){clearTimeout(reT);reT=setTimeout(function(){applyPreset(ls('kg-preset-'+PAGE)||'day',false)},600)}).observe(document.body,{childList:true,subtree:true});
+/* ---- signal data: 10-second strip + aura + share card ---- */
+var SIG=null;
+fetch('signal.json?ts='+Date.now()).then(function(r){return r.json()}).then(function(g){
+ SIG=g;
+ document.body.dataset.kgAura=/BUY|LONG/.test(g.simple||'')?'bull':/SELL|SHORT/.test(g.simple||'')?'bear':'hold';
+ var lv=g.levels||{};
+ var strip=document.createElement('div');strip.className='kg-10s';strip.setAttribute('aria-label',"Today's plan in 10 seconds");
+ strip.innerHTML='<div class="kg-10s-in"><h2>⏱ Today’s plan in 10 seconds</h2><p><b>'+esc(g.simple)+' · '+esc(g.signal)+' · '+esc(g.scorePct)+'/100.</b> '+esc(g.headline)+'</p>'+
+  '<div class="kg-lv">'+
+  (lv.bearLine?'<span>Bear line '+esc(lv.bearLine)+'</span>':'')+
+  (lv.actionable?'<span>Actionable '+esc(lv.actionable)+'</span>':'')+
+  (lv.defend?'<span>Defend '+esc(lv.defend)+'</span>':'')+
+  (lv.gexFlip?'<span>Gamma flip ≈'+Number(lv.gexFlip).toLocaleString()+'</span>':'')+
+  '<span>🔥 '+streak()+'-day ritual</span></div></div>';
+ var anchor=document.querySelector('.signal')||document.querySelector('#heroKpis')||document.querySelector('.kpis');
+ if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(strip,anchor.nextSibling);
+}).catch(function(){});
+function downloadCard(){
+ if(!SIG){var a=document.createElement('a');a.href='img/signal-card.png';a.download='kgngoldie-signal-card.png';a.click();return}
+ try{
+  var g=SIG,c=document.createElement('canvas');c.width=1080;c.height=1350;var x=c.getContext('2d');
+  var col=/BUY|LONG/.test(g.simple)?'#3ddc97':/SELL|SHORT/.test(g.simple)?'#ff5c5c':'#ffb74d';
+  var grd=x.createLinearGradient(0,0,1080,1350);grd.addColorStop(0,'#0a0d12');grd.addColorStop(1,'#16213a');
+  x.fillStyle=grd;x.fillRect(0,0,1080,1350);
+  x.fillStyle=col;x.fillRect(0,0,1080,14);
+  x.textAlign='center';x.fillStyle='#ffb74d';x.font='900 44px system-ui,sans-serif';
+  x.fillText('ES ⚔ WAR ROOM',540,110);
+  x.fillStyle='#93a1b8';x.font='700 30px system-ui,sans-serif';x.fillText('kgngoldie · '+(g.planDate||''),540,158);
+  x.fillStyle=col;x.font='950 170px system-ui,sans-serif';x.fillText(g.simple||'HOLD',540,360);
+  x.fillStyle='#e6ecf5';x.font='850 52px system-ui,sans-serif';x.fillText((g.signal||'')+' · '+g.scorePct+'/100',540,440);
+  x.font='600 38px system-ui,sans-serif';x.fillStyle='#c6d2e4';
+  wrap(x,g.headline||'',540,530,900,50,3);
+  var lv=g.levels||{},rows=[['Bear line',lv.bearLine],['Actionable',lv.actionable],['Defend',lv.defend],['Gamma flip',lv.gexFlip?'≈'+Number(lv.gexFlip).toLocaleString():''],['Call / put wall',(lv.callWall||'')+' / '+(lv.putWall||'')]];
+  var y=730;x.textAlign='left';
+  rows.forEach(function(r){if(!r[1])return;x.fillStyle='#93a1b8';x.font='700 32px system-ui,sans-serif';x.fillText(r[0].toUpperCase(),120,y);
+   x.fillStyle='#fff';x.font='900 44px system-ui,sans-serif';x.textAlign='right';x.fillText(String(r[1]),960,y);x.textAlign='left';y+=86});
+  x.textAlign='center';x.fillStyle='#ffb74d';x.font='850 34px system-ui,sans-serif';
+  x.fillText('nagken.github.io/tview/letters',540,1210);
+  x.fillStyle='#93a1b8';x.font='600 26px system-ui,sans-serif';
+  x.fillText('Education only, not financial advice · Follow @kgngoldie',540,1265);
+  var a=document.createElement('a');a.href=c.toDataURL('image/png');
+  a.download='kgngoldie-signal-'+(g.planDate||'today')+'.png';a.click();toast('Share card downloaded ⬇');
+ }catch(e){var a2=document.createElement('a');a2.href='img/signal-card.png';a2.download='kgngoldie-signal-card.png';a2.click()}
+}
+function wrap(x,text,cx,y,maxW,lh,maxLines){
+ var words=String(text).split(' '),line='',lines=0;
+ for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];
+  if(x.measureText(t).width>maxW&&line){x.fillText(line,cx,y);y+=lh;lines++;line=words[i];if(lines>=maxLines-1)break}
+  else line=t}
+ if(line)x.fillText(line,cx,y);
+}
+function shareSite(){
+ var data={title:'ES WAR ROOM | kgngoldie',text:'ES WAR ROOM — today’s SPX/ES battle plan, signal & gamma levels @kgngoldie',url:'https://nagken.github.io/tview/letters/'};
+ if(navigator.share)navigator.share(data).catch(function(){});
+ else if(navigator.clipboard)navigator.clipboard.writeText(data.url).then(function(){toast('Link copied — share the war room ⚔️')});
+}
+/* ---- command palette + help ---- */
+function modal(id,label){
+ var m=document.createElement('div');m.className='kg-modal';m.id=id;m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label',label);
+ m.innerHTML='<div class="kg-box"></div>';document.body.appendChild(m);
+ m.addEventListener('click',function(e){if(e.target===m)closeModal(m)});
+ return m;
+}
+var lastFocus=null;
+function openModal(m){lastFocus=document.activeElement;m.classList.add('open');
+ var f=m.querySelector('input,button');if(f)f.focus()}
+function closeModal(m){m.classList.remove('open');if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+var pal=modal('kgPalette','Command palette'),help=modal('kgHelpModal','Keyboard shortcuts');
+help.querySelector('.kg-box').innerHTML='<h2>⌨️ Keyboard shortcuts</h2><div class="kg-keys">'+
+ '<kbd>Ctrl / ⌘ + K</kbd><span>Command palette — jump to any card</span>'+
+ '<kbd>1</kbd><span>Scalper layout</span><kbd>2</kbd><span>Day Trader layout</span>'+
+ '<kbd>3</kbd><span>Swing layout</span><kbd>4</kbd><span>Minimal layout</span>'+
+ '<kbd>S</kbd><span>Share the war room</span><kbd>D</kbd><span>Download share card PNG</span>'+
+ '<kbd>H</kbd><span>Back to top — key levels</span><kbd>?</kbd><span>This help</span>'+
+ '<kbd>Esc</kbd><span>Close dialog / popout</span></div>'+
+ '<button type="button" class="kg-item" data-close><span>Close</span><small>Esc</small></button>';
+help.addEventListener('click',function(e){if(e.target.closest('[data-close]'))closeModal(help)});
+function openHelp(){openModal(help)}
+function actions(){
+ var acts=[];
+ tagCards().forEach(function(el){
+  if(el.offsetParent===null&&el.classList.contains('kgp-hide'))return;
+  acts.push({t:'Jump: '+el.dataset.kgTitle,h:'card',run:function(){jump(el)}});
+  acts.push({t:'Toggle: '+el.dataset.kgTitle,h:'show / hide',run:function(){el.classList.toggle('kgp-hide');toast(el.dataset.kgTitle+(el.classList.contains('kgp-hide')?' hidden':' shown'))}});
+ });
+ Object.keys(PRESETS).forEach(function(k){acts.push({t:'Layout: '+PRESETS[k].label,h:'preset',run:function(){applyPreset(k,true)}})});
+ acts.push({t:'⬇ Download share card PNG',h:'share',run:downloadCard});
+ acts.push({t:'Share war room link',h:'share',run:shareSite});
+ acts.push({t:'↻ Hard refresh',h:'cache',run:function(){var b=document.getElementById('hardRefresh');if(b)b.click();else location.reload()}});
+ acts.push({t:'📬 Newsletter subscribe',h:'jump',run:function(){var s=document.getElementById('subscribe');if(s)jump(s)}});
+ acts.push({t:PAGE==='gex'?'⚔️ Battle plan (main)':'γ GEX Desk',h:'page',run:function(){location.href=PAGE==='gex'?'./':'gex.html'}});
+ acts.push({t:'⌨️ Keyboard shortcuts',h:'?',run:openHelp});
+ return acts;
+}
+function jump(el){el.classList.remove('kgp-hide');el.scrollIntoView({behavior:REDUCED?'auto':'smooth',block:'start'});
+ el.classList.add('kg-flash');setTimeout(function(){el.classList.remove('kg-flash')},1600)}
+var palSel=0,palActs=[];
+function openPalette(){
+ var box=pal.querySelector('.kg-box');
+ box.innerHTML='<h2>⌕ Command palette</h2><input id="kgPalInput" type="search" placeholder="Jump to card, layout, share…" aria-label="Search commands"><div id="kgPalList" role="listbox"></div>';
+ openModal(pal);
+ var input=box.querySelector('#kgPalInput'),list=box.querySelector('#kgPalList');
+ function render(){
+  var q=input.value.toLowerCase().trim();
+  palActs=actions().filter(function(a){return !q||a.t.toLowerCase().indexOf(q)>-1}).slice(0,14);
+  palSel=Math.min(palSel,Math.max(palActs.length-1,0));
+  list.innerHTML=palActs.map(function(a,i){return '<button type="button" class="kg-item'+(i===palSel?' sel':'')+'" role="option" aria-selected="'+(i===palSel)+'" data-i="'+i+'"><span>'+esc(a.t)+'</span><small>'+esc(a.h)+'</small></button>'}).join('')||'<p class="sub">No match.</p>';
+ }
+ input.addEventListener('input',function(){palSel=0;render()});
+ input.addEventListener('keydown',function(e){
+  if(e.key==='ArrowDown'){e.preventDefault();palSel=Math.min(palSel+1,palActs.length-1);render()}
+  if(e.key==='ArrowUp'){e.preventDefault();palSel=Math.max(palSel-1,0);render()}
+  if(e.key==='Enter'&&palActs[palSel]){closeModal(pal);palActs[palSel].run()}
+ });
+ list.addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(!b)return;var a=palActs[+b.dataset.i];closeModal(pal);if(a)a.run()});
+ render();
+}
+document.addEventListener('keydown',function(e){
+ var typing=/INPUT|TEXTAREA|SELECT/.test(document.activeElement&&document.activeElement.tagName||'');
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.classList.contains('open')?closeModal(pal):openPalette();return}
+ if(e.key==='Escape'){closeModal(pal);closeModal(help);return}
+ if(typing||e.ctrlKey||e.metaKey||e.altKey)return;
+ var k=e.key.toLowerCase();
+ if(k==='?'){openHelp()}
+ else if(k==='1')applyPreset('scalper',true);
+ else if(k==='2')applyPreset('day',true);
+ else if(k==='3')applyPreset('swing',true);
+ else if(k==='4')applyPreset('minimal',true);
+ else if(k==='s')shareSite();
+ else if(k==='d')downloadCard();
+ else if(k==='h')window.scrollTo({top:0,behavior:REDUCED?'auto':'smooth'});
+});
+/* ---- KPI count-up (numeric values only, once) ---- */
+function countUp(el){
+ if(el.dataset.kgCounted)return;el.dataset.kgCounted='1';
+ var raw=el.textContent.trim();
+ if(!/^[\d,.\s–—\-→·/]+$/.test(raw)||!/\d/.test(raw))return;
+ var nums=raw.match(/[\d,]+(?:\.\d+)?/g);if(!nums)return;
+ if(REDUCED)return;
+ var targets=nums.map(function(n){return parseFloat(n.replace(/,/g,''))});
+ var t0=null,DUR=750;
+ function frame(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/DUR,1),ease=1-Math.pow(1-p,3),i=0;
+  el.textContent=raw.replace(/[\d,]+(?:\.\d+)?/g,function(m){
+   var v=targets[i++]*ease,dec=(m.split('.')[1]||'').length;
+   return dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US')});
+  if(p<1)requestAnimationFrame(frame);else el.textContent=raw}
+ requestAnimationFrame(frame);
+}
+function scanKpis(){document.querySelectorAll('.kpi .v,.near .big,.sigbig,.confbig,.regimebig').forEach(countUp)}
+scanKpis();var kT=null;
+new MutationObserver(function(){clearTimeout(kT);kT=setTimeout(scanKpis,350)}).observe(document.body,{childList:true,subtree:true});
+/* ---- smooth reveal ---- */
+if(!REDUCED&&'IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('kg-in');io.unobserve(en.target)}})},{threshold:.06,rootMargin:'0px 0px -4% 0px'});
+ function armReveal(){document.querySelectorAll('.card,.toolcard,.sigcard,.setup,.mitem,.subcard').forEach(function(el){
+  if(el.classList.contains('kg-reveal'))return;el.classList.add('kg-reveal');io.observe(el)})}
+ armReveal();var rT=null;
+ new MutationObserver(function(){clearTimeout(rT);rT=setTimeout(armReveal,500)}).observe(document.body,{childList:true,subtree:true});
+ setTimeout(function(){document.querySelectorAll('.kg-reveal:not(.kg-in)').forEach(function(el){
+  var r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('kg-in')})},1600);
+}
+/* ---- onboarding first visit ---- */
+if(!ls('kg-onboard-v2')){
+ var ob=document.createElement('div');ob.className='kg-onboard';ob.setAttribute('role','dialog');ob.setAttribute('aria-label','Welcome to ES WAR ROOM');
+ ob.innerHTML='<h2>⚔️ Welcome to the War Room</h2><p><b>Levels first, signal second, trade last.</b> Pick a layout above — Scalper, Day Trader, Swing or Minimal. Press <b>Ctrl K</b> to jump anywhere, <b>?</b> for shortcuts. Every card collapses, pops out, zooms and hides.</p><button type="button" id="kgObOk">Got it — show me the levels</button>';
+ document.body.appendChild(ob);
+ ob.querySelector('#kgObOk').onclick=function(){ls('kg-onboard-v2','1');ob.remove()};
+ setTimeout(function(){if(ob.parentNode){ls('kg-onboard-v2','1');ob.remove()}},30000);
+}
+})();
+</script>
+<!-- /kg-worldclass-v2 -->
 </body></html>
