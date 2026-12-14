@@ -9,7 +9,7 @@
  "headline": "Short bias below 7,274 — Monday repair, reclaim 7,200 or it is a dead cat",
  "reasons": [
   "Bears in control — line 7,274–79",
-  "SPY net GEX $-7.9bn/1% short gamma, flip 7,233 SPX-proxy",
+  "SPY net GEX $-10.4bn/1% short gamma, flip 7,233 SPX-proxy",
   "4.00–4.25%, 2027 dot 4.6%, Jan/Mar hikes priced — PPI Tue",
   "NQ +1.4% Mon delayed; Oracle tonight decides",
   "Monday tech repair; cross-asset lags"
@@ -25,7 +25,7 @@
    "name": "Dealer gamma (GEX)",
    "dir": -1,
    "weight": 3,
-   "note": "SPY net GEX $-7.9bn/1% short gamma, flip 7,233 SPX-proxy"
+   "note": "SPY net GEX $-10.4bn/1% short gamma, flip 7,233 SPX-proxy"
   },
   {
    "name": "Fed / rates",
@@ -93,7 +93,7 @@
   "defend": "7,079 · 7,068",
   "gexFlip": 7233,
   "putWall": 7000,
-  "callWall": 7200
+  "callWall": 7000
  },
  "events": [
   {

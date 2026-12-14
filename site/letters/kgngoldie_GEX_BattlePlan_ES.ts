@@ -1,6 +1,6 @@
-# kgngoldie GEX + Battle Plan levels for /ES  (thinkorswim study)
-# Built Fri Dec 11, 2026, 10:11 PM PT from the GEX Desk snapshot.
-# GEX source: Nasdaq delayed chains via nagken.github.io/tview/letters/gex.html
+# ES WAR ROOM GEX + Battle Plan levels for /ES  (thinkorswim study)
+# Built Mon Dec 14, 2026, 3:21 PM PT from the GEX Desk snapshot.
+# GEX source: Nasdaq delayed chains via the ES WAR ROOM GEX Desk.
 # SPX levels are a SPY x10 proxy. Set "basis" = (/ES price - SPX price)
 # once, and every GEX line shifts onto your futures chart correctly.
 # Battle Plan lines are ES levels already, so basis is NOT added to them.
@@ -11,8 +11,8 @@
 # Daily update: edit the input values below (or paste a fresh copy).
 #
 # Swap-in values if you put this on other charts (set basis = 0):
-#   SPY: flip 723.32, callWall 720, putWall 700, maxPain 725
-#   QQQ: flip 656.29, callWall 680, putWall 640, maxPain 660
+#   SPY: flip 723.26, callWall 700, putWall 700, maxPain 723
+#   QQQ: flip 651.91, callWall 650, putWall 630, maxPain 660
 #   (turn showPlan off for SPY/QQQ)
 
 declare upper;
@@ -21,11 +21,11 @@ input basis = 0.0;            # /ES minus SPX, e.g. 12.5
 input showGEX = yes;
 input showPlan = yes;
 
-# ---- GEX (SPX proxy, Dec 11 snapshot: SPY 705.37, net -$7.89bn/1%, short gamma)
-input gammaFlip = 7233.2;
-input callWall = 7200;
+# ---- GEX (SPX proxy, Dec 14 snapshot: SPY 697.44, net $-10.43bn/1%, short gamma)
+input gammaFlip = 7232.6;
+input callWall = 7000;
 input putWall = 7000;
-input maxPain = 7250;
+input maxPain = 7230;
 
 plot Flip = if showGEX then gammaFlip + basis else Double.NaN;
 Flip.SetDefaultColor(Color.MAGENTA);
@@ -47,13 +47,13 @@ MaxPain.SetDefaultColor(Color.CYAN);
 MaxPain.SetStyle(Curve.SHORT_DASH);
 MaxPain.SetPaintingStrategy(PaintingStrategy.HORIZONTAL);
 
-# ---- Battle Plan Mon Dec 14 plan (ES levels, no basis)
-input bearLine = 7316;        # bears in control below 7210-15, 7316 above that
-input shelfTop = 7215;
-input shelfBottom = 7210;
-input leanRecover = 7136;     # crack 7108/7136 must recover
-input actionable = 7085;      # first actionable test, recover 7096
-input defend = 7015;          # bulls defend, no lower than failed breakdown 6994
+# ---- Battle Plan Tue Dec 15 plan (ES levels, March contract, no basis)
+input bearLine = 7380;        # major gateway higher; bears in control below 7274-79
+input shelfTop = 7279;
+input shelfBottom = 7274;
+input leanRecover = 7200;     # first reclaim gate; 7135 shelf on the way
+input actionable = 7095;      # first actionable flush, recover 7106
+input defend = 7079;          # bulls defend; 7068 failed breakdown must recover 7068 + 7079
 
 plot BearLine = if showPlan then bearLine else Double.NaN;
 BearLine.SetDefaultColor(Color.RED);
@@ -89,6 +89,6 @@ Defend.SetStyle(Curve.SHORT_DASH);
 Defend.SetPaintingStrategy(PaintingStrategy.HORIZONTAL);
 
 # ---- Labels
-AddLabel(showGEX, "GEX Dec 11: SHORT GAMMA -$7.89bn/1% | flip 7233 + basis | call wall 7200 | put wall 7000", Color.MAGENTA);
-AddLabel(showPlan, "Battle Plan Dec 14: bears below 7210-15 | actionable 7085 -> recover 7096 | defend 7015 / 6994", Color.RED);
-AddLabel(yes, "Confluence: call wall 7200 under the 7210-15 shelf; put wall 7000 under 7015 defend", Color.YELLOW);
+AddLabel(showGEX, "ES WAR ROOM GEX Dec 14: SHORT GAMMA $-10.43bn/1% | flip 7233 + basis | call wall 7000 | put wall 7000 | max pain 7230", Color.MAGENTA);
+AddLabel(showPlan, "Battle Plan Dec 15: bears below 7274-79 | reclaim 7200 | actionable 7095 -> recover 7106 | defend 7079 / 7068", Color.RED);
+AddLabel(yes, "Confluence: gamma flip 7233 above the 7200 reclaim gate, under the 7274-79 shelf; walls 7000 under the 7079 defend", Color.YELLOW);
