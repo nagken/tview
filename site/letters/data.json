@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "letters": [
   {
    "id": "2026-12-14",
@@ -52,6 +52,7 @@
     }
    ],
    "summary": [
+    "Morning update (Mon Dec 14, ~6:10 AM PT, delayed indications): U.S. futures faded from about +0.6% early to about +0.2% (S&P) / +0.1% (Nasdaq) after a tech-led Asia rebound (Nikkei +1.9%, Kospi +1.3%) and a flat Europe open. That is repair, not a reclaim: bears still control below 7,210-15, bulls must recover 7,108 then 7,136, and Oracle after today's close is the first AI-financing test of a week stacked with PPI, retail sales, three central banks and Friday expiry. Do not chase shorts into 7,085 support; wait for flush-and-recover.",
     "Friday's bounce came off a textbook sequence: elevator down overnight to 6994, a Failed Breakdown of the Nov 25 low at 7002, then a rip back through 7108 late morning.",
     "That does not flip control. The 7210–15 shelf that supported all week failed Thursday, so bears fully control below it, with 7316 still overhead as the broader bull/bear line.",
     "Bulls need 7108 and then 7136 to recover to earn a backtest of 7210–15; that shelf then has to clear to open 7274 and 7316.",
@@ -662,52 +663,53 @@
     "Trade management: lock ~75% at first level up, more at the second, leave ~10% runner. Never let a green trade go back red.",
     "Golden rule: ~90% of intraday moves do not follow through into trend days — trade level to level, leave runners for the 10%.",
     "Acceptance before entry, or the non-acceptance protocol: recover the low by 5 points and hold a few minutes. The 5 points above a low is the danger zone.",
-    "Housekeeping: ES rolls Mon Dec 14 at 3 PM PT from ESZ2026 to ESH2027; Monday is the last full December-contract day. TradingView ticker stays ES1! — check back-adjust (b-adj) if your chart does not match."
+    "Housekeeping: ES rolls Mon Dec 14 at 3 PM PT from ESZ2026 to ESH2027; Monday is the last full December-contract day. TradingView ticker stays ES1! — check back-adjust (b-adj) if your chart does not match.",
+    "kgngoldie intelligence morning update (Mon Dec 14, 2026 ~6:10 AM PT): levels carried unchanged from the Dec 14 plan - overnight futures (+~0.2% delayed) repaired but did not reclaim 7,108/7,136 on a like-for-like December-contract basis, and ES rolls to March at 3:00 PM PT today, so check contract basis/back-adjust before comparing March prints to these December levels. Gamma (delayed Nasdaq chains, Fri Dec 11): SPY net GEX about -$7.9bn per 1% (short gamma), flip 7,233 SPX-proxy (SPYx10), call wall 7,200, put wall 7,000, max pain 7,250 proxy; QQQ also short gamma. Education only, not financial advice."
    ],
    "macro": {
-    "asOf": "Fri Dec 11, 2026 close · 1:00 PM PT",
+    "asOf": "Mon Dec 14, 2026 · ~6:10 AM PT (delayed indications, not real-time ES)",
     "items": [
      {
-      "tag": "FRI CLOSE",
-      "title": "SPX +0.28% to 7,066 · Nasdaq +1.09% · Dow −0.31% — week still −3.2%",
-      "detail": "A partial bounce, not a reclaim: chips led Friday, energy dragged the Dow, and the S&P 500 gave back most of a midday push above 7,100. For ES Monday, that fade is exactly why 7108/7136 must recover before bulls can claim anything.",
-      "source": "Investopedia",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
+      "tag": "OVERNIGHT",
+      "title": "Futures fade from +0.6% to ~+0.2% S&P / +0.1% Nasdaq; Asia tech-led green, Europe flat",
+      "detail": "Nikkei +1.9% on a strong Tankan, Kospi +1.3%, Taiex +0.6%, Hang Seng +0.5%; Stoxx 600 little changed. The early bounce halved into the U.S. morning - repair under the 7,210-15 shelf, not control flipping. Oracle was up ~1.8-2.7% premarket ahead of tonight's print.",
+      "source": "Morningstar / Dow Jones",
+      "url": "https://www.morningstar.com/news/dow-jones/202612141226/us-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions"
      },
      {
-      "tag": "CHIPS / MAG7",
-      "title": "Broadcom +~9%, Micron +6.6%, Nvidia +1.5% after a fresh 52-week low",
-      "detail": "Broadcom's AI earnings and raised outlook powered a 4%+ semiconductor rebound; Nvidia bounced only after erasing its late-November premium, with its delayed filing and China-chip probe overhang still live. Chip follow-through (or failure) is Monday's ES tell.",
-      "source": "Cboe",
-      "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/"
+      "tag": "GAMMA",
+      "title": "SPY short gamma -$7.9bn/1%, flip 7,233 SPX-proxy; call wall 7,200, put wall 7,000",
+      "detail": "Delayed Nasdaq chains (Fri Dec 11): SPY spot 705.37, max pain 725 (7,250 proxy), nearest Dec 14 expiry also net short gamma; QQQ net GEX about -$3.3bn/1%, flip 656.29, put wall 640. Short gamma amplifies moves both ways - failed-breakdown triggers over blind bids. SPX-proxy = SPYx10, basis excluded.",
+      "source": "kgngoldie GEX desk (delayed Nasdaq chains)",
+      "url": "https://nagken.github.io/tview/letters/"
      },
      {
-      "tag": "OIL / GEOPOLITICS",
-      "title": "WTI −5.8% to $77.20, Brent −6% to $84.77 — lowest since August",
-      "detail": "The House voted 213–208 to curb US fighting in Iran without congressional approval and Israel replaced Netanyahu with Eisenkot, draining the war premium; airlines soared, energy sank. Cheaper oil helps inflation optics but energy drag can cap ES breadth.",
-      "source": "Reuters via Longbridge",
-      "url": "https://longbridge.com/en/news/308533802"
+      "tag": "FED / RATES",
+      "title": "Fed hiked to 4.00-4.25%, 2027 dot 4.6%; DXY ~105.5 near highs, 10Y ~4.88-4.90%",
+      "detail": "Last week's unanimous hike with two more 2027 hikes dotted keeps financial conditions tight even as yields eased Friday. A firm dollar plus yields turning back up is the combo that squeezes ES rallies into 7,210-15; PPI Tuesday is the next inflation test.",
+      "source": "Weekly market briefing",
+      "url": "https://blog.analyticswork.io/weekly-market-briefing-week-51-2026/"
      },
      {
-      "tag": "FED / TRUMP",
-      "title": "Fed hiked to 4.00–4.25% with two more 2027 hikes dotted; Trump blasted the Fed",
-      "detail": "Wednesday's unanimous hike defied Trump's public and private pressure for cuts; core CPI ran 2.9% year over year and the dollar pushed toward 21-month highs. Hawkish Fed + strong dollar is the combo that keeps squeezes on ES rallies into 7210–15.",
-      "source": "Reuters Morning Bid",
-      "url": "https://wncy.com/2026/12/11/morning-bid-dont-fight-the-fed/"
+      "tag": "EARNINGS",
+      "title": "Oracle after today's close (call 2:00 PM PT); Micron Thu after close",
+      "detail": "Oracle is the week's first AI-spending/financing test (consensus ~$21.3bn revenue, $1.89 EPS); Micron Thursday is the memory/AI-demand read. Chip follow-through after Friday's Broadcom-led bounce is Monday's tell - failure there caps ES fast.",
+      "source": "Chart Equity earnings week ahead",
+      "url": "https://chartequity.com/articles/earnings-week-ahead-micron-oracle-nike-preview"
+     },
+     {
+      "tag": "WEEK AHEAD",
+      "title": "PPI Tue 5:30 AM PT · retail Wed 5:30 AM PT · BoE/ECB Thu · BoJ + expiry Fri",
+      "detail": "Three central banks are expected to hike 25bp (BoE Thu 4:00 AM PT, ECB Thu 5:15 AM PT, BoJ Fri), with U.S. PPI and retail sales in front of them and triple/quad witching plus index rebalance Friday. Event risk argues for smaller size and level-to-level trading, not prediction.",
+      "source": "SoFi week ahead",
+      "url": "https://www.sofi.com/article/economy-markets/week-ahead-on-wall-street-triple-witching/"
      },
      {
       "tag": "CROSS-ASSET",
-      "title": "10Y 4.88% (−5bp) · DXY ~105.5 · BTC ~$46.6K · Gold ~$3,753 · VIX ~23.3",
-      "detail": "Yields eased and vol cooled Friday, but the dollar stays firm and Bitcoin is steadying, not recovering. Watch yields and DXY first Monday: rising yields plus a rising dollar squeezes ES hardest.",
-      "source": "The Closing Print",
-      "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-11/"
-     },
-     {
-      "tag": "WATCH NEXT",
-      "title": "ES contract roll Mon 3 PM PT · Micron earnings Dec 17 · FOMC Jan 26–27",
-      "detail": "Monday is the last full December-contract day before ES rolls to March (ESH2027) at 3 PM PT — levels here are December ES until then. Micron on Dec 17 is the next chip catalyst after Friday's rebound.",
-      "source": "TipRanks",
-      "url": "https://www.tipranks.com/news/chip-stocks-micron-sandisk-nvidia-and-amd-are-rebounding-in-pre-market-december-11-heres-why"
+      "title": "WTI ~$77.7-78.0 (+~1%) · gold ~$3,720 (-0.6%) · BTC ~$47-48K · VIX 23.25 Fri",
+      "detail": "Oil is bouncing modestly after Friday's war-premium drain, gold slips as hike expectations firm, Bitcoin steadies with ETF inflows but stays far below its highs - no clean risk-on confirmation. VIX above 20 keeps ranges wide; extreme-fear readings are contrarian fuel only after a level reclaims.",
+      "source": "WSJ futures wrap",
+      "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38"
      }
     ]
    }
