@@ -2,6 +2,694 @@
  "updated": "2026-12-14",
  "letters": [
   {
+   "id": "2026-12-15",
+   "planDate": "2026-12-15",
+   "planLabel": "Tue · Dec 15, 2026 Plan",
+   "letterDate": "Dec 14, 2026 · 12:37 PM PT",
+   "title": "Santa Rally Or Another Dead Cat? Dec 15 Plan",
+   "source": "S&P 500 (SPX/ES) Daily Battle Plan + kgngoldie intelligence",
+   "bias": "BEARS IN CONTROL",
+   "biasTone": "bear",
+   "lean": "Lean: as long as 7079 holds (March contract), ES can test 7200 again, recover it, then 7232 → 7244 → 7274-79. Recovery of that shelf puts 7380 in play. Below 7066, bear case opens.",
+   "reference": 7106,
+   "referenceLabel": "First support (flush 7095, then recover 7106)",
+   "kpis": [
+    {
+     "k": "Bull / Bear line",
+     "v": "7274–79",
+     "s": "Bears firmly control below; 7200 first reclaim",
+     "tone": "red"
+    },
+    {
+     "k": "First actionable",
+     "v": "7095 → 7106",
+     "s": "Flush first support, recover to get long",
+     "tone": "green"
+    },
+    {
+     "k": "Reclaim triggers",
+     "v": "7135 · 7200",
+     "s": "7135 FB shelf; 7200 opens 7232/7244",
+     "tone": "green"
+    },
+    {
+     "k": "Bull defense",
+     "v": "7079 · 7068",
+     "s": "Hold 7079; FB of 7068 must recover both",
+     "tone": "amber"
+    },
+    {
+     "k": "Deep quality",
+     "v": "6849–54",
+     "s": "Next top-tier support, 100+ pts down",
+     "tone": "amber"
+    },
+    {
+     "k": "Event / roll",
+     "v": "PPI Tue 5:30 AM PT",
+     "s": "March ESH2027 levels; Oracle tonight",
+     "tone": "blue"
+    }
+   ],
+   "summary": [
+    "Own-intelligence merge (Mon Dec 14, ~1 PM PT, delayed): Monday repaired intraday (SPX about +0.7% delayed, Nasdaq-100 +1.4%, VIX ~22.5) but dollar at a 21-month high near 105.85, gold and BTC lagging, and Oracle after the close plus Tuesday PPI decide whether this is Santa-rally fuel or another dead cat. Gamma confluence: SPY flip proxy near 7,233 sits right above the 7,200 reclaim and 7,232 resistance — reclaiming both is the real control flip, not a green open.",
+    "Context unchanged: two major shelves were lost last week, 7380 and 7274-79, after a range that trapped both sides. Bears stay in control until those shelves recover; Failed Breakdowns are what trigger rips back toward them.",
+    "Friday's flush swept the November 25 low zone, recovered, and ripped; Sunday/Monday backtested 7200 and dipped. 7200 recovery is the first gate, then 7232, 7244, and the 7274-79 shelf.",
+    "Defense: bulls want 7079 to hold, or only a quick trap below today's 7068 low that recovers both 7068 and 7079. Deeper Failed Breakdowns: 7058, then 7046, then a possible bid zone at 7024 (bonus tag 7010), 6989-84, and November lows near 6964.",
+    "Below that the map thins fast: no other top-tier support until 6849-54, over 100 points lower. If knifing, do not rush in — let price react, flush, and recover.",
+    "Levels from here are March 2027 contract (roll Mon Dec 14). Check your platform basis/back-adjust before comparing to December-contract charts."
+   ],
+   "zones": [
+    {
+     "from": 7380,
+     "to": 7520,
+     "label": "BULL CONTROL",
+     "tone": "bull"
+    },
+    {
+     "from": 7279,
+     "to": 7380,
+     "label": "CONTESTED — shelf recovery zone",
+     "tone": "warn"
+    },
+    {
+     "from": 6964,
+     "to": 7274,
+     "label": "BEAR CONTROL — bounce / reclaim zone",
+     "tone": "bear"
+    },
+    {
+     "from": 6835,
+     "to": 6964,
+     "label": "DEEP — thin support, violent risk",
+     "tone": "bear"
+    }
+   ],
+   "markers": [
+    {
+     "price": 7380,
+     "label": "7380 · major gateway higher",
+     "tone": "green"
+    },
+    {
+     "price": 7276.5,
+     "label": "7274–79 · BEARS CONTROL BELOW",
+     "tone": "red"
+    },
+    {
+     "price": 7200,
+     "label": "7200 · first reclaim gate",
+     "tone": "amber"
+    },
+    {
+     "price": 7135,
+     "label": "7135 · morning shelf FB",
+     "tone": "green"
+    },
+    {
+     "price": 7106,
+     "label": "7106 · first support",
+     "tone": "green"
+    },
+    {
+     "price": 7079,
+     "label": "7079 · bull defense",
+     "tone": "amber"
+    },
+    {
+     "price": 7066,
+     "label": "7066 · bear case below",
+     "tone": "red"
+    },
+    {
+     "price": 6964,
+     "label": "6964 · November lows FB",
+     "tone": "amber"
+    },
+    {
+     "price": 6851.5,
+     "label": "6849–54 · deep quality",
+     "tone": "amber"
+    }
+   ],
+   "setups": [
+    {
+     "trigger": "7095 flush → 7106 recover",
+     "type": "Failed Breakdown / Reclaim · Long",
+     "quality": "A",
+     "protocol": "Do not buy 7106 blind (well tested); flush to 7095 then recover",
+     "targets": "7116 → 7130 → 7135",
+     "notes": "First actionable"
+    },
+    {
+     "trigger": "7068 FB → recover 7068 + 7079",
+     "type": "Failed Breakdown · Long",
+     "quality": "A",
+     "protocol": "Safer entry: flush today's low, recover both levels",
+     "targets": "7089 → 7095 → 7106",
+     "notes": "Defense setup"
+    },
+    {
+     "trigger": "7135 Failed Breakdown",
+     "type": "Failed Breakdown · Long",
+     "quality": "B",
+     "protocol": "Morning shelf of lows; add-on-strength spot",
+     "targets": "7147 → 7166 → 7194/7200",
+     "notes": "Strength add"
+    },
+    {
+     "trigger": "7200 reclaim",
+     "type": "Level Reclaim · Long",
+     "quality": "B",
+     "protocol": "Trappy — need momentum / non-acceptance confirmation",
+     "targets": "7219 → 7232 → 7244",
+     "notes": "Opens shelf backtest"
+    },
+    {
+     "trigger": "7024 bid / 7010 flush tag",
+     "type": "Support bid · Long",
+     "quality": "B",
+     "protocol": "Only if not knifing; skip at full speed, wait flush-recover",
+     "targets": "7040 → 7046 → 7056",
+     "notes": "Higher risk, bears control"
+    },
+    {
+     "trigger": "6964 Failed Breakdown",
+     "type": "Failed Breakdown · Long",
+     "quality": "A",
+     "protocol": "November lows; highly actionable on recovery",
+     "targets": "6989 → 7010 → 7024",
+     "notes": "Deep trigger"
+    }
+   ],
+   "bullPath": [
+    "7079 hold",
+    "7106 recover",
+    "7135",
+    "7166",
+    "7200",
+    "7232",
+    "7244",
+    "7274–79",
+    "7380"
+   ],
+   "bearPath": [
+    "7066 lost",
+    "7058",
+    "7046",
+    "7024",
+    "6989–84",
+    "6964",
+    "6922",
+    "6849–54"
+   ],
+   "timeline": [
+    {
+     "t": "Thu Dec 11 PT",
+     "label": "Shelves lost",
+     "detail": "7380 and 7274-79 shelves failed; elevator-down sell put bears in control."
+    },
+    {
+     "t": "Fri Dec 12 PT",
+     "label": "Failed Breakdown rip",
+     "detail": "November 25 low zone swept, recovered, ripped back toward 7200."
+    },
+    {
+     "t": "Sun–Mon PT",
+     "label": "7200 backtest, dip",
+     "detail": "Backtested 7200, dipped; Monday repair led by tech, dollar at highs."
+    },
+    {
+     "t": "Mon 3 PM PT",
+     "label": "Contract roll",
+     "detail": "Levels now March 2027 (ESH2027); check basis/back-adjust."
+    },
+    {
+     "t": "Mon after close",
+     "label": "Oracle earnings",
+     "detail": "AI-financing test; call 2 PM PT."
+    },
+    {
+     "t": "Tue 5:30 AM PT",
+     "label": "PPI",
+     "detail": "November PPI, first data test after hawkish Fed."
+    }
+   ],
+   "supports": [
+    {
+     "price": 7135.0,
+     "label": "7135",
+     "major": true
+    },
+    {
+     "price": 7130.0,
+     "label": "7130",
+     "major": false
+    },
+    {
+     "price": 7116.0,
+     "label": "7116",
+     "major": false
+    },
+    {
+     "price": 7106.0,
+     "label": "7106",
+     "major": true
+    },
+    {
+     "price": 7100.0,
+     "label": "7100",
+     "major": false
+    },
+    {
+     "price": 7095.0,
+     "label": "7095",
+     "major": false
+    },
+    {
+     "price": 7089.0,
+     "label": "7089",
+     "major": false
+    },
+    {
+     "price": 7079.0,
+     "label": "7079",
+     "major": true
+    },
+    {
+     "price": 7073.0,
+     "label": "7073",
+     "major": false
+    },
+    {
+     "price": 7066.0,
+     "label": "7066",
+     "major": true
+    },
+    {
+     "price": 7056.0,
+     "label": "7056",
+     "major": false
+    },
+    {
+     "price": 7046.0,
+     "label": "7046",
+     "major": true
+    },
+    {
+     "price": 7040.0,
+     "label": "7040",
+     "major": false
+    },
+    {
+     "price": 7031.0,
+     "label": "7031",
+     "major": false
+    },
+    {
+     "price": 7024.0,
+     "label": "7024",
+     "major": true
+    },
+    {
+     "price": 7022.0,
+     "label": "7022",
+     "major": false
+    },
+    {
+     "price": 7010.0,
+     "label": "7010",
+     "major": true
+    },
+    {
+     "price": 7005.0,
+     "label": "7005",
+     "major": false
+    },
+    {
+     "price": 6996.0,
+     "label": "6996",
+     "major": false
+    },
+    {
+     "price": 6986.5,
+     "label": "6986.5",
+     "major": true
+    },
+    {
+     "price": 6981.0,
+     "label": "6981",
+     "major": false
+    },
+    {
+     "price": 6975.0,
+     "label": "6975",
+     "major": false
+    },
+    {
+     "price": 6964.0,
+     "label": "6964",
+     "major": true
+    },
+    {
+     "price": 6958.0,
+     "label": "6958",
+     "major": false
+    },
+    {
+     "price": 6955.0,
+     "label": "6955",
+     "major": false
+    },
+    {
+     "price": 6943.0,
+     "label": "6943",
+     "major": true
+    },
+    {
+     "price": 6938.0,
+     "label": "6938",
+     "major": false
+    },
+    {
+     "price": 6922.0,
+     "label": "6922",
+     "major": true
+    },
+    {
+     "price": 6910.0,
+     "label": "6910",
+     "major": false
+    },
+    {
+     "price": 6898.0,
+     "label": "6898",
+     "major": false
+    },
+    {
+     "price": 6889.0,
+     "label": "6889",
+     "major": false
+    },
+    {
+     "price": 6874.0,
+     "label": "6874",
+     "major": true
+    },
+    {
+     "price": 6864.0,
+     "label": "6864",
+     "major": false
+    },
+    {
+     "price": 6851.5,
+     "label": "6851.5",
+     "major": true
+    },
+    {
+     "price": 6844.0,
+     "label": "6844",
+     "major": false
+    },
+    {
+     "price": 6835.0,
+     "label": "6835",
+     "major": true
+    }
+   ],
+   "resistances": [
+    {
+     "price": 7147.0,
+     "label": "7147",
+     "major": false
+    },
+    {
+     "price": 7160.0,
+     "label": "7160",
+     "major": false
+    },
+    {
+     "price": 7166.0,
+     "label": "7166",
+     "major": true
+    },
+    {
+     "price": 7172.0,
+     "label": "7172",
+     "major": false
+    },
+    {
+     "price": 7181.0,
+     "label": "7181",
+     "major": false
+    },
+    {
+     "price": 7194.0,
+     "label": "7194",
+     "major": true
+    },
+    {
+     "price": 7200.0,
+     "label": "7200",
+     "major": true
+    },
+    {
+     "price": 7214.0,
+     "label": "7214",
+     "major": false
+    },
+    {
+     "price": 7219.0,
+     "label": "7219",
+     "major": false
+    },
+    {
+     "price": 7232.0,
+     "label": "7232",
+     "major": true
+    },
+    {
+     "price": 7241.0,
+     "label": "7241",
+     "major": false
+    },
+    {
+     "price": 7244.0,
+     "label": "7244",
+     "major": true
+    },
+    {
+     "price": 7259.0,
+     "label": "7259",
+     "major": true
+    },
+    {
+     "price": 7269.0,
+     "label": "7269",
+     "major": false
+    },
+    {
+     "price": 7276.5,
+     "label": "7276.5",
+     "major": true
+    },
+    {
+     "price": 7287.0,
+     "label": "7287",
+     "major": false
+    },
+    {
+     "price": 7298.0,
+     "label": "7298",
+     "major": false
+    },
+    {
+     "price": 7306.0,
+     "label": "7306",
+     "major": true
+    },
+    {
+     "price": 7314.0,
+     "label": "7314",
+     "major": false
+    },
+    {
+     "price": 7324.0,
+     "label": "7324",
+     "major": false
+    },
+    {
+     "price": 7328.0,
+     "label": "7328",
+     "major": true
+    },
+    {
+     "price": 7336.0,
+     "label": "7336",
+     "major": true
+    },
+    {
+     "price": 7341.0,
+     "label": "7341",
+     "major": false
+    },
+    {
+     "price": 7346.0,
+     "label": "7346",
+     "major": true
+    },
+    {
+     "price": 7354.0,
+     "label": "7354",
+     "major": true
+    },
+    {
+     "price": 7360.0,
+     "label": "7360",
+     "major": false
+    },
+    {
+     "price": 7368.0,
+     "label": "7368",
+     "major": false
+    },
+    {
+     "price": 7373.0,
+     "label": "7373",
+     "major": false
+    },
+    {
+     "price": 7380.0,
+     "label": "7380",
+     "major": true
+    },
+    {
+     "price": 7390.0,
+     "label": "7390",
+     "major": false
+    },
+    {
+     "price": 7399.0,
+     "label": "7399",
+     "major": true
+    },
+    {
+     "price": 7408.0,
+     "label": "7408",
+     "major": false
+    },
+    {
+     "price": 7419.0,
+     "label": "7419",
+     "major": false
+    },
+    {
+     "price": 7426.0,
+     "label": "7426",
+     "major": true
+    },
+    {
+     "price": 7448.0,
+     "label": "7448",
+     "major": false
+    },
+    {
+     "price": 7454.0,
+     "label": "7454",
+     "major": false
+    },
+    {
+     "price": 7459.0,
+     "label": "7459",
+     "major": true
+    },
+    {
+     "price": 7469.0,
+     "label": "7469",
+     "major": false
+    },
+    {
+     "price": 7474.0,
+     "label": "7474",
+     "major": false
+    },
+    {
+     "price": 7480.0,
+     "label": "7480",
+     "major": true
+    },
+    {
+     "price": 7484.0,
+     "label": "7484",
+     "major": false
+    },
+    {
+     "price": 7496.0,
+     "label": "7496",
+     "major": false
+    },
+    {
+     "price": 7502.0,
+     "label": "7502",
+     "major": true
+    }
+   ],
+   "notes": [
+    "March 2027 contract levels from Dec 15 plan onward; December contract ceases Friday 5 PM PT, most volume rolled by Tuesday.",
+    "Profit-protection: lock ~75% at first level up, more at second, leave ~10% runner; never let green go red.",
+    "No prediction: plan zones, wait for Failed Breakdown/reclaim triggers, manage level to level.",
+    "Own intelligence: gamma flip proxy ~7,233 (SPY delayed, Dec 11) aligns with 7200 reclaim + 7232 resistance; put wall proxy 7,000 under defense. Delayed/proxy, not real-time ES.",
+    "Education only, not financial advice."
+   ],
+   "macro": {
+    "asOf": "Mon Dec 14, 2026 · ~1:00 PM PT (delayed indications, not real-time ES)",
+    "items": [
+     {
+      "tag": "TAPE",
+      "title": "Monday repair: SPX ~+0.7%, Nasdaq-100 ~+1.4% delayed; VIX ~22.5",
+      "detail": "Tech-led bounce after Friday; still below 7200/7274 control shelves, so repair not reclaim.",
+      "source": "Market snapshot",
+      "url": "https://markets.khodakhah.net/daily/2026-12-14.html"
+     },
+     {
+      "tag": "DOLLAR",
+      "title": "DXY ~105.85, 21-month high; gold ~$3,682, BTC ~$46,993 lag",
+      "detail": "Strong dollar + Jan/Mar hike pricing headwind; cross-asset does not confirm risk-on.",
+      "source": "Market snapshot",
+      "url": "https://markets.khodakhah.net/daily/2026-12-14.html"
+     },
+     {
+      "tag": "FED",
+      "title": "Hawkish Fed: 4.00–4.25%, 2027 dot 4.6%; 10Y ~4.90%",
+      "detail": "PPI Tuesday is the first inflation test; even in-line prints may be punished.",
+      "source": "Schwab",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+     },
+     {
+      "tag": "EARNINGS",
+      "title": "Oracle after close Mon, call 2 PM PT",
+      "detail": "AI capex/debt-financing test after last week's rout; consensus ~$21.3B rev / $1.89 EPS.",
+      "source": "Schwab",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+     },
+     {
+      "tag": "OIL",
+      "title": "Brent ~$85.5 rebounding on Red Sea/Hormuz headlines",
+      "detail": "Oil bounce after Friday plunge adds inflation optics into PPI.",
+      "source": "US Open Brief",
+      "url": "https://www.samuelandcotrading.com/us-open-market-brief-14-december-2026-dollar-climbs-oracle-test/"
+     },
+     {
+      "tag": "GAMMA",
+      "title": "SPY short gamma, flip proxy ~7,233, put wall 7,000 (Dec 11 delayed)",
+      "detail": "Moves amplify below flip; reclaim 7200+7232 aligns plan and gamma control flip.",
+      "source": "kgngoldie GEX Desk",
+      "url": "https://nagken.github.io/tview/letters/gex.html"
+     }
+    ]
+   }
+  },
+  {
    "id": "2026-12-14",
    "planDate": "2026-12-14",
    "planLabel": "Mon · Dec 14, 2026 Plan",

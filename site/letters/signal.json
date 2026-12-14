@@ -1,25 +1,25 @@
 {
- "asOfPT": "Mon Dec 14, 2026 · 6:15 AM PT",
- "planDate": "2026-12-14",
+ "asOfPT": "Mon Dec 14, 2026 · 1:00 PM PT",
+ "planDate": "2026-12-15",
  "signal": "HOLD — WAIT",
  "simple": "HOLD",
- "score": -7,
+ "score": -9,
  "maxScore": 18,
- "scorePct": -39,
- "headline": "Short bias below 7,210 — overnight repair, do not chase into 7,085",
+ "scorePct": -50,
+ "headline": "Short bias below 7,274 — Monday repair, reclaim 7,200 or it is a dead cat",
  "reasons": [
-  "Bears in control — line 7,210–15",
+  "Bears in control — line 7,274–79",
   "SPY net GEX $-7.9bn/1% short gamma, flip 7,233 SPX-proxy",
-  "Hiked to 4.00–4.25%, 2027 dot 4.6% — hawkish",
-  "Asia chips led overnight; Oracle tonight is the AI-financing test",
-  "Nikkei +1.9%, Kospi +1.3%; Europe flat, futures faded to ~+0.2% delayed"
+  "4.00–4.25%, 2027 dot 4.6%, Jan/Mar hikes priced — PPI Tue",
+  "NQ +1.4% Mon delayed; Oracle tonight decides",
+  "Monday tech repair; cross-asset lags"
  ],
  "factors": [
   {
    "name": "Battle plan bias",
    "dir": -1,
    "weight": 3,
-   "note": "Bears in control — line 7,210–15"
+   "note": "Bears in control — line 7,274–79"
   },
   {
    "name": "Dealer gamma (GEX)",
@@ -31,76 +31,76 @@
    "name": "Fed / rates",
    "dir": -1,
    "weight": 2,
-   "note": "Hiked to 4.00–4.25%, 2027 dot 4.6% — hawkish"
+   "note": "4.00–4.25%, 2027 dot 4.6%, Jan/Mar hikes priced — PPI Tue"
   },
   {
    "name": "Weekly trend / breadth",
    "dir": -1,
    "weight": 2,
-   "note": "SPX −3.16% last week; Friday bounce faded, narrow repair"
+   "note": "SPX -3.16% last week; Monday repair below control shelves"
   },
   {
    "name": "Dollar + yields",
    "dir": -1,
    "weight": 1,
-   "note": "DXY ~105.5 near highs; 10Y ~4.88–4.90%"
+   "note": "DXY 105.85 21-mo high; 10Y ~4.90%"
   },
   {
    "name": "VIX / fear",
    "dir": 0,
    "weight": 1,
-   "note": "VIX 23.25 Fri, off ~26 peak; elevated = wide ranges, contrarian fuel only on reclaim"
+   "note": "VIX ~22.5 Mon delayed, easing but elevated"
   },
   {
    "name": "Chips / AI bounce",
    "dir": 1,
    "weight": 2,
-   "note": "Asia chips led overnight; Oracle tonight is the AI-financing test"
+   "note": "NQ +1.4% Mon delayed; Oracle tonight decides"
   },
   {
    "name": "Overnight Asia/Europe",
    "dir": 1,
    "weight": 1,
-   "note": "Nikkei +1.9%, Kospi +1.3%; Europe flat, futures faded to ~+0.2% delayed"
+   "note": "Monday tech repair; cross-asset lags"
   },
   {
    "name": "Policy / G20",
    "dir": 1,
    "weight": 1,
-   "note": "G20 Miami Mon–Tue, Trump–Xi trade-truce talk Tue — headline relief possible"
+   "note": "G20 / Trump-Xi headline risk both ways"
   },
   {
    "name": "Oil / geopolitics",
-   "dir": 1,
+   "dir": -1,
    "weight": 1,
-   "note": "WTI ~$77.7 after war-premium drain helps inflation optics"
+   "note": "Brent +1.2% Red Sea/Hormuz headlines — inflation optics"
   },
   {
    "name": "Event risk this week",
    "dir": -1,
    "weight": 1,
-   "note": "PPI Tue, retail Wed, BoE/ECB/BoJ + Micron Thu–Fri, expiry Fri"
+   "note": "Oracle, PPI, retail, BoE/ECB/BoJ, Micron, witching"
   }
  ],
  "triggers": [
-  "BUY trigger: test 7,085 → recover 7,096 (Failed Breakdown), then 7,108/7,136 reclaim",
-  "SELL/HOLD: rallies fail below 7,210–15 shelf; 7,316 flips control to bulls",
-  "Danger: lose 7,015 and 6,994 FB fails → deep quality 6,785–90"
+  "BUY trigger: flush 7,095 → recover 7,106, or 7,068 FB recovering 7,079; then 7,135 / 7,200 reclaim",
+  "SELL/HOLD: rallies fail below 7,200 and 7,274–79 shelf; above shelf + 7,380 flips control",
+  "Danger: lose 7,066 / 7,046 → 7,024, 6,964, deep quality 6,849–54"
  ],
  "levels": {
-  "bearLine": "7,210–15",
-  "actionable": "7,085 → 7,096",
-  "defend": "7,015 · 6,994",
+  "bearLine": "7,274–79",
+  "actionable": "7,095 → 7,106",
+  "defend": "7,079 · 7,068",
   "gexFlip": 7233,
   "putWall": 7000,
   "callWall": 7200
  },
  "events": [
   {
-   "when": "Mon Dec 14",
-   "what": "ES contract roll 3:00 PM PT · Oracle earnings after close, call 2:00 PM PT · G20 Miami",
-   "why": "AI/financing test",
-   "at": "2026-12-14T15:00:00-08:00"
+   "when": "Mon Dec 14 · after close",
+   "what": "Oracle earnings, call 2:00 PM PT · ES roll to March",
+   "why": "AI-financing test",
+   "at": "2026-12-14T14:00:00-08:00"
   },
   {
    "when": "Tue Dec 15 · 5:30 AM PT",
@@ -116,7 +116,7 @@
   },
   {
    "when": "Thu Dec 17",
-   "what": "BoE 4:00 AM PT · ECB 5:15 AM PT · jobless claims/housing 5:30 AM PT · Micron + Nike after close",
+   "what": "BoE 4:00 AM PT · ECB 5:15 AM PT · jobless/housing 5:30 AM PT · Micron + Nike after close",
    "why": "Central banks + chips",
    "at": "2026-12-17T04:00:00-08:00"
   },
@@ -129,49 +129,49 @@
  ],
  "correlations": [
   {
-   "asset": "ES futures (delayed)",
-   "close": "~+0.2% early Mon",
-   "day": "faded from +0.6%",
-   "read": "Repair, not reclaim — check Dec/March basis at roll"
+   "asset": "SPX (delayed Mon)",
+   "close": "7,117 +0.73%",
+   "day": "tech-led repair",
+   "read": "Below 7,200 reclaim, not control"
   },
   {
    "asset": "NQ Nasdaq100",
-   "close": "26,312.85 Fri",
-   "day": "futures ~+0.1% Mon",
-   "read": "Chips led Asia; follow-through is the tell"
+   "close": "+1.43% Mon delayed",
+   "day": "chips lead",
+   "read": "Follow-through vs Oracle tonight is tell"
   },
   {
    "asset": "BTC",
-   "close": "~$47–48K",
-   "day": "steadying Sun",
-   "read": "ETF inflow, still no risk-on confirm"
+   "close": "~$46,993",
+   "day": "-1.3% Mon",
+   "read": "No risk-on confirm"
   },
   {
    "asset": "Gold",
-   "close": "~$3,720",
-   "day": "−0.6% Mon early",
-   "read": "Hike expectations cap hedge bid"
+   "close": "~$3,682",
+   "day": "-1.3% Mon",
+   "read": "Dollar crushes hedge bid"
   },
   {
-   "asset": "WTI Oil",
-   "close": "~$77.7–78.0",
-   "day": "+~1% Mon early",
-   "read": "Bouncing after war-premium drain"
+   "asset": "Brent Oil",
+   "close": "~$85.49",
+   "day": "+1.2% Mon",
+   "read": "Geopolitics bounce, PPI optics worse"
   },
   {
    "asset": "DXY",
-   "close": "~105.5",
-   "day": "near highs",
-   "read": "Headwind for ES rallies"
+   "close": "~105.85",
+   "day": "21-month high",
+   "read": "Headwind for rallies"
   },
   {
    "asset": "US 10Y / VIX",
-   "close": "~4.88–4.90% / 23.25",
-   "day": "Fri closes",
-   "read": "Yields eased, vol still >20"
+   "close": "~4.90% / 22.50",
+   "day": "Mon delayed",
+   "read": "Yields firm, vol easing but >20"
   }
  ],
- "corrAsOf": "Mon Dec 14, 2026 ~6:15 AM PT delayed indications + Fri Dec 11 closes",
+ "corrAsOf": "Mon Dec 14, 2026 · ~7:00 AM PT delayed snapshot + Fri closes",
  "sources": [
   "https://www.morningstar.com/news/dow-jones/202612141226/us-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions",
   "https://www.sofi.com/article/economy-markets/week-ahead-on-wall-street-triple-witching/",
@@ -179,5 +179,5 @@
   "https://chartequity.com/articles/earnings-week-ahead-micron-oracle-nike-preview"
  ],
  "disclaimer": "Education only, not financial advice. Signal is a transparent scorecard, not a guarantee.",
- "asOfISO": "2026-12-14T06:15:00-08:00"
+ "asOfISO": "2026-12-14T13:00:00-08:00"
 }
