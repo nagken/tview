@@ -2,6 +2,682 @@
  "updated": "2026-12-15",
  "letters": [
   {
+   "id": "2026-12-16",
+   "planDate": "2026-12-16",
+   "planLabel": "Wed · Dec 16, 2026 Plan",
+   "letterDate": "Dec 15, 2026 · 11:53 AM PT",
+   "title": "What Will Trigger A Rally In SPX? Dec 16 Plan",
+   "source": "S&P 500 (SPX/ES) Daily Battle Plan + kgngoldie intelligence",
+   "bias": "BEARS IN CONTROL",
+   "biasTone": "bear",
+   "lean": "Lean: ES can reclaim and defend 7,010, then see 7,079; above that 7,135, then 7,195-7,200. 7,135 must recover for bulls to take control — until then bounces are actionable trades, not a sustained low. Lose 6,988/6,986 and the map thins into a dead zone toward the Nov 20 low near 6,960, then 6,897 and deep quality 6,849-54.",
+   "reference": 7010,
+   "referenceLabel": "Key support (sweep toward 6996, then recover 7010)",
+   "kpis": [
+    {
+     "k": "Bull / Bear line",
+     "v": "7135",
+     "s": "Must recover for bulls to take control",
+     "tone": "red"
+    },
+    {
+     "k": "First actionable",
+     "v": "6996 → 7010",
+     "s": "Sweep 7010, recover it — no direct re-buy",
+     "tone": "green"
+    },
+    {
+     "k": "Reclaim triggers",
+     "v": "7079 · 7135",
+     "s": "7079 opens 7135; 7135 opens 7195-7200",
+     "tone": "green"
+    },
+    {
+     "k": "Bull defense",
+     "v": "7010 · 6986",
+     "s": "7010 shelf; 6986 was Tue low of day",
+     "tone": "amber"
+    },
+    {
+     "k": "Deep quality",
+     "v": "6849–54",
+     "s": "Very high quality zone far below",
+     "tone": "amber"
+    },
+    {
+     "k": "Event / roll",
+     "v": "Retail Wed 5:30 AM PT",
+     "s": "Nov retail exp. 0.0% · March contract",
+     "tone": "blue"
+    }
+   ],
+   "summary": [
+    "Tuesday repeated the cycle: elevator down to 6,986, Failed Breakdowns at 7,024 and then the 7,010 shelf, and a late 7,010 reclaim — but none of the lost shelves above recovered. Cash closed weaker anyway: S&P 500 -1.30% at 6,893.46, Dow -1.62%, Nasdaq Composite -0.87%, VIX 25.40, even with Oracle +9.9%. That is a second straight close under 7,000, so Wednesday is a reclaim test, not a bottom call.",
+    "The rally trigger is shelf recovery, in order: defend/reclaim 7,010, then 7,079 (Tuesday morning's lost major low), then 7,135 (the Sunday/Monday shelf whose failure started the slide), then 7,195-7,200 (last Wednesday's low, where rallies kept stalling), then 7,272/7,274-79. Each recovery shifts control from bears toward bulls; 7,135 is the line that matters most.",
+    "Actionable longs are Failed Breakdowns, not knife catches: sweep 7,010 (ideally toward 6,996) and recover it; a Failed Breakdown of Tuesday's 6,986 low; and, deeper, the November 20 low near 6,960, which is highly actionable on recovery. Add-on-strength reclaims: 7,010, 7,022, 7,044 and 7,079.",
+    "Below 6,986 the map thins fast — a dead zone with little support for a long way. 6,897 is only a flush-and-recover or hard-bounce spot, not a rush-in bid. The next very high quality zone is 6,849-54; if price is knifing into it, wait for a flush and recovery or a defended bounce first.",
+    "Bear case begins under 6,988. Breakdown shorts trap most of the time in this tape, so they stay an advanced, low-win-rate play; the plan's edge remains long Failed Breakdowns managed level to level.",
+    "Levels are March 2027 contract (roll Mon Dec 14). Check your platform basis/back-adjust before comparing to December-contract charts."
+   ],
+   "zones": [
+    {
+     "from": 7380,
+     "to": 7520,
+     "label": "BULL CONTROL",
+     "tone": "bull"
+    },
+    {
+     "from": 7135,
+     "to": 7380,
+     "label": "CONTESTED — shelf recovery zone",
+     "tone": "warn"
+    },
+    {
+     "from": 6960,
+     "to": 7135,
+     "label": "BEAR CONTROL — bounce / reclaim zone",
+     "tone": "bear"
+    },
+    {
+     "from": 6835,
+     "to": 6960,
+     "label": "DEEP — thin support, violent risk",
+     "tone": "bear"
+    }
+   ],
+   "markers": [
+    {
+     "price": 7380,
+     "label": "7380 · major gateway higher",
+     "tone": "green"
+    },
+    {
+     "price": 7276.5,
+     "label": "7274–79 · lost shelf",
+     "tone": "red"
+    },
+    {
+     "price": 7197.5,
+     "label": "7195–7200 · stall shelf",
+     "tone": "amber"
+    },
+    {
+     "price": 7135,
+     "label": "7135 · BULLS NEED THIS BACK",
+     "tone": "red"
+    },
+    {
+     "price": 7079,
+     "label": "7079 · reclaim gate",
+     "tone": "amber"
+    },
+    {
+     "price": 7010,
+     "label": "7010 · key support",
+     "tone": "green"
+    },
+    {
+     "price": 6986,
+     "label": "6986 · Tue low, FB spot",
+     "tone": "amber"
+    },
+    {
+     "price": 6960,
+     "label": "6960 · Nov 20 low FB",
+     "tone": "green"
+    },
+    {
+     "price": 6851.5,
+     "label": "6849–54 · deep quality",
+     "tone": "amber"
+    }
+   ],
+   "setups": [
+    {
+     "trigger": "7010 sweep (→6996) → recover 7010",
+     "type": "Failed Breakdown · Long",
+     "quality": "A",
+     "protocol": "Do not re-buy 7010 direct; sweep it, then recover",
+     "targets": "7022 → 7040 → 7046",
+     "notes": "First actionable"
+    },
+    {
+     "trigger": "6986 Failed Breakdown",
+     "type": "Failed Breakdown · Long",
+     "quality": "A",
+     "protocol": "Flush Tue low of day, recover it; dead zone below",
+     "targets": "7010 → 7022 → 7040",
+     "notes": "Defense setup"
+    },
+    {
+     "trigger": "7022 / 7044 / 7079 reclaims",
+     "type": "Level Reclaim · Long",
+     "quality": "B",
+     "protocol": "Add on strength only with momentum confirmation",
+     "targets": "7079 → 7096 → 7135",
+     "notes": "Strength adds"
+    },
+    {
+     "trigger": "7135 reclaim",
+     "type": "Level Reclaim · Long",
+     "quality": "B",
+     "protocol": "Control flips only above here; expect a fight",
+     "targets": "7147 → 7165 → 7195-7200",
+     "notes": "Bull control gate"
+    },
+    {
+     "trigger": "6960 Failed Breakdown",
+     "type": "Failed Breakdown · Long",
+     "quality": "A",
+     "protocol": "Nov 20 major low; highly actionable on recovery",
+     "targets": "6988 → 7010 → 7022",
+     "notes": "Deep trigger"
+    },
+    {
+     "trigger": "6849–54 flush → recover",
+     "type": "Failed Breakdown · Long",
+     "quality": "A",
+     "protocol": "Very high quality; never knife-catch at full speed",
+     "targets": "6897 → 6911 → 6960",
+     "notes": "Deep quality"
+    }
+   ],
+   "bullPath": [
+    "7010 defend",
+    "7022",
+    "7044",
+    "7079",
+    "7135",
+    "7165",
+    "7195–7200",
+    "7232",
+    "7244",
+    "7274–79",
+    "7380"
+   ],
+   "bearPath": [
+    "6988 lost",
+    "6986",
+    "6960",
+    "6938",
+    "6911",
+    "6897",
+    "6874",
+    "6849–54",
+    "6835"
+   ],
+   "timeline": [
+    {
+     "t": "Fri Dec 11 PT",
+     "label": "Elevator down, FB rip",
+     "detail": "Lost 7200, flushed the Nov 25 low zone to 7058, recovered and ripped."
+    },
+    {
+     "t": "Sun–Mon PT",
+     "label": "7200 backtest fails",
+     "detail": "Rallied to 7200, dipped hard; bears kept control, sold to 7039 Mon."
+    },
+    {
+     "t": "Tue Dec 15 PT",
+     "label": "7010 shelf, 6986 low",
+     "detail": "Elevator down again; 7024 and 7010 Failed Breakdowns, late 7010 reclaim."
+    },
+    {
+     "t": "Tue close PT",
+     "label": "Cash weaker",
+     "detail": "SPX -1.30% at 6,893.46, VIX 25.40 despite Oracle +9.9%."
+    },
+    {
+     "t": "Wed 5:30 AM PT",
+     "label": "Retail sales",
+     "detail": "November retail, exp. 0.0% m/m; PMIs 6:45 AM PT."
+    },
+    {
+     "t": "Thu–Fri PT",
+     "label": "Banks + Micron + witching",
+     "detail": "BoE/ECB Thu, Micron/Nike Thu close, BoJ + quad witching Fri."
+    }
+   ],
+   "supports": [
+    {
+     "price": 7010.0,
+     "label": "7010",
+     "major": true
+    },
+    {
+     "price": 7005.0,
+     "label": "7005",
+     "major": false
+    },
+    {
+     "price": 6996.0,
+     "label": "6996",
+     "major": false
+    },
+    {
+     "price": 6988.0,
+     "label": "6988",
+     "major": true
+    },
+    {
+     "price": 6980.0,
+     "label": "6980",
+     "major": false
+    },
+    {
+     "price": 6975.0,
+     "label": "6975",
+     "major": true
+    },
+    {
+     "price": 6965.0,
+     "label": "6965",
+     "major": false
+    },
+    {
+     "price": 6958.0,
+     "label": "6958",
+     "major": true
+    },
+    {
+     "price": 6955.0,
+     "label": "6955",
+     "major": false
+    },
+    {
+     "price": 6943.0,
+     "label": "6943",
+     "major": true
+    },
+    {
+     "price": 6938.0,
+     "label": "6938",
+     "major": false
+    },
+    {
+     "price": 6929.0,
+     "label": "6929",
+     "major": false
+    },
+    {
+     "price": 6921.0,
+     "label": "6921",
+     "major": false
+    },
+    {
+     "price": 6911.0,
+     "label": "6911",
+     "major": true
+    },
+    {
+     "price": 6897.0,
+     "label": "6897",
+     "major": true
+    },
+    {
+     "price": 6886.0,
+     "label": "6886",
+     "major": false
+    },
+    {
+     "price": 6874.0,
+     "label": "6874",
+     "major": false
+    },
+    {
+     "price": 6864.0,
+     "label": "6864",
+     "major": false
+    },
+    {
+     "price": 6851.5,
+     "label": "6849–6854",
+     "major": true
+    },
+    {
+     "price": 6844.0,
+     "label": "6844",
+     "major": false
+    },
+    {
+     "price": 6835.0,
+     "label": "6835",
+     "major": true
+    }
+   ],
+   "resistances": [
+    {
+     "price": 7022.0,
+     "label": "7022",
+     "major": true
+    },
+    {
+     "price": 7031.0,
+     "label": "7031",
+     "major": false
+    },
+    {
+     "price": 7040.0,
+     "label": "7040",
+     "major": true
+    },
+    {
+     "price": 7046.0,
+     "label": "7046",
+     "major": false
+    },
+    {
+     "price": 7065.0,
+     "label": "7065",
+     "major": true
+    },
+    {
+     "price": 7076.0,
+     "label": "7076",
+     "major": false
+    },
+    {
+     "price": 7089.0,
+     "label": "7089",
+     "major": false
+    },
+    {
+     "price": 7096.0,
+     "label": "7096",
+     "major": true
+    },
+    {
+     "price": 7100.0,
+     "label": "7100",
+     "major": false
+    },
+    {
+     "price": 7104.0,
+     "label": "7104",
+     "major": false
+    },
+    {
+     "price": 7116.0,
+     "label": "7116",
+     "major": true
+    },
+    {
+     "price": 7126.0,
+     "label": "7126",
+     "major": false
+    },
+    {
+     "price": 7135.0,
+     "label": "7135",
+     "major": true
+    },
+    {
+     "price": 7147.0,
+     "label": "7147",
+     "major": false
+    },
+    {
+     "price": 7160.0,
+     "label": "7160",
+     "major": false
+    },
+    {
+     "price": 7165.0,
+     "label": "7165",
+     "major": true
+    },
+    {
+     "price": 7172.0,
+     "label": "7172",
+     "major": false
+    },
+    {
+     "price": 7181.0,
+     "label": "7181",
+     "major": false
+    },
+    {
+     "price": 7197.5,
+     "label": "7195–7200",
+     "major": true
+    },
+    {
+     "price": 7214.0,
+     "label": "7214",
+     "major": false
+    },
+    {
+     "price": 7219.0,
+     "label": "7219",
+     "major": false
+    },
+    {
+     "price": 7232.0,
+     "label": "7232",
+     "major": true
+    },
+    {
+     "price": 7241.0,
+     "label": "7241",
+     "major": false
+    },
+    {
+     "price": 7244.0,
+     "label": "7244",
+     "major": true
+    },
+    {
+     "price": 7259.0,
+     "label": "7259",
+     "major": true
+    },
+    {
+     "price": 7269.0,
+     "label": "7269",
+     "major": false
+    },
+    {
+     "price": 7276.5,
+     "label": "7274–7279",
+     "major": true
+    },
+    {
+     "price": 7287.0,
+     "label": "7287",
+     "major": false
+    },
+    {
+     "price": 7298.0,
+     "label": "7298",
+     "major": false
+    },
+    {
+     "price": 7306.0,
+     "label": "7306",
+     "major": true
+    },
+    {
+     "price": 7314.0,
+     "label": "7314",
+     "major": false
+    },
+    {
+     "price": 7324.0,
+     "label": "7324",
+     "major": false
+    },
+    {
+     "price": 7328.0,
+     "label": "7328",
+     "major": true
+    },
+    {
+     "price": 7336.0,
+     "label": "7336",
+     "major": true
+    },
+    {
+     "price": 7341.0,
+     "label": "7341",
+     "major": false
+    },
+    {
+     "price": 7346.0,
+     "label": "7346",
+     "major": true
+    },
+    {
+     "price": 7354.0,
+     "label": "7354",
+     "major": true
+    },
+    {
+     "price": 7360.0,
+     "label": "7360",
+     "major": false
+    },
+    {
+     "price": 7368.0,
+     "label": "7368",
+     "major": false
+    },
+    {
+     "price": 7373.0,
+     "label": "7373",
+     "major": false
+    },
+    {
+     "price": 7380.0,
+     "label": "7380",
+     "major": true
+    },
+    {
+     "price": 7390.0,
+     "label": "7390",
+     "major": false
+    },
+    {
+     "price": 7399.0,
+     "label": "7399",
+     "major": true
+    },
+    {
+     "price": 7408.0,
+     "label": "7408",
+     "major": false
+    },
+    {
+     "price": 7419.0,
+     "label": "7419",
+     "major": false
+    },
+    {
+     "price": 7426.0,
+     "label": "7426",
+     "major": true
+    },
+    {
+     "price": 7448.0,
+     "label": "7448",
+     "major": false
+    },
+    {
+     "price": 7454.0,
+     "label": "7454",
+     "major": false
+    },
+    {
+     "price": 7459.0,
+     "label": "7459",
+     "major": true
+    },
+    {
+     "price": 7469.0,
+     "label": "7469",
+     "major": false
+    },
+    {
+     "price": 7474.0,
+     "label": "7474",
+     "major": false
+    },
+    {
+     "price": 7480.0,
+     "label": "7480",
+     "major": true
+    },
+    {
+     "price": 7484.0,
+     "label": "7484",
+     "major": false
+    },
+    {
+     "price": 7496.0,
+     "label": "7496",
+     "major": false
+    },
+    {
+     "price": 7502.0,
+     "label": "7502",
+     "major": true
+    }
+   ],
+   "notes": [
+    "March 2027 contract levels; December contract ceases Friday 5 PM PT, most volume rolled by Tuesday.",
+    "Profit-protection: lock ~75% at first level up, more at second, leave ~10% runner; never let green go red.",
+    "No prediction: plan zones, wait for Failed Breakdown/reclaim triggers, manage level to level.",
+    "Updated afternoon with fresh structure levels · Tue Dec 15, 2026 ~2:45 PM PT.",
+    "Gamma (delayed Nasdaq chains, Mon Dec 14 ~3:17 PM PT): SPY spot 697.44, net GEX about -$10.4bn per 1% (short gamma), flip 723.26 (7,233 SPX-proxy, SPYx10), call wall and put wall both 700 (7,000 proxy), max pain 723; QQQ net GEX about -$5.0bn per 1%, flip 651.91, call wall 650, put wall 630, max pain 660. Delayed/proxy, basis excluded, not real-time ES. Education only, not financial advice."
+   ],
+   "macro": {
+    "asOf": "Tue Dec 15, 2026 · ~2:45 PM PT (Tue closes, delayed indications, not real-time ES)",
+    "items": [
+     {
+      "tag": "TAPE",
+      "title": "SPX -1.30% at 6,893.46, Dow -1.62%, Nasdaq -0.87%, VIX 25.40",
+      "detail": "Second straight close under 7,000 and below Monday's 6,984.58; Dow and Nasdaq both negative for 2026. Oracle +9.9% could not save the tape while Nvidia fell about -3.6% to a yearly low. Wednesday's bounce must reclaim 7,010/7,079, then 7,135, to change anything.",
+      "source": "Market close recap",
+      "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"
+     },
+     {
+      "tag": "FED / PPI",
+      "title": "Core PPI +0.4% kept Jan hike odds ~83%; Williams: more tightening likely in 2027",
+      "detail": "Headline PPI eased on energy, but core stayed hot and New York Fed's Williams said progress on core services inflation has stalled. 10Y eased to about 4.84% and the 2Y to about 4.68% late Tuesday — yields helped at the margin, the policy path did not.",
+      "source": "investingLive wrap",
+      "url": "https://feedsmonitor.com/article/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-f5e42b915d"
+     },
+     {
+      "tag": "POLICY / G20",
+      "title": "G20 Miami: U.S. deals with India and Vietnam; Trump decision on Iran pending",
+      "detail": "Trade deals landed at the summit while China warned protectionism will not make the U.S. more competitive, and Trump said he will decide on Iran after meeting Israel's prime minister next week. Headline risk stays two-way into a thin-support tape.",
+      "source": "Market Quick Take",
+      "url": "https://liquidityfinder.com/post/market-quick-take-risk-sentiment-brightens-on-oracle-earnings-15-december-2026-f752rB"
+     },
+     {
+      "tag": "CROSS-ASSET",
+      "title": "DXY ~106, gold $3,706 (+1.1%), WTI $76.08 settle, BTC ~$45,271 (-0.9%)",
+      "detail": "Dollar at cycle highs is the rally headwind; gold bid despite it says hedge demand is real. Oil slipped under $76 late and Bitcoin tracked equities lower — no cross-asset risk-on confirmation for a Wednesday rip until levels reclaim.",
+      "source": "investingLive wrap",
+      "url": "https://feedsmonitor.com/article/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-f5e42b915d"
+     },
+     {
+      "tag": "GAMMA",
+      "title": "SPY short gamma -$10.4bn/1%, flip 7,233 proxy; walls 7,000; QQQ -$5.0bn/1%",
+      "detail": "Delayed Nasdaq chains Mon Dec 14: SPY spot 697.44, flip 723.26, call/put walls both 700, max pain 723; QQQ flip 651.91, call wall 650, put wall 630. Short gamma amplifies both ways below the flip — Failed Breakdown/reclaim triggers over blind bids. SPX-proxy = SPYx10.",
+      "source": "kgngoldie GEX desk (delayed Nasdaq chains)",
+      "url": "https://nagken.github.io/tview/letters/gex.html"
+     },
+     {
+      "tag": "WEEK AHEAD",
+      "title": "Retail Wed 5:30 AM PT · BoE/ECB Thu · Micron/Nike Thu · BoJ + quad witching Fri",
+      "detail": "November retail sales expected flat (0.0% m/m, ex-autos -0.1%), flash PMIs Wed 6:45 AM PT, Lennar Wed after close. BoE Thu 4:00 AM PT and ECB Thu 5:15 AM PT both expected to hike 25bp, Micron/Nike Thu after close, BoJ Fri, then expiry/rebalance. Event stack argues level-to-level, smaller size.",
+      "source": "Week-ahead calendar",
+      "url": "https://cranesfinancialnews.com/2026/12/stock-market-week-ahead-december-14-18-2026/"
+     }
+    ]
+   }
+  },
+  {
    "id": "2026-12-15",
    "planDate": "2026-12-15",
    "planLabel": "Tue · Dec 15, 2026 Plan",
