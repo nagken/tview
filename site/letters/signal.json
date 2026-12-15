@@ -9,7 +9,7 @@
  "headline": "Short bias until 7,135 reclaims — Tue closed -1.30% under 7,000, defend 7,010 or dead zone below 6,986",
  "reasons": [
   "Bears in control — line 7,135",
-  "SPY net GEX $-10.4bn/1% short gamma, flip 7,233 SPX-proxy",
+  "SPY net GEX $-11.2bn/1% short gamma, flip 7,184 SPX-proxy",
   "Core PPI +0.4%; Jan hike odds ~83%; Williams sees more tightening in 2027",
   "WTI settled $76.08, slipped under $76 — energy drag eases inflation"
  ],
@@ -23,7 +23,7 @@
   {
    "dir": -1,
    "name": "Dealer gamma (GEX)",
-   "note": "SPY net GEX $-10.4bn/1% short gamma, flip 7,233 SPX-proxy",
+   "note": "SPY net GEX $-11.2bn/1% short gamma, flip 7,184 SPX-proxy",
    "weight": 3
   },
   {
@@ -90,7 +90,7 @@
   "bearLine": "7,135",
   "actionable": "6,996 → 7,010",
   "defend": "7,010 · 6,986",
-  "gexFlip": 7233,
+  "gexFlip": 7184,
   "putWall": 7000,
   "callWall": 7000
  },
