@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "letters": [
   {
    "id": "2026-12-15",
@@ -10,7 +10,7 @@
    "source": "S&P 500 (SPX/ES) Daily Battle Plan + kgngoldie intelligence",
    "bias": "BEARS IN CONTROL",
    "biasTone": "bear",
-   "lean": "Lean: as long as 7079 holds (March contract), ES can test 7200 again, recover it, then 7232 → 7244 → 7274-79. Recovery of that shelf puts 7380 in play. Below 7066, bear case opens.",
+   "lean": "Lean: bears control below 7,274-79 (March contract). Tuesday bounce must reclaim 7,068/7,079, hold 7,095-7,106, then 7,135 and 7,200 (gamma flip ~7,233) to change control; recovery of 7,274-79 puts 7,380 in play. Failure at 7,106/7,135 or loss of 7,046 reopens 7,024, 6,964 and deep quality 6,849-54.",
    "reference": 7106,
    "referenceLabel": "First support (flush 7095, then recover 7106)",
    "kpis": [
@@ -23,7 +23,7 @@
     {
      "k": "First actionable",
      "v": "7095 → 7106",
-     "s": "Flush first support, recover to get long",
+     "s": "Futures back here Tue — hold/recover, no chase",
      "tone": "green"
     },
     {
@@ -35,7 +35,7 @@
     {
      "k": "Bull defense",
      "v": "7079 · 7068",
-     "s": "Hold 7079; FB of 7068 must recover both",
+     "s": "Lost Mon close — reclaim gates Tue",
      "tone": "amber"
     },
     {
@@ -46,13 +46,14 @@
     },
     {
      "k": "Event / roll",
-     "v": "PPI Tue 5:30 AM PT",
-     "s": "March ESH2027 levels; Oracle tonight",
+     "v": "PPI printed 5:30 AM PT",
+     "s": "Headline -0.1%, core +0.4% · retail Wed",
      "tone": "blue"
     }
    ],
    "summary": [
-    "Own-intelligence merge (Mon Dec 14, ~1 PM PT, delayed): Monday repaired intraday (SPX about +0.7% delayed, Nasdaq-100 +1.4%, VIX ~22.5) but dollar at a 21-month high near 105.85, gold and BTC lagging, and Oracle after the close plus Tuesday PPI decide whether this is Santa-rally fuel or another dead cat. Gamma confluence: SPY flip proxy near 7,233 sits right above the 7,200 reclaim and 7,232 resistance — reclaiming both is the real control flip, not a green open.",
+    "Morning update (Tue Dec 15, ~6:15 AM PT, delayed indications, not real-time ES): Monday's repair failed — the S&P 500 closed down 1.15% at 6,984.58, below 7,000, with VIX 24.61. Overnight Oracle beat ($22.09B revenue, $2.04 EPS, cloud infrastructure +146%) and November PPI printed split: headline -0.1% m/m (+5.7% y/y) but core +0.4% m/m, twice the +0.2% expected. Futures rebounded about +0.5% to +0.8% in delayed snapshots after PPI, back toward the 7,095-7,106 actionable zone, while Asia sold chips (Kospi about -2.4% to -3.5%, Nikkei about -0.8%) and Europe opened lower. Bears still control below 7,274-79; 7,079/7,068 are reclaim gates now, not holds, then 7,135 and the 7,200 + gamma-flip ~7,233 gate. Lose 7,046 and the map thins to 7,024, 6,964, deep 6,849-54.",
+    "Monday close correction: the intraday tech repair faded into a -1.15% close below 7,000 (Nasdaq Composite -1.18%, SOX about -3.1%, Nvidia -3.1% on China chip-shipment headlines). That makes Tuesday's Oracle/PPI bounce a reclaim test, not a fresh uptrend, until 7,135 and 7,200 recover.",
     "Context unchanged: two major shelves were lost last week, 7380 and 7274-79, after a range that trapped both sides. Bears stay in control until those shelves recover; Failed Breakdowns are what trigger rips back toward them.",
     "Friday's flush swept the November 25 low zone, recovered, and ripped; Sunday/Monday backtested 7200 and dipped. 7200 recovery is the first gate, then 7232, 7244, and the 7274-79 shelf.",
     "Defense: bulls want 7079 to hold, or only a quick trap below today's 7068 low that recovers both 7068 and 7079. Deeper Failed Breakdowns: 7058, then 7046, then a possible bid zone at 7024 (bonus tag 7010), 6989-84, and November lows near 6964.",
@@ -638,53 +639,53 @@
     "March 2027 contract levels from Dec 15 plan onward; December contract ceases Friday 5 PM PT, most volume rolled by Tuesday.",
     "Profit-protection: lock ~75% at first level up, more at second, leave ~10% runner; never let green go red.",
     "No prediction: plan zones, wait for Failed Breakdown/reclaim triggers, manage level to level.",
-    "Own intelligence: gamma flip proxy ~7,233 (SPY delayed, Dec 11) aligns with 7200 reclaim + 7232 resistance; put wall proxy 7,000 under defense. Delayed/proxy, not real-time ES.",
-    "Education only, not financial advice."
+    "Education only, not financial advice.",
+    "kgngoldie intelligence morning update (Tue Dec 15, 2026 ~6:15 AM PT): levels carried unchanged from the Dec 15 plan — delayed futures rebound returned price to the 7,095-7,106 actionable zone, so no overnight basis to move March levels; Monday's cash close below 7,079/7,068 converts defense into reclaim gates (stated reason, no silent level drop). Gamma (delayed Nasdaq chains, Mon Dec 14 ~3:17 PM PT): SPY spot 697.44, net GEX about -$10.4bn per 1% (short gamma), flip 723.26 (7,233 SPX-proxy, SPYx10), call wall and put wall both 700 (7,000 proxy), max pain 723; QQQ net GEX about -$5.0bn per 1%, flip 651.91, call wall 650, put wall 630, max pain 660; nearest SPY expiry Dec 15 max pain 714. Delayed/proxy, basis excluded, not real-time ES. Education only, not financial advice."
    ],
    "macro": {
-    "asOf": "Mon Dec 14, 2026 · ~1:00 PM PT (delayed indications, not real-time ES)",
+    "asOf": "Tue Dec 15, 2026 · ~6:15 AM PT (delayed indications, not real-time ES)",
     "items": [
      {
-      "tag": "TAPE",
-      "title": "Monday repair: SPX ~+0.7%, Nasdaq-100 ~+1.4% delayed; VIX ~22.5",
-      "detail": "Tech-led bounce after Friday; still below 7200/7274 control shelves, so repair not reclaim.",
-      "source": "Market snapshot",
-      "url": "https://markets.khodakhah.net/daily/2026-12-14.html"
-     },
-     {
-      "tag": "DOLLAR",
-      "title": "DXY ~105.85, 21-month high; gold ~$3,682, BTC ~$46,993 lag",
-      "detail": "Strong dollar + Jan/Mar hike pricing headwind; cross-asset does not confirm risk-on.",
-      "source": "Market snapshot",
-      "url": "https://markets.khodakhah.net/daily/2026-12-14.html"
-     },
-     {
-      "tag": "FED",
-      "title": "Hawkish Fed: 4.00–4.25%, 2027 dot 4.6%; 10Y ~4.90%",
-      "detail": "PPI Tuesday is the first inflation test; even in-line prints may be punished.",
-      "source": "Schwab",
-      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+      "tag": "TAPE / PPI",
+      "title": "Futures +~0.5-0.8% delayed after PPI; Mon SPX -1.15% at 6,984.58, VIX 24.61",
+      "detail": "November PPI headline -0.1% m/m, +5.7% y/y (energy -6.8%, gasoline -15.6%), but core +0.4% m/m vs +0.2% expected and services +0.5% — a split print. Futures did not flinch in delayed snapshots, but core heat keeps January hike odds high; the bounce still has to reclaim 7,106/7,135, then 7,200.",
+      "source": "TipRanks / Reuters",
+      "url": "https://www.tipranks.com/news/u-s-stock-futures-track-oracles-strong-earnings-and-november-ppi-report"
      },
      {
       "tag": "EARNINGS",
-      "title": "Oracle after close Mon, call 2 PM PT",
-      "detail": "AI capex/debt-financing test after last week's rout; consensus ~$21.3B rev / $1.89 EPS.",
-      "source": "Schwab",
-      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+      "title": "Oracle beat: $22.09B rev (+38%), $2.04 EPS, OCI +146% to $10.0B; FCF -$24.4B",
+      "detail": "Cloud revenue +80% to $14.3B and $42B in new hyperscaler contracts eased AI-demand fears; negative free cash flow and capex kept the financing question open, so the after-hours pop faded toward +1-2% in some snapshots before premarket firmed. Micron Thu after close is the next AI test.",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/15/oracle-just-crushed-earnings-so-why-isn-t-the-stock-higher/"
      },
      {
-      "tag": "OIL",
-      "title": "Brent ~$85.5 rebounding on Red Sea/Hormuz headlines",
-      "detail": "Oil bounce after Friday plunge adds inflation optics into PPI.",
-      "source": "US Open Brief",
-      "url": "https://www.samuelandcotrading.com/us-open-market-brief-14-december-2026-dollar-climbs-oracle-test/"
+      "tag": "ASIA / EUROPE",
+      "title": "Asia sold chips: Kospi ~-2.4% to -3.5%, Nikkei ~-0.8%, Hang Seng ~-1%; Europe lower early",
+      "detail": "Nvidia China-compliant chip shipment suspension headlines hit Korean/Taiwan chip names despite Oracle; Chinese data missed. No overnight risk-on confirmation outside U.S. futures — a U.S.-only bounce into a hot core PPI is fragile until levels reclaim.",
+      "source": "Saxo Market Quick Take",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---risk-sentiment-brightens-on-oracle-earnings---15-december-2026-15122026"
+     },
+     {
+      "tag": "FED / DOLLAR",
+      "title": "Fed 4.00-4.25%, Jan hike odds ~80-85%; DXY ~106 (21-mo high), 10Y ~4.87%",
+      "detail": "St. Louis Fed's Musalem backed further hikes after last week's move; core PPI +0.4% does not help doves. Dollar at cycle highs plus yields near 4.9% is the headwind that capped Monday's repair — watch both on any push to 7,200.",
+      "source": "Saxo / FXStreet",
+      "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335"
      },
      {
       "tag": "GAMMA",
-      "title": "SPY short gamma, flip proxy ~7,233, put wall 7,000 (Dec 11 delayed)",
-      "detail": "Moves amplify below flip; reclaim 7200+7232 aligns plan and gamma control flip.",
-      "source": "kgngoldie GEX Desk",
+      "title": "SPY short gamma -$10.4bn/1%, flip 7,233 proxy; walls 7,000; QQQ -$5.0bn/1%",
+      "detail": "Delayed Nasdaq chains Mon Dec 14: SPY spot 697.44, flip 723.26, call/put walls both 700, max pain 723 (Dec 15 expiry max pain 714); QQQ flip 651.91, call wall 650, put wall 630. Short gamma amplifies both ways below the flip — failed-breakdown/reclaim triggers over blind bids. SPX-proxy = SPYx10.",
+      "source": "kgngoldie GEX desk (delayed Nasdaq chains)",
       "url": "https://nagken.github.io/tview/letters/gex.html"
+     },
+     {
+      "tag": "WEEK AHEAD",
+      "title": "Retail Wed 5:30 AM PT · BoE/ECB Thu · Micron/Nike Thu · BoJ + quad witching Fri",
+      "detail": "Trump-Xi G20 dinner Tue evening in Miami (no joint statement expected; trade truce expires Jan 10). BoE Thu 4:00 AM PT, ECB Thu 5:15 AM PT, BoJ Fri — all expected to hike 25bp — then expiry/rebalance Friday. Event stack argues level-to-level, smaller size.",
+      "source": "Week-ahead calendar",
+      "url": "https://cranesfinancialnews.com/2026/12/stock-market-week-ahead-december-14-18-2026/"
      }
     ]
    }
