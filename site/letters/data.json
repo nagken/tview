@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "letters": [
   {
    "id": "2026-12-16",
@@ -46,12 +46,13 @@
     },
     {
      "k": "Event / roll",
-     "v": "Retail Wed 5:30 AM PT",
-     "s": "Nov retail exp. 0.0% · March contract",
+     "v": "Retail flat · core +0.7%",
+     "s": "Flash PMIs 6:45 AM PT · March contract",
      "tone": "blue"
     }
    ],
    "summary": [
+    "Morning update Wed Dec 16, ~6:09 AM PT: futures are trying the reclaim — S&P 500 futures about +0.5% near 6,994-6,999 and Nasdaq-100 futures about +1.0% in premarket indications (delayed, not real-time ES), led by chips after Beijing said the U.S. offered more chip exports, with no licence or chip list confirmed. November retail sales printed flat 0.0% m/m at 5:30 AM PT, in line, but core/control sales rose +0.7% vs +0.4% expected as gasoline receipts fell — consumer resilience that keeps a January Fed hike live (~80-82% priced). Overnight indications straddle the 7,010 shelf but have not reclaimed 7,079 or the 7,135 bull/bear line, so levels are unchanged this morning: defend/recover 7,010, then 7,079, then 7,135 flips control; lose 6,988/6,986 and the dead zone below still opens.",
     "Tuesday repeated the cycle: elevator down to 6,986, Failed Breakdowns at 7,024 and then the 7,010 shelf, and a late 7,010 reclaim — but none of the lost shelves above recovered. Cash closed weaker anyway: S&P 500 -1.30% at 6,893.46, Dow -1.62%, Nasdaq Composite -0.87%, VIX 25.40, even with Oracle +9.9%. That is a second straight close under 7,000, so Wednesday is a reclaim test, not a bottom call.",
     "The rally trigger is shelf recovery, in order: defend/reclaim 7,010, then 7,079 (Tuesday morning's lost major low), then 7,135 (the Sunday/Monday shelf whose failure started the slide), then 7,195-7,200 (last Wednesday's low, where rallies kept stalling), then 7,272/7,274-79. Each recovery shifts control from bears toward bulls; 7,135 is the line that matters most.",
     "Actionable longs are Failed Breakdowns, not knife catches: sweep 7,010 (ideally toward 6,996) and recover it; a Failed Breakdown of Tuesday's 6,986 low; and, deeper, the November 20 low near 6,960, which is highly actionable on recovery. Add-on-strength reclaims: 7,010, 7,022, 7,044 and 7,079.",
@@ -229,8 +230,8 @@
     },
     {
      "t": "Wed 5:30 AM PT",
-     "label": "Retail sales",
-     "detail": "November retail, exp. 0.0% m/m; PMIs 6:45 AM PT."
+     "label": "Retail flat, core +0.7%",
+     "detail": "Nov retail 0.0% m/m in line; core/control +0.7% beat +0.4% exp. Flash PMIs 6:45 AM PT."
     },
     {
      "t": "Thu–Fri PT",
@@ -627,55 +628,57 @@
     "Profit-protection: lock ~75% at first level up, more at second, leave ~10% runner; never let green go red.",
     "No prediction: plan zones, wait for Failed Breakdown/reclaim triggers, manage level to level.",
     "Updated afternoon with fresh structure levels · Tue Dec 15, 2026 ~2:45 PM PT.",
-    "Gamma (delayed Nasdaq chains, Mon Dec 14 ~3:17 PM PT): SPY spot 697.44, net GEX about -$10.4bn per 1% (short gamma), flip 723.26 (7,233 SPX-proxy, SPYx10), call wall and put wall both 700 (7,000 proxy), max pain 723; QQQ net GEX about -$5.0bn per 1%, flip 651.91, call wall 650, put wall 630, max pain 660. Delayed/proxy, basis excluded, not real-time ES. Education only, not financial advice."
+    "kgngoldie intelligence morning update Wed Dec 16, 2026 ~6:09 AM PT: overnight futures bounce (+0.5% S&P, +1.0% Nasdaq-100 indications, delayed) and flat retail/core +0.7% reviewed; levels unchanged because 7,079/7,135 have not reclaimed and 7,010 defense is unproven in cash hours.",
+    "Gamma (delayed Nasdaq chains, Tue Dec 15, 2026 3:17 PM PT): SPY spot 688.54, net GEX about -$11.2bn per 1% (short gamma), flip 718.37 (7,184 SPX-proxy, SPYx10), call wall and put wall both 700 (7,000 proxy), max pain 720; QQQ spot 626.34, net GEX about -$5.8bn per 1%, flip 650.61, call wall 650, put wall 625, max pain 655. Nearest expiry Dec 16 max pain SPY 707 / QQQ 643. Delayed/proxy, basis excluded, not real-time ES. Education only, not financial advice."
    ],
    "macro": {
-    "asOf": "Tue Dec 15, 2026 · ~2:45 PM PT (Tue closes, delayed indications, not real-time ES)",
+    "asOf": "Wed Dec 16, 2026 · ~6:09 AM PT (premarket indications + Tue closes, delayed, not real-time ES)",
     "items": [
      {
       "tag": "TAPE",
-      "title": "SPX -1.30% at 6,893.46, Dow -1.62%, Nasdaq -0.87%, VIX 25.40",
-      "detail": "Second straight close under 7,000 and below Monday's 6,984.58; Dow and Nasdaq both negative for 2026. Oracle +9.9% could not save the tape while Nvidia fell about -3.6% to a yearly low. Wednesday's bounce must reclaim 7,010/7,079, then 7,135, to change anything.",
-      "source": "Market close recap",
-      "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"
+      "title": "Futures bounce: S&P +0.5% near 6,994-6,999, Nasdaq-100 +1.0%",
+      "detail": "Chip-led rebound after Tuesday SPX -1.30% at 6,893.46, Dow -1.62%, Nasdaq -0.87%, VIX 25.40. Dow futures only about +0.1-0.3%, Europe softer — narrow, not breadth. Indications straddle 7,010; 7,079/7,135 still unreclaimed, so bears keep control.",
+      "source": "Capitalist Labs morning movers",
+      "url": "https://capitalistlabs.com/2026/12/16/market-movers-december-16-2026/"
      },
      {
-      "tag": "FED / PPI",
-      "title": "Core PPI +0.4% kept Jan hike odds ~83%; Williams: more tightening likely in 2027",
-      "detail": "Headline PPI eased on energy, but core stayed hot and New York Fed's Williams said progress on core services inflation has stalled. 10Y eased to about 4.84% and the 2Y to about 4.68% late Tuesday — yields helped at the margin, the policy path did not.",
-      "source": "investingLive wrap",
-      "url": "https://feedsmonitor.com/article/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-f5e42b915d"
+      "tag": "RETAIL",
+      "title": "Nov retail flat 0.0% in line; core/control +0.7% beats +0.4%",
+      "detail": "Gasoline-station receipts fell about 5.3% on cheaper fuel, masking resilient underlying spending; October revised to +0.3%. Hot core keeps January hike pricing alive. Flash PMIs 6:45 AM PT and Bowman are the next tests.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/"
      },
      {
-      "tag": "POLICY / G20",
-      "title": "G20 Miami: U.S. deals with India and Vietnam; Trump decision on Iran pending",
-      "detail": "Trade deals landed at the summit while China warned protectionism will not make the U.S. more competitive, and Trump said he will decide on Iran after meeting Israel's prime minister next week. Headline risk stays two-way into a thin-support tape.",
-      "source": "Market Quick Take",
-      "url": "https://liquidityfinder.com/post/market-quick-take-risk-sentiment-brightens-on-oracle-earnings-15-december-2026-f752rB"
+      "tag": "FED / RATES",
+      "title": "January 25bp hike ~80-82% priced; 10Y ~4.84%, 2Y ~4.68%",
+      "detail": "After core PPI +0.4% Tuesday and Williams signalling more tightening in 2027, retail core strength does not argue for a pause. Yields little changed premarket — no rates tailwind for a sustained reclaim yet.",
+      "source": "Morningstar / Dow Jones",
+      "url": "https://www.morningstar.com/news/dow-jones/202612161928/us-futures-rebound-as-investor-sentiment-remains-mixed"
      },
      {
-      "tag": "CROSS-ASSET",
-      "title": "DXY ~106, gold $3,706 (+1.1%), WTI $76.08 settle, BTC ~$45,271 (-0.9%)",
-      "detail": "Dollar at cycle highs is the rally headwind; gold bid despite it says hedge demand is real. Oil slipped under $76 late and Bitcoin tracked equities lower — no cross-asset risk-on confirmation for a Wednesday rip until levels reclaim.",
-      "source": "investingLive wrap",
-      "url": "https://feedsmonitor.com/article/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-f5e42b915d"
+      "tag": "CHIPS / POLICY",
+      "title": "Beijing: U.S. offered more chip exports to China; no licence details",
+      "detail": "China's readout of the Trump-Xi dinner says both sides agreed to cooperate on semiconductors, but names no chips, buyers or dates, and Nvidia shipment pauses have no confirmed end. Enough to bounce chips/NQ, not enough to flip the ES line by itself.",
+      "source": "Breakline",
+      "url": "https://breakline.news/story/china-says-trump-offered-more-us-chips-in-talks-with-xi"
      },
      {
       "tag": "GAMMA",
-      "title": "SPY short gamma -$10.4bn/1%, flip 7,233 proxy; walls 7,000; QQQ -$5.0bn/1%",
-      "detail": "Delayed Nasdaq chains Mon Dec 14: SPY spot 697.44, flip 723.26, call/put walls both 700, max pain 723; QQQ flip 651.91, call wall 650, put wall 630. Short gamma amplifies both ways below the flip — Failed Breakdown/reclaim triggers over blind bids. SPX-proxy = SPYx10.",
+      "title": "SPY short gamma -$11.2bn/1%, flip 7,184 proxy; walls 7,000",
+      "detail": "Delayed Nasdaq chains Tue Dec 15 3:17 PM PT: SPY spot 688.54, flip 718.37, call/put walls both 700, max pain 720 (Dec 16 expiry max pain 707); QQQ -$5.8bn/1%, flip 650.61, call wall 650, put wall 625, max pain 655. Short gamma below flip amplifies both ways. SPX-proxy = SPYx10.",
       "source": "kgngoldie GEX desk (delayed Nasdaq chains)",
       "url": "https://nagken.github.io/tview/letters/gex.html"
      },
      {
       "tag": "WEEK AHEAD",
-      "title": "Retail Wed 5:30 AM PT · BoE/ECB Thu · Micron/Nike Thu · BoJ + quad witching Fri",
-      "detail": "November retail sales expected flat (0.0% m/m, ex-autos -0.1%), flash PMIs Wed 6:45 AM PT, Lennar Wed after close. BoE Thu 4:00 AM PT and ECB Thu 5:15 AM PT both expected to hike 25bp, Micron/Nike Thu after close, BoJ Fri, then expiry/rebalance. Event stack argues level-to-level, smaller size.",
+      "title": "PMIs Wed · BoE/ECB Thu · Micron/Nike Thu · BoJ + quad witching Fri",
+      "detail": "BoE Thu 4:00 AM PT and ECB Thu 5:15 AM PT expected to hike 25bp, U.S. claims/housing/Philly Fed Thu 5:30 AM PT, Micron/Nike Thu after close, BoJ Fri (exp. to 1.5%) plus quad witching and index rebalance. Event stack argues level-to-level.",
       "source": "Week-ahead calendar",
       "url": "https://cranesfinancialnews.com/2026/12/stock-market-week-ahead-december-14-18-2026/"
      }
     ]
-   }
+   },
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-12-15",
