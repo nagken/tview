@@ -9,7 +9,7 @@
  "headline": "Short bias until 7,135 reclaims — futures bounce +0.5% into 7,010, retail flat but core +0.7% keeps Jan hike live",
  "reasons": [
   "Bears in control — line 7,135",
-  "SPY net GEX $-11.2bn/1% short gamma, flip 7,184 SPX-proxy",
+  "SPY net GEX $-7.6bn/1% short gamma, flip 7,142 SPX-proxy",
   "Retail core +0.7% beat; Jan hike ~80-82% priced, 10Y ~4.84%",
   "NQ futs +1.0%, chips bid on Trump-Xi chip-export offer; Micron Thu test",
   "WTI ~$75.90 near 4-month low — eases inflation, gasoline receipts -5.3%"
@@ -25,7 +25,7 @@
    "name": "Dealer gamma (GEX)",
    "dir": -1,
    "weight": 3,
-   "note": "SPY net GEX $-11.2bn/1% short gamma, flip 7,184 SPX-proxy"
+   "note": "SPY net GEX $-7.6bn/1% short gamma, flip 7,142 SPX-proxy"
   },
   {
    "name": "Fed / rates",
@@ -91,9 +91,9 @@
   "bearLine": "7,135",
   "actionable": "6,996 → 7,010",
   "defend": "7,010 · 6,986",
-  "gexFlip": 7184,
-  "putWall": 7000,
-  "callWall": 7000
+  "gexFlip": 7142,
+  "putWall": 6950,
+  "callWall": 6970
  },
  "events": [
   {

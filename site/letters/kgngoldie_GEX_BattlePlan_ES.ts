@@ -1,5 +1,5 @@
 # ES WAR ROOM GEX + Battle Plan levels for /ES  (thinkorswim study)
-# Built Tue Dec 15, 2026, 3:21 PM PT from the GEX Desk snapshot.
+# Built Wed Dec 16, 2026, 3:21 PM PT from the GEX Desk snapshot.
 # GEX source: Nasdaq delayed chains via the ES WAR ROOM GEX Desk.
 # SPX levels are a SPY x10 proxy. Set "basis" = (/ES price - SPX price)
 # once, and every GEX line shifts onto your futures chart correctly.
@@ -11,8 +11,8 @@
 # Daily update: edit the input values below (or paste a fresh copy).
 #
 # Swap-in values if you put this on other charts (set basis = 0):
-#   SPY: flip 718.37, callWall 700, putWall 700, maxPain 720
-#   QQQ: flip 650.61, callWall 650, putWall 625, maxPain 655
+#   SPY: flip 714.15, callWall 697, putWall 695, maxPain 716
+#   QQQ: flip 649.99, callWall 640, putWall 640, maxPain 650
 #   (turn showPlan off for SPY/QQQ)
 
 declare upper;
@@ -21,11 +21,11 @@ input basis = 0.0;            # /ES minus SPX, e.g. 12.5
 input showGEX = yes;
 input showPlan = yes;
 
-# ---- GEX (SPX proxy, Dec 15 snapshot: SPY 688.535, net $-11.16bn/1%, short gamma)
-input gammaFlip = 7183.7;
-input callWall = 7000;
-input putWall = 7000;
-input maxPain = 7200;
+# ---- GEX (SPX proxy, Dec 16 snapshot: SPY 696.09, net $-7.63bn/1%, short gamma)
+input gammaFlip = 7141.5;
+input callWall = 6970;
+input putWall = 6950;
+input maxPain = 7160;
 
 plot Flip = if showGEX then gammaFlip + basis else Double.NaN;
 Flip.SetDefaultColor(Color.MAGENTA);
@@ -89,6 +89,6 @@ Defend.SetStyle(Curve.SHORT_DASH);
 Defend.SetPaintingStrategy(PaintingStrategy.HORIZONTAL);
 
 # ---- Labels
-AddLabel(showGEX, "ES WAR ROOM GEX Dec 15: SHORT GAMMA $-11.16bn/1% | flip 7184 + basis | call wall 7000 | put wall 7000 | max pain 7200", Color.MAGENTA);
+AddLabel(showGEX, "ES WAR ROOM GEX Dec 16: SHORT GAMMA $-7.63bn/1% | flip 7142 + basis | call wall 6970 | put wall 6950 | max pain 7160", Color.MAGENTA);
 AddLabel(showPlan, "Battle Plan Dec 16: bears below 7135 | reclaim 7079 then 7135 | actionable sweep 6996 -> recover 7010 | defend 7010 / 6986", Color.RED);
-AddLabel(yes, "Confluence: gamma flip 7184 above the 7135 bull/bear line, under the 7195-7200 stall shelf; walls 7000 at the 7010 defend", Color.YELLOW);
+AddLabel(yes, "Confluence: gamma flip 7142 just above the 7135 bull/bear line, under the 7195-7200 stall shelf; call wall 6970 / put wall 6950 under the 7010 defend and 6986 Tue low", Color.YELLOW);
