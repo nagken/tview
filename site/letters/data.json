@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "letters": [
   {
    "id": "2026-12-17",
@@ -46,12 +46,13 @@
     },
     {
      "k": "Event / roll",
-     "v": "BoE 4:00 · ECB 5:15 AM PT",
+     "v": "BoE hold · ECB hike",
      "s": "Micron/Nike after close · March contract",
      "tone": "blue"
     }
    ],
    "summary": [
+    "Morning update Thu Dec 17, ~6:09 AM PT: the bounce is climbing the ladder — S&P 500 futures were up about +1.2% near 7,117-7,123 and Nasdaq-100 futures about +1.8-1.9% in premarket indications (delayed, not real-time ES), reclaiming 7,079 overnight and pressing toward the 7,135 bull/bear line, but 7,135 has not recovered in cash hours, so bears still own control and levels are unchanged. The Bank of England surprised with a 5-4 hold at 4.00% (about 80-84% had priced a hike; February hike left possible), while the ECB hiked 25bp to 2.75% as expected. U.S. data at 5:30 AM PT split: jobless claims fell to 181K vs 195K expected (tight labor, keeps January Fed hike live, ~85.8% priced), but housing starts/permits both fell to 1.191M and Philly Fed eased to 2.3 vs 12.3 expected. Defend 7,010 on any backtest, 6,958-60 stays the Failed Breakdown defense; reclaim and hold 7,135 to flip toward 7,195-7,200.",
     "Tuesday evening delivered the textbook sequence: elevator down through the November 20 major low at 6,960 into the 6,920s, then a Failed Breakdown recovery that ripped. Wednesday followed through — cash S&P 500 +1.17% at 6,974.08, Nasdaq Composite +1.48%, Dow +0.43% snapping a five-session slide, VIX down to 23.77 — with semiconductors leading (+5.99% index, Micron about +7.8%, AMD about +9.3%) on the chip-export headline. Cash still closed under 7,000 for a third session.",
     "A Failed Breakdown gives an actionable trade, not a sustained low. For a bottom, the lost shelves must recover in order: 7,079, then 7,135 (the Sunday/Monday shelf whose failure started the slide), then 7,195-7,200 (where rallies kept stalling), then 7,272/7,274-79 (lost last Thursday, started the leg lower). None has recovered yet, so bounces stay sellable until 7,135 is back — Thursday's question is whether this bounce gets sold or keeps climbing the ladder.",
     "Actionable entries: 7,010 is first support of interest — a major resistance shelf Tuesday night into Wednesday that broke out Wednesday morning, so a backtest long works there, but if price is knifing down, wait for it to flush and recover. 6,987 is next; do not buy it direct — wait for a flush to 6,980 or 6,975 and a recovery. Below there is empty space until 6,958.",
@@ -233,13 +234,13 @@
     },
     {
      "t": "Thu 4:00 AM PT",
-     "label": "BoE decision",
-     "detail": "About 80% priced for a 25bp hike; ECB 5:15 AM PT, hike near certain."
+     "label": "BoE surprise hold, ECB hike",
+     "detail": "BoE held 4.00% in 5-4 vote vs ~80-84% hike priced; ECB +25bp to 2.75% as expected, presser 5:45 AM PT."
     },
     {
      "t": "Thu 5:30 AM PT",
-     "label": "US data stack",
-     "detail": "Jobless claims, housing starts, Philly Fed; export-control hearing 6:00 AM PT."
+     "label": "Claims 181K; housing/Philly miss",
+     "detail": "Claims 181K vs 195K exp; starts/permits 1.191M; Philly Fed 2.3 vs 12.3 exp. Export-control hearing 6:00 AM PT."
     },
     {
      "t": "Thu after close PT",
@@ -686,56 +687,57 @@
     "Profit-protection: lock ~75% at first level up, more at second, leave ~10% runner; never let green go red.",
     "No prediction: plan zones, wait for Failed Breakdown/reclaim triggers, manage level to level.",
     "Updated evening with fresh structure levels · Wed Dec 16, 2026 ~5:35 PM PT.",
-    "Gamma (delayed Nasdaq chains, Wed Dec 16 ~3:17 PM PT): SPY spot 696.09, net GEX about -$7.6bn per 1% (short gamma), flip 714.15 (7,142 SPX-proxy, SPYx10), call wall 697 (6,970 proxy), put wall 695 (6,950 proxy), max pain 716; QQQ net GEX about -$1.4bn per 1%, flip 649.99, call/put walls both 640, max pain 650. Delayed/proxy, basis excluded, not real-time ES. Education only, not financial advice."
+    "Gamma (delayed Nasdaq chains, Wed Dec 16 ~3:17 PM PT): SPY spot 696.09, net GEX about -$7.6bn per 1% (short gamma), flip 714.15 (7,142 SPX-proxy, SPYx10), call wall 697 (6,970 proxy), put wall 695 (6,950 proxy), max pain 716; QQQ net GEX about -$1.4bn per 1%, flip 649.99, call/put walls both 640, max pain 650. Delayed/proxy, basis excluded, not real-time ES. Education only, not financial advice.",
+    "kgngoldie intelligence morning update Thu Dec 17, 2026 ~6:09 AM PT: overnight futures reclaim of 7,079 toward 7,135, BoE surprise hold / ECB hike, and split U.S. data (claims 181K, housing/Philly misses) reviewed; levels unchanged because 7,135 has not recovered in cash hours and 7,010/6,958 defenses remain the structure below."
    ],
    "macro": {
-    "asOf": "Wed Dec 16, 2026 · ~5:35 PM PT (Wed closes, delayed indications, not real-time ES)",
+    "asOf": "Thu Dec 17, 2026 · ~6:09 AM PT (premarket indications + Wed closes, delayed, not real-time ES)",
     "items": [
      {
       "tag": "TAPE",
-      "title": "SPX +1.17% at 6,974.08, Nasdaq +1.48%, Dow +0.43%, VIX 23.77",
-      "detail": "Chip-led bounce day: semiconductors +5.99%, Micron about +7.8% and AMD about +9.3% after reports the U.S. offered more chip exports to China; Dow snapped a five-session slide. Still a third straight cash close under 7,000 and SPX is -1.30% on the week — Thursday must defend 7,010 in futures and reclaim 7,079, then 7,135, to change control.",
-      "source": "Market close recap",
-      "url": "https://swingfolio.com/daily/us/2026-12-16/afternoon"
+      "title": "Futures +1.2% near 7,117-7,123, NQ +1.8-1.9%; 7,079 reclaimed, 7,135 next",
+      "detail": "Chip-led second day: Nvidia about +4%, AMD about +3.5-4.1%, Micron about +2.6% premarket after Wednesday semis +5.99%. Nikkei about +3.0%, Kospi about +2.3% overnight; Euro Stoxx 50 about +1.26%. A cash hold above 7,079 opens the 7,135 control test; below it the bounce is still sellable.",
+      "source": "Morning report",
+      "url": "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-17-morning"
+     },
+     {
+      "tag": "CENTRAL BANKS",
+      "title": "BoE surprise hold at 4.00% (5-4); ECB hikes to 2.75% as expected",
+      "detail": "Markets had priced roughly an 80-84% BoE hike; the Bank cut its peak inflation forecast to about 4% and left a February hike possible. ECB raised the deposit rate 25bp to 2.75%, its third hike of 2026, with 2027 guidance the swing factor. Sterling slipped toward $1.27-1.28.",
+      "source": "Barron's",
+      "url": "https://www.barrons.com/articles/ecb-bank-england-interest-rates-inflation-fed-8a3be218"
+     },
+     {
+      "tag": "US DATA",
+      "title": "Claims 181K beat; housing starts/permits 1.191M, Philly Fed 2.3 miss",
+      "detail": "Initial claims fell to 181K vs 195K expected, four-week average 187K — tight labor keeps a January Fed hike live. But November starts fell to 1.191M, permits dropped 8.2% to 1.191M (lowest since April 2020), and Philly Fed eased to 2.3 vs 12.3 expected: cooling activity, no labor crack.",
+      "source": "InvestingLive",
+      "url": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/"
      },
      {
       "tag": "FED / RATES",
-      "title": "10Y 4.895%, 2Y about 4.71%, Jan hike still heavily priced",
-      "detail": "Yields rose into the bounce, not with it: 10Y up about 6bp to 4.895%, 30Y about 5.30%, and January hike odds stayed around 79-85% after hot core PPI/retail core. Fed supervision chief Bowman said incoming data will shape upcoming meetings with inflation back to target paramount. Rates remain the rally headwind.",
-      "source": "Market review",
-      "url": "https://investrade.com/market-review-december-16-2026/"
+      "title": "10Y about 4.93%, Jan hike about 85.8% priced; DXY easing to about 106.15-106.26",
+      "detail": "Yields rose into the bounce again — 10Y about 4.933% premarket vs 4.895% Wednesday — so rates are not confirming a bottom. The dollar eased about -0.33 to -0.42% off its 21-month high after the BoE hold, a small tailwind if it holds.",
+      "source": "Barchart",
+      "url": "https://www.barchart.com/story/news/9325831/u-s-futures-rally-as-ai-rebound-rolls-on-micron-earnings-on-tap"
      },
      {
-      "tag": "POLICY / CHIPS",
-      "title": "Chip-export offer bid the semis; export-control hearing Thu 6:00 AM PT",
-      "detail": "The bounce engine was a headline with no licence or chip list attached, and Thursday brings a Senate Banking appearance by the Commerce Secretary where tighter China chip controls are in focus — the same group Micron reports into Thursday evening. Two-way headline risk sits right on the bounce's leadership.",
-      "source": "Week ahead",
-      "url": "https://wayofthetrader.com/news/nq-week-ahead-december-14-18-2026"
+      "tag": "CHIPS / EARNINGS",
+      "title": "Micron + Nike after close; export-control hearing Thu 6:00 AM PT",
+      "detail": "Micron consensus is about $38.3 EPS on about $62B revenue vs guidance $61.5B +/- $1.5B, options implying roughly an 8-11% move — tonight decides whether chip leadership survives. The Senate Banking export-control hearing this morning is headline risk on the same group.",
+      "source": "Orderflow futures session",
+      "url": "https://orderflowfutures.com/en/sessions/es/2026-12-17"
      },
      {
-      "tag": "GEOPOLITICS / OIL",
-      "title": "Brent +3.62% to $86.18, WTI +2.97% to $78.34 on Hormuz tanker claims",
-      "detail": "Oil reversed Tuesday's four-month low after claims four tankers were on fire in the Strait of Hormuz (unverified) and U.S. crude stocks fell 2.1M barrels. An oil spike into BoE/ECB/BoJ week feeds the inflation/hike story — a direct tax on the bounce if it holds.",
-      "source": "Night report",
-      "url": "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-16-night"
-     },
-     {
-      "tag": "CROSS-ASSET",
-      "title": "DXY about 106.35 (21-month high), gold $3,638.80 (-2.66%), BTC about $43.9K",
-      "detail": "Dollar made fresh cycle highs, gold fell to two-week lows and Bitcoin did not join the equity rebound (intraday low near $42.5K) — no cross-asset risk-on confirmation behind Wednesday's bounce. ES needs its own shelf reclaims; nothing else is confirming yet.",
-      "source": "Market review",
-      "url": "https://investrade.com/market-review-december-16-2026/"
-     },
-     {
-      "tag": "GAMMA",
-      "title": "SPY short gamma -$7.6bn/1%, flip 7,142 proxy; walls 6,970/6,950; QQQ -$1.4bn/1%",
-      "detail": "Delayed Nasdaq chains Wed Dec 16: SPY spot 696.09, flip 714.15, call wall 697, put wall 695, max pain 716; QQQ spot 638.85, flip 649.99, walls both 640. Short gamma amplifies both ways below the flip into quad witching — Failed Breakdown/reclaim triggers over blind bids. SPX-proxy = SPYx10.",
+      "tag": "GAMMA / CROSS-ASSET",
+      "title": "SPY short gamma -$7.6bn/1%, flip 7,142 proxy; VIX about 22.12, BTC about $45.7K",
+      "detail": "Delayed Nasdaq chains Wed Dec 16 3:17 PM PT: SPY spot 696.09, flip 714.15, call wall 697, put wall 695, max pain 716; QQQ -$1.4bn/1%, flip 649.99, walls 640. Premarket VIX about 22.12 (-6.9%), BTC about $45,691 (+3.9% 24h), gold about $3,700 (+1.7%), Brent about $87.83 (+1.9%) — cross-asset finally confirming, oil still a tax. SPX-proxy = SPYx10.",
       "source": "kgngoldie GEX desk (delayed Nasdaq chains)",
       "url": "https://nagken.github.io/tview/letters/gex.html"
      }
     ]
    },
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "id": "2026-12-16",

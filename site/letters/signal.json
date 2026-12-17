@@ -1,90 +1,90 @@
 {
- "asOfPT": "Wed Dec 16, 2026 · 5:35 PM PT",
+ "asOfPT": "Thu Dec 17, 2026 · 6:09 AM PT",
  "planDate": "2026-12-17",
  "signal": "HOLD — WAIT",
  "simple": "HOLD",
- "score": -7,
+ "score": -4,
  "maxScore": 18,
- "scorePct": -39,
- "headline": "Bounce held, bears still own 7,135 — defend 7,010/6,958, reclaim 7,079 into BoE/ECB + Micron Thu",
+ "scorePct": -22,
+ "headline": "Bounce reclaimed 7,079, bears still own 7,135 — BoE hold, ECB hike, defend 7,010/6,958 into Micron",
  "reasons": [
   "Bears in control — line 7,135",
   "SPY net GEX $-7.6bn/1% short gamma, flip 7,142 SPX-proxy",
-  "10Y 4.895% (+6bp Wed), Jan hike ~79-85% priced; Bowman hawkish",
-  "Wed SPX +1.17% at 6,974.08, semis +5.99%, Dow snapped 5-day slide; still 3rd close under 7,000",
-  "VIX 23.77 Wed close, -6.42% — stress unwinding, still >23 into witching"
+  "10Y ~4.93%, Jan hike ~85.8% priced; claims 181K keeps Fed hawkish",
+  "Futures +1.2% near 7,117-7,123 reclaim 7,079; Wed SPX +1.17%, still under 7,135",
+  "VIX ~22.12 premarket, -6.9% — stress unwinding into witching"
  ],
  "factors": [
   {
-   "dir": -1,
    "name": "Battle plan bias",
-   "note": "Bears in control — line 7,135",
-   "weight": 3
+   "dir": -1,
+   "weight": 3,
+   "note": "Bears in control — line 7,135"
   },
   {
-   "dir": -1,
    "name": "Dealer gamma (GEX)",
-   "note": "SPY net GEX $-7.6bn/1% short gamma, flip 7,142 SPX-proxy",
-   "weight": 3
+   "dir": -1,
+   "weight": 3,
+   "note": "SPY net GEX $-7.6bn/1% short gamma, flip 7,142 SPX-proxy"
   },
   {
-   "dir": -1,
    "name": "Fed / rates",
-   "note": "10Y 4.895% (+6bp Wed), Jan hike ~79-85% priced; Bowman hawkish",
-   "weight": 2
+   "dir": -1,
+   "weight": 2,
+   "note": "10Y ~4.93%, Jan hike ~85.8% priced; claims 181K keeps Fed hawkish"
   },
   {
-   "dir": 1,
    "name": "Weekly trend / breadth",
-   "note": "Wed SPX +1.17% at 6,974.08, semis +5.99%, Dow snapped 5-day slide; still 3rd close under 7,000",
-   "weight": 2
+   "dir": 1,
+   "weight": 2,
+   "note": "Futures +1.2% near 7,117-7,123 reclaim 7,079; Wed SPX +1.17%, still under 7,135"
   },
   {
-   "dir": -1,
    "name": "Dollar + yields",
-   "note": "DXY ~106.35 at 21-month high; 2Y ~4.71%, 30Y ~5.30%",
-   "weight": 1
-  },
-  {
-   "dir": 1,
-   "name": "VIX / fear",
-   "note": "VIX 23.77 Wed close, -6.42% — stress unwinding, still >23 into witching",
-   "weight": 1
-  },
-  {
-   "dir": 1,
-   "name": "Chips / AI",
-   "note": "Semis +5.99%, Micron ~+7.8%, AMD ~+9.3% on chip-export headline; Micron Thu test",
-   "weight": 2
-  },
-  {
    "dir": 0,
+   "weight": 1,
+   "note": "DXY easing ~106.15-106.26 off 21-month high, but 10Y ~4.93% rising"
+  },
+  {
+   "name": "VIX / fear",
+   "dir": 1,
+   "weight": 1,
+   "note": "VIX ~22.12 premarket, -6.9% — stress unwinding into witching"
+  },
+  {
+   "name": "Chips / AI",
+   "dir": 1,
+   "weight": 2,
+   "note": "NQ futs +1.8-1.9%, Nvidia ~+4% premarket; Micron tonight is the test"
+  },
+  {
    "name": "Policy / G20",
-   "note": "Chip-export offer, no licence/list; export-control hearing Thu 6:00 AM PT",
-   "weight": 1
+   "dir": 0,
+   "weight": 1,
+   "note": "BoE surprise hold helps, ECB hike as expected; export-control hearing 6:00 AM PT"
   },
   {
-   "dir": -1,
    "name": "Oil / geopolitics",
-   "note": "Brent +3.62% to $86.18 on unverified Hormuz tanker claims; WTI $78.34",
-   "weight": 1
+   "dir": -1,
+   "weight": 1,
+   "note": "Brent ~$87.83 (+1.9%), WTI ~$80 — Hormuz/oil tax on the bounce"
   },
   {
-   "dir": -1,
    "name": "Crypto / gold hedge",
-   "note": "BTC ~$43.9K did not join rebound; gold $3,638.80 (-2.66%) two-week low",
-   "weight": 1
+   "dir": 1,
+   "weight": 1,
+   "note": "BTC ~$45,691 (+3.9% 24h) reclaims $45K; gold ~$3,700 (+1.7%)"
   },
   {
-   "dir": -1,
    "name": "Event risk this week",
-   "note": "BoE/ECB Thu, Micron/Nike Thu, BoJ + quad witching Fri, PCE Dec 23",
-   "weight": 1
+   "dir": -1,
+   "weight": 1,
+   "note": "Micron/Nike Thu, BoJ + quad witching Fri, PCE Dec 23"
   }
  ],
  "triggers": [
-  "BUY trigger: defend/backtest 7,010 (flush + recover if knifing), reclaim 7,079, then 7,135 flips control toward 7,195-7,200",
-  "SELL/HOLD: bounce fails below 7,079/7,135 — bears keep control until 7,135 recovers",
+  "BUY trigger: hold 7,079, reclaim 7,135 flips control toward 7,195-7,200; backtest long 7,010 if it dips (flush + recover if knifing)",
+  "SELL/HOLD: bounce fails below 7,135 — bears keep control until 7,135 recovers in cash hours",
   "Danger: lose 6,958-60 → bear case; 6,923 Tue-low Failed Breakdown, dead zone to deep quality 6,849-54"
  ],
  "levels": {
@@ -97,100 +97,94 @@
  },
  "events": [
   {
-   "at": "2026-12-17T04:00:00-08:00",
-   "what": "BoE decision · ECB 5:15 AM PT (presser 5:45 AM PT)",
-   "when": "Thu Dec 17 · 4:00 AM PT",
-   "why": "BoE ~80% hike priced, ECB hike near certain to 2.75%"
-  },
-  {
-   "at": "2026-12-17T05:30:00-08:00",
-   "what": "Jobless claims · housing starts · Philly Fed · pending home sales",
-   "when": "Thu Dec 17 · 5:30 AM PT",
-   "why": "US growth/housing stack before the open"
-  },
-  {
-   "at": "2026-12-17T06:00:00-08:00",
-   "what": "Commerce Secretary Senate Banking appearance",
    "when": "Thu Dec 17 · 6:00 AM PT",
-   "why": "China chip export controls — bounce leadership at risk"
+   "what": "Commerce Secretary Senate Banking appearance (chip export controls)",
+   "why": "Bounce leadership headline risk",
+   "at": "2026-12-17T06:00:00-08:00"
   },
   {
-   "at": "2026-12-17T13:00:00-08:00",
-   "what": "Micron + Nike earnings (Micron call 1:30 PM PT)",
+   "when": "Thu Dec 17 · 7:00 AM PT",
+   "what": "Pending home sales · Kansas City Fed",
+   "why": "Housing/factory follow-through after morning misses",
+   "at": "2026-12-17T07:00:00-08:00"
+  },
+  {
    "when": "Thu Dec 17 · after close",
-   "why": "AI memory margins + consumer test"
+   "what": "Micron + Nike earnings (Micron call 1:30 PM PT)",
+   "why": "AI memory margins + consumer test",
+   "at": "2026-12-17T13:00:00-08:00"
   },
   {
-   "at": "2026-12-18T06:30:00-08:00",
-   "what": "BoJ decision overnight (exp. hike to 1.5%) · Michigan sentiment 7:00 AM PT · quad witching + index rebalance close",
    "when": "Fri Dec 18",
-   "why": "Gamma reset, heavy volume"
+   "what": "BoJ decision overnight (exp. hike to 1.5%) · Michigan sentiment 7:00 AM PT · quad witching + index rebalance close",
+   "why": "Gamma reset, heavy volume",
+   "at": "2026-12-18T06:30:00-08:00"
   },
   {
-   "at": "2026-12-21T06:30:00-08:00",
-   "what": "Nasdaq-100 reconstitution + S&P 500 quarterly rebalance effective · PBoC LPR",
    "when": "Mon Dec 21 · before open",
-   "why": "Index-flow supply/demand shift"
+   "what": "Nasdaq-100 reconstitution + S&P 500 quarterly rebalance effective · PBoC LPR",
+   "why": "Index-flow supply/demand shift",
+   "at": "2026-12-21T06:30:00-08:00"
   },
   {
-   "at": "2026-12-23T05:30:00-08:00",
-   "what": "November PCE price index · Q3 GDP third estimate · durable goods",
    "when": "Wed Dec 23 · 5:30 AM PT",
-   "why": "Fed's preferred inflation gauge before Christmas"
+   "what": "November PCE price index · Q3 GDP third estimate · durable goods",
+   "why": "Fed's preferred inflation gauge before Christmas",
+   "at": "2026-12-23T05:30:00-08:00"
   }
  ],
  "correlations": [
   {
    "asset": "SPX cash / ES futures",
    "close": "6,974.08 Wed +1.17%",
-   "day": "3rd close under 7,000; -1.30% on week",
-   "read": "Bounce into 7,010 futures shelf; 7,135 still the line"
+   "day": "Futures +1.2% near 7,117-7,123 premarket",
+   "read": "7,079 reclaimed overnight; 7,135 cash reclaim flips control"
   },
   {
    "asset": "NQ Nasdaq100",
    "close": "26,252.68 Wed +2.04%",
-   "day": "Nasdaq Composite 23,448.50 +1.48%",
+   "day": "NQ futs +1.8-1.9% premarket",
    "read": "Chip-led leadership — Micron Thu decides"
   },
   {
    "asset": "BTC",
-   "close": "~$43,900",
-   "day": "intraday low near $42,500",
-   "read": "No crypto risk-on confirmation"
+   "close": "~$45,691",
+   "day": "+3.9% in 24h, reclaimed $45K",
+   "read": "Crypto finally confirming risk-on"
   },
   {
    "asset": "Gold",
-   "close": "$3,638.80 settle",
-   "day": "-2.66% Wed, two-week low",
-   "read": "Dollar headwind, hedge bid fading"
+   "close": "~$3,700 futures",
+   "day": "+1.7% premarket",
+   "read": "Hedge bid back with dollar easing"
   },
   {
    "asset": "WTI / Brent Oil",
-   "close": "$78.34 / $86.18",
-   "day": "+2.97% / +3.62% Wed",
-   "read": "Hormuz claims tax the bounce if oil holds"
+   "close": "~$80 / $87.83",
+   "day": "Brent +1.9% premarket",
+   "read": "Oil tax if Hormuz bid holds"
   },
   {
    "asset": "DXY",
-   "close": "~106.35",
-   "day": "+0.49% Wed, 21-month high",
-   "read": "Headwind for rallies"
+   "close": "~106.15-106.26",
+   "day": "-0.33 to -0.42%, off 21-month high",
+   "read": "Small tailwind after BoE hold"
   },
   {
    "asset": "US 10Y / VIX",
-   "close": "4.895% / 23.77 Wed",
-   "day": "10Y +6bp, VIX -6.42%",
+   "close": "~4.933% / ~22.12 premarket",
+   "day": "10Y up, VIX -6.9%",
    "read": "Vol easing, rates not — mixed signal"
   }
  ],
- "corrAsOf": "Wed Dec 16, 2026 closes (delayed)",
+ "corrAsOf": "Thu Dec 17, 2026 premarket indications ~4:00-5:45 AM PT + Wed closes (delayed)",
  "sources": [
-  "https://swingfolio.com/daily/us/2026-12-16/afternoon",
-  "https://investrade.com/market-review-december-16-2026/",
-  "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-16-night",
-  "https://wayofthetrader.com/news/nq-week-ahead-december-14-18-2026",
-  "https://www.barrons.com/articles/inflation-home-sales-oracle-micron-stock-market-cea1cf92"
+  "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-17-morning",
+  "https://www.barrons.com/articles/ecb-bank-england-interest-rates-inflation-fed-8a3be218",
+  "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/",
+  "https://www.barchart.com/story/news/9325831/u-s-futures-rally-as-ai-rebound-rolls-on-micron-earnings-on-tap",
+  "https://orderflowfutures.com/en/sessions/es/2026-12-17"
  ],
  "disclaimer": "Education only, not financial advice. Signal is a transparent scorecard, not a guarantee.",
- "asOfISO": "2026-12-16T17:35:00-08:00"
+ "asOfISO": "2026-12-17T06:09:00-08:00"
 }
