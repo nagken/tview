@@ -1175,7 +1175,7 @@ html[data-skin] .card,html[data-skin] .toolcard{background:linear-gradient(175de
 .kgSkins .sw-royal{background:linear-gradient(135deg,#100722,#a78bfa)}
 /* Simple = one card, no noise */
 body.kg-simple>*:not(header):not(#kgSimple):not(script):not(style){display:none!important}
-body.kg-simple .hbar>*:not(.logo):not(.kgVer):not(.kgSkins):not(#fetchFeed){display:none!important}
+body.kg-simple .hbar>*:not(.logo):not(.kgControls):not(.kgVer):not(.kgSkins):not(#fetchFeed){display:none!important}
 #kgSimple{display:none;max-width:640px;margin:0 auto;padding:22px 16px 48px}
 body.kg-simple #kgSimple{display:block}
 .kgCard{border:1px solid var(--line);border-radius:26px;padding:30px 26px;text-align:center;background:linear-gradient(170deg,rgba(255,255,255,.05),transparent 40%),var(--cardbg);box-shadow:0 24px 60px rgba(0,0,0,.45);animation:fadeUp .5s ease both}
@@ -1231,7 +1231,7 @@ function applySkin(){
 /* header controls */
 var hbar=document.querySelector(".hbar");
 if(hbar){
- var wrap=document.createElement("span");wrap.style.cssText="display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap";
+ var wrap=document.createElement("span");wrap.className="kgControls";wrap.style.cssText="display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap";
  wrap.innerHTML='<span class="kgVer" role="group" aria-label="View version">'
   +'<button type="button" data-v="simple">Simple</button>'
   +'<button type="button" data-v="detailed">Detailed</button></span>'
