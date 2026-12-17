@@ -198,6 +198,7 @@ header{box-shadow:0 10px 34px rgba(0,0,0,.42);background:rgba(10,13,18,.78)}
 <header><div class="hbar">
  <div class="logo">ES<span>⚔</span>WAR ROOM</div><span class="badge short" id="regimeBadge">GEX</span>
  <span class="sub">Dealer gamma · flip · walls · max pain</span><span class="spacer"></span>
+ <button type="button" id="fetchFeed" class="hardRefresh" title="Check for the latest email feed plan" aria-label="Fetch feed from email">📥 Fetch feed from email</button>
  <button type="button" id="hardRefresh" class="hardRefresh" title="Clear cache and reload the latest version" aria-label="Hard refresh: clear cache and reload">↻ Hard refresh</button>
  <a class="navlink" href="./">← Daily plan</a>
  <a href="../" class="sub">Trading desk ↗</a>
@@ -1123,4 +1124,29 @@ if(!ls('kg-onboard-v2')){
 })();
 </script>
 <!-- /kg-worldclass-v2 -->
+<!-- kg-fetch-feed -->
+<style>#fetchFeed{border-color:rgba(90,200,160,.65);background:linear-gradient(180deg,rgba(90,200,160,.22),rgba(90,200,160,.08));color:#7fe3b8}#fetchFeed:hover{background:rgba(90,200,160,.3);color:#b8ffd9}
+#feedToast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%) translateY(90px);background:#12261f;border:1px solid #2f7d5c;color:#e8fff3;border-radius:12px;padding:11px 16px;z-index:101;transition:transform .25s;box-shadow:0 14px 40px rgba(0,0,0,.5);max-width:92vw;text-align:center;font-weight:700}
+#feedToast.show{transform:translateX(-50%)}</style>
+<div id="feedToast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+var btn=document.getElementById('fetchFeed');if(!btn)return;
+function toast(msg,ms){var t=document.getElementById('feedToast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},ms||4200)}
+btn.addEventListener('click',async function(){
+ btn.disabled=true;var old=btn.textContent;btn.textContent='📥 Checking feed…';
+ try{
+  var bust='?v='+Date.now();
+  var res=await Promise.all([fetch('data.json'+bust,{cache:'no-store'}),fetch('signal.json'+bust,{cache:'no-store'})]);
+  var data=await res[0].json(),sig=await res[1].json();
+  var plan=(data.letters&&data.letters[0]&&data.letters[0].planDate)||data.updated||'unknown';
+  var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Los_Angeles'});
+  var sigTxt=sig.signal?(' · '+sig.signal+(sig.scorePct!=null?' '+sig.scorePct+'/100':'')):'';
+  if(plan<today){toast('📥 Latest plan '+plan+sigTxt+' — Feed check queued — auto-fetch runs hourly weekdays',5200);}
+  else{toast('✅ Feed current · plan '+plan+sigTxt+' · refreshing…');}
+  setTimeout(function(){location.replace(location.pathname+'?v='+Date.now()+location.hash)},plan<today?2600:1500);
+ }catch(e){toast('⚠️ Feed check failed — try Hard refresh');btn.disabled=false;btn.textContent=old;}
+});
+})();
+</script>
 </body></html>
