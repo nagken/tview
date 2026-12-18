@@ -1448,27 +1448,31 @@ if(!ls('kg-onboard-v2')){
 </script>
 <!-- /kg-worldclass-v2 -->
 <!-- kg-fetch-feed -->
-<style>#fetchFeed{border-color:rgba(90,200,160,.65);background:linear-gradient(180deg,rgba(90,200,160,.22),rgba(90,200,160,.08));color:#7fe3b8}#fetchFeed:hover{background:rgba(90,200,160,.3);color:#b8ffd9}
-#feedToast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%) translateY(90px);background:#12261f;border:1px solid #2f7d5c;color:#e8fff3;border-radius:12px;padding:11px 16px;z-index:101;transition:transform .25s;box-shadow:0 14px 40px rgba(0,0,0,.5);max-width:92vw;text-align:center;font-weight:700}
-#feedToast.show{transform:translateX(-50%)}</style>
-<div id="feedToast" role="status" aria-live="polite"></div>
+<style>#fetchFeed{border-color:rgba(90,200,160,.65);background:linear-gradient(180deg,rgba(90,200,160,.22),rgba(90,200,160,.08));color:#7fe3b8;min-height:44px;padding:10px 18px;font-size:15px;position:relative;z-index:120}#fetchFeed:hover{background:rgba(90,200,160,.3);color:#b8ffd9}#fetchFeed[disabled]{opacity:.75}
+#feedBanner{position:fixed;left:50%;top:74px;transform:translateX(-50%) translateY(-16px);opacity:0;pointer-events:none;background:#0e2a1e;border:2px solid #2fbf8f;color:#eafff5;border-radius:16px;padding:14px 44px 14px 18px;z-index:9999;transition:all .25s;box-shadow:0 18px 50px rgba(0,0,0,.6);max-width:94vw;width:max-content;text-align:center;font-weight:800;font-size:16px;line-height:1.4}
+#feedBanner.show{transform:translateX(-50%);opacity:1;pointer-events:auto}
+body.kg-simple>#feedBanner{display:block!important}
+#feedBanner button{position:absolute;right:6px;top:6px;background:transparent;border:0;color:#b8ffd9;font-size:18px;cursor:pointer;min-width:36px;min-height:36px}
+.spin{display:inline-block;animation:kgspin 1s linear infinite}@keyframes kgspin{to{transform:rotate(360deg)}}</style>
+<div id="feedBanner" role="status" aria-live="polite"><span id="feedBannerTxt"></span><button type="button" aria-label="Close" onclick="document.getElementById('feedBanner').classList.remove('show')">✕</button></div>
 <script>
 (function(){
 var btn=document.getElementById('fetchFeed');if(!btn)return;
-function toast(msg,ms){var t=document.getElementById('feedToast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},ms||4200)}
+var baseline=null;
+function ptTime(){return new Date().toLocaleTimeString('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'2-digit'})+' PT'}
+function banner(msg,ms){var b=document.getElementById('feedBanner');document.getElementById('feedBannerTxt').textContent=msg;b.classList.add('show');clearTimeout(b._t);b._t=setTimeout(function(){b.classList.remove('show')},ms||9000)}
+async function getFeed(){var bust='?v='+Date.now();var r=await Promise.all([fetch('data.json'+bust,{cache:'no-store'}),fetch('signal.json'+bust,{cache:'no-store'})]);if(!r[0].ok||!r[1].ok)throw new Error('fetch');var d=await r[0].json(),s=await r[1].json();return{plan:(d.letters&&d.letters[0]&&d.letters[0].planDate)||'',sig:s.signal||'',pct:s.scorePct,asOf:s.asOfPT||''}}
+getFeed().then(function(f){baseline=f}).catch(function(){});
 btn.addEventListener('click',async function(){
- btn.disabled=true;var old=btn.textContent;btn.textContent='📥 Checking feed…';
+ var old='📥 Fetch';btn.disabled=true;btn.innerHTML='<span class="spin">⏳</span> Fetching…';
+ banner('⏳ Fetching latest feed… checking '+ptTime(),60000);
  try{
-  var bust='?v='+Date.now();
-  var res=await Promise.all([fetch('data.json'+bust,{cache:'no-store'}),fetch('signal.json'+bust,{cache:'no-store'})]);
-  var data=await res[0].json(),sig=await res[1].json();
-  var plan=(data.letters&&data.letters[0]&&data.letters[0].planDate)||data.updated||'unknown';
-  var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Los_Angeles'});
-  var sigTxt=sig.signal?(' · '+sig.signal+(sig.scorePct!=null?' '+sig.scorePct+'/100':'')):'';
-  if(plan<today){toast('📥 Latest plan '+plan+sigTxt+' — Feed check queued — auto-fetch runs hourly weekdays',5200);}
-  else{toast('✅ Feed current · plan '+plan+sigTxt+' · refreshing…');}
-  setTimeout(function(){location.replace(location.pathname+'?v='+Date.now()+location.hash)},plan<today?2600:1500);
- }catch(e){toast('⚠️ Feed check failed — try Hard refresh');btn.disabled=false;btn.textContent=old;}
+  var f=await getFeed();
+  var sigTxt=f.sig?(' · '+f.sig+(f.pct!=null?' '+(f.pct>0?'+':'')+f.pct+'/100':'')):'';
+  var newer=baseline&&((f.plan>baseline.plan)||(f.plan===baseline.plan&&f.asOf!==baseline.asOf));
+  if(newer){banner('✅ Updated: '+f.plan+' plan'+sigTxt+' — refreshing…',9000);btn.textContent='✅ Updated';setTimeout(function(){location.replace(location.pathname+'?v='+Date.now()+location.hash)},1800);}
+  else{banner('✅ Already latest: '+f.plan+' plan'+sigTxt+' — checked '+ptTime()+', auto-fetch hourly weekdays',9000);btn.disabled=false;btn.textContent=old;baseline=f;}
+ }catch(e){banner('⚠️ Fetch failed — check connection, tap Fetch again ('+ptTime()+')',9000);btn.disabled=false;btn.textContent=old;}
 });
 })();
 </script>

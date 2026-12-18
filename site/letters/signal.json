@@ -1,25 +1,25 @@
 {
- "asOfPT": "Thu Dec 17, 2026 · 6:09 AM PT",
- "planDate": "2026-12-17",
+ "asOfPT": "Thu Dec 17, 2026 · 4:47 PM PT",
+ "planDate": "2026-12-18",
  "signal": "HOLD — WAIT",
  "simple": "HOLD",
- "score": -4,
+ "score": 2,
  "maxScore": 18,
- "scorePct": -22,
- "headline": "Bounce reclaimed 7,079, bears still own 7,135 — BoE hold, ECB hike, defend 7,010/6,958 into Micron",
+ "scorePct": 11,
+ "headline": "Bulls have the ball back above 7,135 — next 7,274-79, but no chasing into quad witching; first engage 7,102",
  "reasons": [
-  "Bears in control — line 7,135",
   "SPY net GEX $-7.6bn/1% short gamma, flip 7,142 SPX-proxy",
   "10Y ~4.93%, Jan hike ~85.8% priced; claims 181K keeps Fed hawkish",
-  "Futures +1.2% near 7,117-7,123 reclaim 7,079; Wed SPX +1.17%, still under 7,135",
-  "VIX ~22.12 premarket, -6.9% — stress unwinding into witching"
+  "Brent ~$87.83 (+1.9%), WTI ~$80 — Hormuz/oil tax on the bounce",
+  "Bulls have the ball back — line 7,135",
+  "Thu rip recovered 7,135 + 7,200 shelves, pushed 7,230+"
  ],
  "factors": [
   {
    "name": "Battle plan bias",
-   "dir": -1,
+   "dir": 1,
    "weight": 3,
-   "note": "Bears in control — line 7,135"
+   "note": "Bulls have the ball back — line 7,135"
   },
   {
    "name": "Dealer gamma (GEX)",
@@ -37,7 +37,7 @@
    "name": "Weekly trend / breadth",
    "dir": 1,
    "weight": 2,
-   "note": "Futures +1.2% near 7,117-7,123 reclaim 7,079; Wed SPX +1.17%, still under 7,135"
+   "note": "Thu rip recovered 7,135 + 7,200 shelves, pushed 7,230+"
   },
   {
    "name": "Dollar + yields",
@@ -49,13 +49,13 @@
    "name": "VIX / fear",
    "dir": 1,
    "weight": 1,
-   "note": "VIX ~22.12 premarket, -6.9% — stress unwinding into witching"
+   "note": "Vol easing into the rip; witching can reprice fast"
   },
   {
    "name": "Chips / AI",
    "dir": 1,
    "weight": 2,
-   "note": "NQ futs +1.8-1.9%, Nvidia ~+4% premarket; Micron tonight is the test"
+   "note": "Chip leadership carried the rip; Micron/Nike after close decide Friday tone"
   },
   {
    "name": "Policy / G20",
@@ -79,41 +79,23 @@
    "name": "Event risk this week",
    "dir": -1,
    "weight": 1,
-   "note": "Micron/Nike Thu, BoJ + quad witching Fri, PCE Dec 23"
+   "note": "BoJ overnight + quad witching Fri + Michigan 7 AM PT — expiry gap risk"
   }
  ],
  "triggers": [
-  "BUY trigger: hold 7,079, reclaim 7,135 flips control toward 7,195-7,200; backtest long 7,010 if it dips (flush + recover if knifing)",
-  "SELL/HOLD: bounce fails below 7,135 — bears keep control until 7,135 recovers in cash hours",
-  "Danger: lose 6,958-60 → bear case; 6,923 Tue-low Failed Breakdown, dead zone to deep quality 6,849-54"
+  "BUY trigger: defend 7,135 on dips toward 7,274-79 → 7,336 → 7,380; engage 7,102 flush-and-recover if it pulls back",
+  "HOLD: vertical rip, no add-on-strength entries; 7,223/7,185 only flush-and-recover for the desperate",
+  "Danger: lose 6,958-60 → bear case; 6,923 Tue-low Failed Breakdown is the deep trigger"
  ],
  "levels": {
   "bearLine": "7,135",
-  "actionable": "7,010 backtest",
-  "defend": "6,958–60",
+  "actionable": "7,102 flush → recover",
+  "defend": "7,135 / 6,958",
   "gexFlip": 7142,
   "putWall": 6950,
   "callWall": 6970
  },
  "events": [
-  {
-   "when": "Thu Dec 17 · 6:00 AM PT",
-   "what": "Commerce Secretary Senate Banking appearance (chip export controls)",
-   "why": "Bounce leadership headline risk",
-   "at": "2026-12-17T06:00:00-08:00"
-  },
-  {
-   "when": "Thu Dec 17 · 7:00 AM PT",
-   "what": "Pending home sales · Kansas City Fed",
-   "why": "Housing/factory follow-through after morning misses",
-   "at": "2026-12-17T07:00:00-08:00"
-  },
-  {
-   "when": "Thu Dec 17 · after close",
-   "what": "Micron + Nike earnings (Micron call 1:30 PM PT)",
-   "why": "AI memory margins + consumer test",
-   "at": "2026-12-17T13:00:00-08:00"
-  },
   {
    "when": "Fri Dec 18",
    "what": "BoJ decision overnight (exp. hike to 1.5%) · Michigan sentiment 7:00 AM PT · quad witching + index rebalance close",
@@ -177,7 +159,7 @@
    "read": "Vol easing, rates not — mixed signal"
   }
  ],
- "corrAsOf": "Thu Dec 17, 2026 premarket indications ~4:00-5:45 AM PT + Wed closes (delayed)",
+ "corrAsOf": "Thu Dec 17, 2026 close indications (delayed, letter merge)",
  "sources": [
   "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-17-morning",
   "https://www.barrons.com/articles/ecb-bank-england-interest-rates-inflation-fed-8a3be218",
@@ -186,5 +168,5 @@
   "https://orderflowfutures.com/en/sessions/es/2026-12-17"
  ],
  "disclaimer": "Education only, not financial advice. Signal is a transparent scorecard, not a guarantee.",
- "asOfISO": "2026-12-17T06:09:00-08:00"
+ "asOfISO": "2026-12-17T16:47:00-08:00"
 }
