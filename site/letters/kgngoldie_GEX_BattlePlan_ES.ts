@@ -1,8 +1,7 @@
 # ES WAR ROOM GEX + Battle Plan levels for /ES  (thinkorswim study)
-# Built Fri Dec 18, 2026, 3:24 PM PT from the GEX Desk snapshot.
-# GEX source: Nasdaq delayed chains via the ES WAR ROOM GEX Desk.
-# NOTE: the Dec 18 gamma refresh failed (source unreachable), so the
-# gamma lines below are the Wed Dec 16, 2026 3:17 PM PT snapshot.
+# Built Fri Dec 18, 2026, 3:37 PM PT from the GEX Desk snapshot.
+# GEX source: CBOE delayed chains via the ES WAR ROOM GEX Desk
+# (Nasdaq unreachable Dec 17-18; automatic fallback source used).
 # Battle Plan lines are the Mon Dec 21, 2026 plan.
 # SPX levels are a SPY x10 proxy. Set "basis" = (/ES price - SPX price)
 # once, and every GEX line shifts onto your futures chart correctly.
@@ -14,8 +13,8 @@
 # Daily update: edit the input values below (or paste a fresh copy).
 #
 # Swap-in values if you put this on other charts (set basis = 0):
-#   SPY: flip 714.15, callWall 697, putWall 695, maxPain 716
-#   QQQ: flip 649.99, callWall 640, putWall 640, maxPain 650
+#   SPY: flip 717.24, callWall 750, putWall 730, maxPain 720
+#   QQQ: flip 661.75, callWall 680, putWall 650, maxPain 660
 #   (turn showPlan off for SPY/QQQ)
 
 declare upper;
@@ -24,11 +23,11 @@ input basis = 0.0;            # /ES minus SPX, e.g. 12.5
 input showGEX = yes;
 input showPlan = yes;
 
-# ---- GEX (SPX proxy, Dec 16 snapshot: SPY 696.09, net $-7.63bn/1%, short gamma)
-input gammaFlip = 7141.5;
-input callWall = 6970;
-input putWall = 6950;
-input maxPain = 7160;
+# ---- GEX (SPX proxy, Dec 18 snapshot: SPY 727.18, net $+3.54bn/1%, long gamma)
+input gammaFlip = 7172.4;
+input callWall = 7500;
+input putWall = 7300;
+input maxPain = 7200;
 
 plot Flip = if showGEX then gammaFlip + basis else Double.NaN;
 Flip.SetDefaultColor(Color.MAGENTA);
@@ -92,6 +91,6 @@ Defend.SetStyle(Curve.SHORT_DASH);
 Defend.SetPaintingStrategy(PaintingStrategy.HORIZONTAL);
 
 # ---- Labels
-AddLabel(showGEX, "ES WAR ROOM GEX Dec 16: SHORT GAMMA $-7.63bn/1% | flip 7142 + basis | call wall 6970 | put wall 6950 | max pain 7160", Color.MAGENTA);
+AddLabel(showGEX, "ES WAR ROOM GEX Dec 18: LONG GAMMA $+3.54bn/1% | flip 7172 + basis | call wall 7500 | put wall 7300 | max pain 7200", Color.MAGENTA);
 AddLabel(showPlan, "Battle Plan Dec 21: bulls above 6958-60, bear case below 7135 | first support 7274-79, hold 7223 | engage 7102 flush-recover | magnets 7380 / 7435 / 7502", Color.RED);
-AddLabel(yes, "Confluence: gamma flip 7142 just above the 7135 bear-case line; call wall 6970 / put wall 6950 bracket the 6958-60 critical defense (Dec 16 gamma, refresh pending)", Color.YELLOW);
+AddLabel(yes, "Confluence: long gamma above flip 7172 dampens moves; put wall 7300 sits just above the 7274-79 shelf, call wall 7500 near the 7502 magnet (Dec 18 gamma)", Color.YELLOW);

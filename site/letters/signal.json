@@ -3,16 +3,16 @@
  "planDate": "2026-12-21",
  "signal": "HOLD — WAIT",
  "simple": "HOLD",
- "score": -4,
+ "score": 2,
  "maxScore": 18,
- "scorePct": -22,
+ "scorePct": 11,
  "headline": "Bulls in control above 6,958 after tagging 7,380 — ride the runner into Christmas week, no chasing; first engage 7,102",
  "reasons": [
-  "SPY net GEX $-7.6bn/1% short gamma, flip 7,142 SPX-proxy",
   "10Y ~4.98% near 5% — yields not confirming the rip",
   "DXY ~106.41 firm near highs, 10Y ~4.98%",
+  "Micron sank 6-10%+ despite record beat — chip leadership paused, breadth rotated",
   "Bulls in control — line 7,135",
-  "SPX +1.46% Fri to 7,301.33, third straight gain, all 11 sectors green, week +3.3%"
+  "SPY net GEX $3.5bn/1% long gamma, flip 7,172 SPX-proxy"
  ],
  "factors": [
   {
@@ -23,9 +23,9 @@
   },
   {
    "name": "Dealer gamma (GEX)",
-   "dir": -1,
+   "dir": 1,
    "weight": 3,
-   "note": "SPY net GEX $-7.6bn/1% short gamma, flip 7,142 SPX-proxy"
+   "note": "SPY net GEX $3.5bn/1% long gamma, flip 7,172 SPX-proxy"
   },
   {
    "name": "Fed / rates",
@@ -91,9 +91,9 @@
   "bearLine": "7,135",
   "actionable": "7,102 flush → recover",
   "defend": "7,279 / 7,223",
-  "gexFlip": 7142,
-  "putWall": 6950,
-  "callWall": 6970
+  "gexFlip": 7172,
+  "putWall": 7300,
+  "callWall": 7500
  },
  "events": [
   {
