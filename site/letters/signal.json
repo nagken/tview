@@ -1,18 +1,18 @@
 {
- "asOfPT": "Thu Dec 17, 2026 · 4:47 PM PT",
+ "asOfPT": "Fri Dec 18, 2026 · 6:09 AM PT",
  "planDate": "2026-12-18",
  "signal": "HOLD — WAIT",
  "simple": "HOLD",
- "score": 2,
+ "score": -7,
  "maxScore": 18,
- "scorePct": 11,
- "headline": "Bulls have the ball back above 7,135 — next 7,274-79, but no chasing into quad witching; first engage 7,102",
+ "scorePct": -39,
+ "headline": "Bulls have the ball back above 7,135 — Micron/Nike pause, BoJ hiked, no chasing into quad witching; first engage 7,102",
  "reasons": [
   "SPY net GEX $-7.6bn/1% short gamma, flip 7,142 SPX-proxy",
-  "10Y ~4.93%, Jan hike ~85.8% priced; claims 181K keeps Fed hawkish",
-  "Brent ~$87.83 (+1.9%), WTI ~$80 — Hormuz/oil tax on the bounce",
+  "10Y ~4.97-4.98% near 5% — yields not confirming the rip",
+  "DXY ~106.11 firm near highs, 10Y ~4.98%",
   "Bulls have the ball back — line 7,135",
-  "Thu rip recovered 7,135 + 7,200 shelves, pushed 7,230+"
+  "Thu SPX +3.19% to 7,196.60, Nasdaq +4.14%, recovered 7,135 + 7,200"
  ],
  "factors": [
   {
@@ -31,55 +31,55 @@
    "name": "Fed / rates",
    "dir": -1,
    "weight": 2,
-   "note": "10Y ~4.93%, Jan hike ~85.8% priced; claims 181K keeps Fed hawkish"
+   "note": "10Y ~4.97-4.98% near 5% — yields not confirming the rip"
   },
   {
    "name": "Weekly trend / breadth",
    "dir": 1,
    "weight": 2,
-   "note": "Thu rip recovered 7,135 + 7,200 shelves, pushed 7,230+"
+   "note": "Thu SPX +3.19% to 7,196.60, Nasdaq +4.14%, recovered 7,135 + 7,200"
   },
   {
    "name": "Dollar + yields",
-   "dir": 0,
+   "dir": -1,
    "weight": 1,
-   "note": "DXY easing ~106.15-106.26 off 21-month high, but 10Y ~4.93% rising"
+   "note": "DXY ~106.11 firm near highs, 10Y ~4.98%"
   },
   {
    "name": "VIX / fear",
-   "dir": 1,
+   "dir": 0,
    "weight": 1,
-   "note": "Vol easing into the rip; witching can reprice fast"
+   "note": "VIX ~20.82 premarket (+2%) after Thu close 20.38 — calm but witching can reprice"
   },
   {
    "name": "Chips / AI",
-   "dir": 1,
+   "dir": -1,
    "weight": 2,
-   "note": "Chip leadership carried the rip; Micron/Nike after close decide Friday tone"
+   "note": "Micron -5.4% premarket despite record beat; Nike -3% — leadership paused"
   },
   {
    "name": "Policy / G20",
-   "dir": 0,
+   "dir": -1,
    "weight": 1,
-   "note": "BoE surprise hold helps, ECB hike as expected; export-control hearing 6:00 AM PT"
+   "note": "BoJ hiked to 1.50% as expected; chip export-control scrutiny headline risk"
   },
   {
    "name": "Oil / geopolitics",
    "dir": -1,
    "weight": 1,
-   "note": "Brent ~$87.83 (+1.9%), WTI ~$80 — Hormuz/oil tax on the bounce"
+   "note": "Brent ~$88.9, WTI ~$80.3-80.5 — Hormuz premium still a tax"
   },
   {
    "name": "Crypto / gold hedge",
-   "dir": 1,
+   "dir": -1,
    "weight": 1,
-   "note": "BTC ~$45,691 (+3.9% 24h) reclaims $45K; gold ~$3,700 (+1.7%)"
+   "note": "BTC ~$44,290 (-2.8% 24h), gold ~$3,670 (-1.6%) — no hedge confirmation"
   },
   {
    "name": "Event risk this week",
    "dir": -1,
    "weight": 1,
-   "note": "BoJ overnight + quad witching Fri + Michigan 7 AM PT — expiry gap risk"
+   "note": "Quad witching Fri + Michigan 7 AM PT; PCE Dec 23"
   }
  ],
  "triggers": [
@@ -97,10 +97,16 @@
  },
  "events": [
   {
-   "when": "Fri Dec 18",
-   "what": "BoJ decision overnight (exp. hike to 1.5%) · Michigan sentiment 7:00 AM PT · quad witching + index rebalance close",
-   "why": "Gamma reset, heavy volume",
-   "at": "2026-12-18T06:30:00-08:00"
+   "when": "Fri Dec 18 · 7:00 AM PT",
+   "what": "Michigan final sentiment + inflation expectations · leading indicators",
+   "why": "Consumer/inflation-expectations check inside witching",
+   "at": "2026-12-18T07:00:00-08:00"
+  },
+  {
+   "when": "Fri Dec 18 · close",
+   "what": "Quad witching expiry + S&P 500 / Nasdaq-100 rebalance flows",
+   "why": "Gamma reset, heavy volume at open and close",
+   "at": "2026-12-18T13:00:00-08:00"
   },
   {
    "when": "Mon Dec 21 · before open",
@@ -113,60 +119,66 @@
    "what": "November PCE price index · Q3 GDP third estimate · durable goods",
    "why": "Fed's preferred inflation gauge before Christmas",
    "at": "2026-12-23T05:30:00-08:00"
+  },
+  {
+   "when": "Thu Dec 24 · 10:00 AM PT",
+   "what": "Early close (Christmas Eve); markets closed Fri Dec 25",
+   "why": "Thin holiday liquidity",
+   "at": "2026-12-24T10:00:00-08:00"
   }
  ],
  "correlations": [
   {
    "asset": "SPX cash / ES futures",
-   "close": "6,974.08 Wed +1.17%",
-   "day": "Futures +1.2% near 7,117-7,123 premarket",
-   "read": "7,079 reclaimed overnight; 7,135 cash reclaim flips control"
+   "close": "7,196.60 Thu +3.19%",
+   "day": "Futures -0.1% to -0.23% premarket (delayed)",
+   "read": "7,135/7,200 recovered; defend 7,135, next 7,274-79"
   },
   {
    "asset": "NQ Nasdaq100",
-   "close": "26,252.68 Wed +2.04%",
-   "day": "NQ futs +1.8-1.9% premarket",
-   "read": "Chip-led leadership — Micron Thu decides"
+   "close": "Nasdaq Comp 24,420.18 Thu +4.14%",
+   "day": "NQ futs -0.25% to -0.51% premarket",
+   "read": "Micron pause tests chip leadership"
   },
   {
    "asset": "BTC",
-   "close": "~$45,691",
-   "day": "+3.9% in 24h, reclaimed $45K",
-   "read": "Crypto finally confirming risk-on"
+   "close": "~$44,290",
+   "day": "-2.8% in 24h",
+   "read": "Crypto not confirming risk-on"
   },
   {
    "asset": "Gold",
-   "close": "~$3,700 futures",
-   "day": "+1.7% premarket",
-   "read": "Hedge bid back with dollar easing"
+   "close": "~$3,670",
+   "day": "About -1.6% premarket",
+   "read": "Firm dollar/yields outweigh hedge bid"
   },
   {
    "asset": "WTI / Brent Oil",
-   "close": "~$80 / $87.83",
-   "day": "Brent +1.9% premarket",
-   "read": "Oil tax if Hormuz bid holds"
+   "close": "~$80.3-80.5 / ~$88.9",
+   "day": "Slightly lower premarket, weekly premium intact",
+   "read": "Hormuz tax if bid returns"
   },
   {
    "asset": "DXY",
-   "close": "~106.15-106.26",
-   "day": "-0.33 to -0.42%, off 21-month high",
-   "read": "Small tailwind after BoE hold"
+   "close": "~106.11",
+   "day": "Firm near multi-month high",
+   "read": "Headwind for multiples/gold"
   },
   {
    "asset": "US 10Y / VIX",
-   "close": "~4.933% / ~22.12 premarket",
-   "day": "10Y up, VIX -6.9%",
-   "read": "Vol easing, rates not — mixed signal"
+   "close": "~4.97-4.98% / ~20.82 premarket",
+   "day": "10Y near 5%, VIX +2%",
+   "read": "Rates ceiling risk; vol calm for now"
   }
  ],
- "corrAsOf": "Thu Dec 17, 2026 close indications (delayed, letter merge)",
+ "corrAsOf": "Fri Dec 18, 2026 delayed premarket indications + Thu closes (not real-time ES)",
  "sources": [
-  "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-17-morning",
-  "https://www.barrons.com/articles/ecb-bank-england-interest-rates-inflation-fed-8a3be218",
-  "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/",
-  "https://www.barchart.com/story/news/9325831/u-s-futures-rally-as-ai-rebound-rolls-on-micron-earnings-on-tap",
-  "https://orderflowfutures.com/en/sessions/es/2026-12-17"
+  "https://ktwb.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/",
+  "https://www.investopedia.com/5-things-to-know-stock-market-december-18-2026-12388745",
+  "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+  "https://orderflowfutures.com/en/sessions/es/2026-12-18",
+  "https://wiseview.ai/news/pre-market-report-2026-12-18"
  ],
  "disclaimer": "Education only, not financial advice. Signal is a transparent scorecard, not a guarantee.",
- "asOfISO": "2026-12-17T16:47:00-08:00"
+ "asOfISO": "2026-12-18T06:09:00-08:00"
 }

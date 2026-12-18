@@ -4,31 +4,31 @@
   {
    "id": "2026-12-18",
    "planDate": "2026-12-18",
-   "planLabel": "Fri \u00b7 Dec 18, 2026 Plan",
-   "letterDate": "Dec 17, 2026 \u00b7 4:14 PM PT",
+   "planLabel": "Fri · Dec 18, 2026 Plan",
+   "letterDate": "Dec 17, 2026 · 4:14 PM PT",
    "title": "Is The Bottom In For 2026? Dec 18 Plan",
    "source": "S&P 500 (SPX/ES) Daily Battle Plan + kgngoldie intelligence",
    "bias": "BULLS HAVE THE BALL BACK",
    "biasTone": "bull",
-   "lean": "Lean: ride the runner, do not chase. Thursday recovered the 7,135 and 7,195-7,200 shelves, so bulls have the ball back while 7,135 holds on dips; next magnet is 7,274-79, then 7,336 and 7,380. The rip left no good add-on-strength entries \u2014 first zone worth engaging personally is a 7,102 flush-and-recover, then 7,079. Bear case only begins below 6,958.",
+   "lean": "Lean: ride the runner, do not chase. Thursday recovered the 7,135 and 7,195-7,200 shelves, so bulls have the ball back while 7,135 holds on dips; next magnet is 7,274-79, then 7,336 and 7,380. The rip left no good add-on-strength entries — first zone worth engaging personally is a 7,102 flush-and-recover, then 7,079. Bear case only begins below 6,958.",
    "reference": 7102,
    "referenceLabel": "First zone to engage personally (flush + recover)",
    "kpis": [
     {
      "k": "Bull / Bear line",
      "v": "7135",
-     "s": "Recovered Thu \u2014 defend it on dips",
+     "s": "Recovered Thu — defend it on dips",
      "tone": "green"
     },
     {
      "k": "First actionable",
-     "v": "7102 flush \u2192 recover",
+     "v": "7102 flush → recover",
      "s": "First zone to engage personally; no chasing",
      "tone": "green"
     },
     {
      "k": "Next targets",
-     "v": "7274\u201379 \u00b7 7336",
+     "v": "7274–79 · 7336",
      "s": "Then 7380 magnet above",
      "tone": "green"
     },
@@ -47,29 +47,30 @@
     {
      "k": "Event / roll",
      "v": "Quad witching Fri",
-     "s": "BoJ overnight \u00b7 Michigan 7 AM PT \u00b7 March contract",
+     "s": "BoJ hiked to 1.5% · Michigan 7 AM PT · March contract",
      "tone": "blue"
     }
    ],
    "summary": [
-    "Thursday ripped through the shelves that mattered: 7,135 recovered, then 7,195-7,200 recovered, with price pushing to 7,230+. Each recovered shelf hands control back from bears to bulls and ends the sell-the-bounce regime \u2014 while 7,135 holds on dips, bulls have the ball and 7,274-79 is next, then 7,336 and 7,380.",
-    "The sequence that started it: Tuesday evening elevator-down through the November 20 major low at 6,958-60 to 6,923, then a Failed Breakdown recovery and a hard rip. Failed Breakdowns give actionable trades, not automatic bottoms \u2014 the bottom case is built shelf by shelf, and two of the three big ones (7,135, 7,200) are now back; 7,274-79 is the last.",
-    "No chasing: because the rip was so vertical, there are no good entries to add on strength. 7,223 is first support and 7,185 next \u2014 neither is a direct bid; only a flush-and-recover there is actionable for the desperate. A slow grind into 7,135 can be tried as a backtest long; if knifing, wait for a 5-10 point flush and recovery.",
+    "Morning update Fri Dec 18, ~6:09 AM PT: Thursday closed the argument for the day — S&P 500 +3.19% to 7,196.60, Nasdaq Composite +4.14% to 24,420.18, semis +8.65% — recovering 7,135 and 7,195-7,200, so bulls have the ball back while 7,135 holds on dips and 7,274-79 is next. Overnight is a pause, not a reversal: S&P futures about -0.1% to -0.23% and Nasdaq-100 futures about -0.25% to -0.51% in delayed premarket indications (not real-time ES), Micron about -5.3% to -5.4% despite a record beat ($63.61B revenue, $39.93 EPS, ~$68B guide only just above consensus) on export-control/China/data-center headwinds, and Nike about -3% on a revenue miss and a 29% Greater China slump. The Bank of Japan hiked 25bp to 1.50% in a 7-2 vote, highest since 1995, as expected; Nikkei closed +1.20% at 60,482.35 and the yen barely firmed. Levels are unchanged — no chasing a vertical rip into quad witching; first engage is still a 7,102 flush-and-recover, defend 7,135, bear case only below 6,958-60, deep quality 6,923 Failed Breakdown. Michigan final sentiment 7:00 AM PT and expiry/rebalance flows are today's gap risk.",
+    "Thursday ripped through the shelves that mattered: 7,135 recovered, then 7,195-7,200 recovered, with price pushing to 7,230+. Each recovered shelf hands control back from bears to bulls and ends the sell-the-bounce regime — while 7,135 holds on dips, bulls have the ball and 7,274-79 is next, then 7,336 and 7,380.",
+    "The sequence that started it: Tuesday evening elevator-down through the November 20 major low at 6,958-60 to 6,923, then a Failed Breakdown recovery and a hard rip. Failed Breakdowns give actionable trades, not automatic bottoms — the bottom case is built shelf by shelf, and two of the three big ones (7,135, 7,200) are now back; 7,274-79 is the last.",
+    "No chasing: because the rip was so vertical, there are no good entries to add on strength. 7,223 is first support and 7,185 next — neither is a direct bid; only a flush-and-recover there is actionable for the desperate. A slow grind into 7,135 can be tried as a backtest long; if knifing, wait for a 5-10 point flush and recovery.",
     "7,102 is the first zone worth engaging personally: wait for it to flush and recover. Below, 7,079 backtest works on a grind, flush-and-recover if knifing. 7,058 shelf: defend then recover 7,063. 7,020 Failed Breakdown is actionable, bonus if 7,010 tags.",
-    "Deeper: 6,987 do not buy direct \u2014 flush to 6,980/6,975 and recover. Then empty space to 6,958, the critical Failed Breakdown defense: trade the 6,948 low flush, wait for both 6,948 and 6,958 to recover. Below that, 6,923 (Tuesday low) Failed Breakdown is highly actionable. Bear case begins below 6,958; breakdown shorts stay low-win-rate, backtest only near 7,274-79 or 7,380 on a full rip.",
-    "Levels are March 2027 contract. Friday is quad witching plus BoJ overnight \u2014 expect expiry flows and headline gaps; manage level to level, lock gains, never let green go red."
+    "Deeper: 6,987 do not buy direct — flush to 6,980/6,975 and recover. Then empty space to 6,958, the critical Failed Breakdown defense: trade the 6,948 low flush, wait for both 6,948 and 6,958 to recover. Below that, 6,923 (Tuesday low) Failed Breakdown is highly actionable. Bear case begins below 6,958; breakdown shorts stay low-win-rate, backtest only near 7,274-79 or 7,380 on a full rip.",
+    "Levels are March 2027 contract. Friday is quad witching plus BoJ overnight — expect expiry flows and headline gaps; manage level to level, lock gains, never let green go red."
    ],
    "zones": [
     {
      "from": 7279,
      "to": 7520,
-     "label": "BULL CONTROL \u2014 magnets 7336 / 7380",
+     "label": "BULL CONTROL — magnets 7336 / 7380",
      "tone": "bull"
     },
     {
      "from": 7135,
      "to": 7279,
-     "label": "BULLS HAVE THE BALL \u2014 defend 7135",
+     "label": "BULLS HAVE THE BALL — defend 7135",
      "tone": "bull"
     },
     {
@@ -81,128 +82,128 @@
     {
      "from": 6757,
      "to": 6958,
-     "label": "BEAR CASE \u2014 below 6958",
+     "label": "BEAR CASE — below 6958",
      "tone": "bear"
     }
    ],
    "markers": [
     {
      "price": 7380,
-     "label": "7380 \u00b7 magnet higher",
+     "label": "7380 · magnet higher",
      "tone": "green"
     },
     {
      "price": 7336,
-     "label": "7336 \u00b7 next magnet",
+     "label": "7336 · next magnet",
      "tone": "green"
     },
     {
      "price": 7276.5,
-     "label": "7274\u201379 \u00b7 last lost shelf",
+     "label": "7274–79 · last lost shelf",
      "tone": "amber"
     },
     {
      "price": 7197.5,
-     "label": "7195\u20137200 \u00b7 recovered Thu",
+     "label": "7195–7200 · recovered Thu",
      "tone": "green"
     },
     {
      "price": 7135,
-     "label": "7135 \u00b7 BULLS DEFEND THIS",
+     "label": "7135 · BULLS DEFEND THIS",
      "tone": "green"
     },
     {
      "price": 7102,
-     "label": "7102 \u00b7 first engage personally",
+     "label": "7102 · first engage personally",
      "tone": "green"
     },
     {
      "price": 7079,
-     "label": "7079 \u00b7 backtest / flush-recover",
+     "label": "7079 · backtest / flush-recover",
      "tone": "amber"
     },
     {
      "price": 7020,
-     "label": "7020 \u00b7 FB actionable",
+     "label": "7020 · FB actionable",
      "tone": "amber"
     },
     {
      "price": 6958,
-     "label": "6958\u201360 \u00b7 bear case below",
+     "label": "6958–60 · bear case below",
      "tone": "red"
     },
     {
      "price": 6923,
-     "label": "6923 \u00b7 Tue low FB",
+     "label": "6923 · Tue low FB",
      "tone": "green"
     }
    ],
    "setups": [
     {
-     "trigger": "7102 flush \u2192 recover",
-     "type": "Failed Breakdown \u00b7 Long",
+     "trigger": "7102 flush → recover",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "First zone to engage personally; wait for flush + recover",
-     "targets": "7116 \u2192 7135 \u2192 7165",
+     "targets": "7116 → 7135 → 7165",
      "notes": "First actionable"
     },
     {
      "trigger": "7135 backtest (slow grind only)",
-     "type": "Backtest \u00b7 Long",
+     "type": "Backtest · Long",
      "quality": "B",
      "protocol": "If knifing, flush 5-10 pts and recover first",
-     "targets": "7165 \u2192 7185 \u2192 7195-7200",
+     "targets": "7165 → 7185 → 7195-7200",
      "notes": "Defend the line"
     },
     {
-     "trigger": "7079 backtest / flush \u2192 recover",
-     "type": "Backtest / Failed Breakdown \u00b7 Long",
+     "trigger": "7079 backtest / flush → recover",
+     "type": "Backtest / Failed Breakdown · Long",
      "quality": "B",
      "protocol": "Grind = backtest; knife = flush + recover",
-     "targets": "7096 \u2192 7102 \u2192 7116",
+     "targets": "7096 → 7102 → 7116",
      "notes": "Shelf below"
     },
     {
-     "trigger": "7058 defend \u2192 recover 7063",
-     "type": "Failed Breakdown \u00b7 Long",
+     "trigger": "7058 defend → recover 7063",
+     "type": "Failed Breakdown · Long",
      "quality": "B",
      "protocol": "Do not buy 7058 direct",
-     "targets": "7079 \u2192 7096 \u2192 7102",
+     "targets": "7079 → 7096 → 7102",
      "notes": "Shelf"
     },
     {
      "trigger": "7020 Failed Breakdown (bonus 7010)",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Flush the low, recover to long",
-     "targets": "7040 \u2192 7057 \u2192 7079",
+     "targets": "7040 → 7057 → 7079",
      "notes": "Deep trigger"
     },
     {
      "trigger": "6948 flush + 6958 recover",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Wait for BOTH 6948 and 6958 to recover",
-     "targets": "6987 \u2192 7010 \u2192 7020",
+     "targets": "6987 → 7010 → 7020",
      "notes": "Critical defense"
     },
     {
      "trigger": "6923 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Tue low of day; highly actionable",
-     "targets": "6943 \u2192 6958 \u2192 6987",
+     "targets": "6943 → 6958 → 6987",
      "notes": "Deep quality"
     }
    ],
    "bullPath": [
     "7135 hold",
     "7185",
-    "7195\u20137200",
+    "7195–7200",
     "7223",
     "7240",
     "7259",
-    "7274\u201379",
+    "7274–79",
     "7306",
     "7336",
     "7380"
@@ -235,8 +236,8 @@
     },
     {
      "t": "Fri Dec 18 PT",
-     "label": "BoJ + quad witching",
-     "detail": "BoJ decision overnight; Michigan sentiment 7:00 AM PT; expiry + rebalance close."
+     "label": "BoJ hikes to 1.5%; quad witching",
+     "detail": "BoJ +25bp to 1.50% (7-2, highest since 1995) as expected, Nikkei +1.20%; Michigan final 7:00 AM PT; quad witching + index rebalance close, heavy volume."
     }
    ],
    "supports": [
@@ -462,7 +463,7 @@
     },
     {
      "price": 6851.5,
-     "label": "6849\u20136854",
+     "label": "6849–6854",
      "major": true
     },
     {
@@ -472,7 +473,7 @@
     },
     {
      "price": 6832.5,
-     "label": "6835\u20136830",
+     "label": "6835–6830",
      "major": true
     },
     {
@@ -539,7 +540,7 @@
     },
     {
      "price": 7276.5,
-     "label": "7274\u20137279",
+     "label": "7274–7279",
      "major": true
     },
     {
@@ -686,68 +687,69 @@
    "notes": [
     "March 2027 contract levels; check platform basis/back-adjust.",
     "Ride the runner, no chasing after a vertical rip; lock gains level to level, never let green go red.",
-    "Holiday schedule note in letter: next editions Dec 28 and Dec 31 (4 PM ET) covering the holiday week \u2014 own-intelligence fallback covers gaps.",
-    "Gamma (delayed, Wed Dec 16 ~3:17 PM PT, Dec 17 fetch failed at source): SPY net GEX about -$7.6bn/1% short gamma, flip 7,142 SPX-proxy \u2014 stale, refresh pending. Education only, not financial advice."
+    "Holiday schedule note in letter: next editions Dec 28 and Dec 31 (4 PM ET) covering the holiday week — own-intelligence fallback covers gaps.",
+    "Gamma (delayed, Wed Dec 16 ~3:17 PM PT, Dec 17 fetch failed at source): SPY net GEX about -$7.6bn/1% short gamma, flip 7,142 SPX-proxy — stale, refresh pending. Education only, not financial advice.",
+    "kgngoldie intelligence morning update Fri Dec 18, 2026 ~6:09 AM PT: Thursday SPX +3.19% to 7,196.60 recovered 7,135/7,200; overnight futures slightly lower, Micron/Nike down premarket after results, BoJ hiked to 1.50% as expected; levels unchanged because 7,135 defense and 7,102 first-engage structure still govern, and quad-witching flows argue against chasing. Gamma remains delayed Wed Dec 16 data (refresh timed out at source this morning) — flip 7,142 SPX-proxy is positioning context only."
    ],
    "macro": {
-    "asOf": "Thu Dec 17, 2026 \u00b7 4:47 PM PT (letter merge; macro carried from morning, delayed)",
+    "asOf": "Fri Dec 18, 2026 · ~6:09 AM PT (delayed premarket indications + Thu closes, not real-time ES)",
     "items": [
      {
       "tag": "TAPE",
-      "title": "Bulls recovered 7,135 + 7,200 Thu, rip to 7,230+ \u2014 next 7,274-79",
-      "detail": "Defend 7,135 on dips; no chasing, first engage 7,102 flush-and-recover. Bear case only below 6,958.",
-      "source": "Battle plan",
-      "url": "https://nagken.github.io/tview/letters/"
+      "title": "Thu SPX +3.19% to 7,196.60; futures -0.1% to -0.23% premarket, NQ -0.25% to -0.51%",
+      "detail": "Chip-led rip recovered 7,135 and 7,195-7,200; bulls have the ball while 7,135 holds, next 7,274-79 then 7,336/7,380. No chasing — first engage 7,102 flush-and-recover. Asia mixed after BoJ: Nikkei +1.20% to 60,482.35, Europe firmer in early trade.",
+      "source": "Reuters via KTWB",
+      "url": "https://ktwb.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/"
      },
      {
-      "tag": "EVENTS",
-      "title": "Fri: BoJ overnight + quad witching + Michigan 7 AM PT",
-      "detail": "Expiry/rebalance flows can gap price through levels; Micron/Nike after Thu close set the chip tone.",
-      "source": "Calendar",
-      "url": "https://nagken.github.io/tview/letters/"
-     },
-     {
-      "tag": "GAMMA",
-      "title": "Short gamma flip 7,142 proxy (Dec 16 data, stale)",
-      "detail": "Dec 17 gamma fetch failed at source; treat flip/walls as positioning context only until refresh.",
-      "source": "GEX Desk",
-      "url": "https://nagken.github.io/tview/letters/gex.html"
-     },
-     {
-      "tag": "TAPE",
-      "title": "Futures +1.2% near 7,117-7,123, NQ +1.8-1.9%; 7,079 reclaimed, 7,135 next",
-      "detail": "Chip-led second day: Nvidia about +4%, AMD about +3.5-4.1%, Micron about +2.6% premarket after Wednesday semis +5.99%. Nikkei about +3.0%, Kospi about +2.3% overnight; Euro Stoxx 50 about +1.26%. A cash hold above 7,079 opens the 7,135 control test; below it the bounce is still sellable.",
-      "source": "Morning report",
-      "url": "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-17-morning"
+      "tag": "EARNINGS",
+      "title": "Micron beat but -5.4% premarket; Nike -3% on miss, China -29%",
+      "detail": "Micron fiscal Q1 revenue $63.61B and adjusted EPS $39.93 beat, ~$68B guide only just above ~$67.4-67.6B consensus; export controls, weak China demand and data-center regulation flagged. Nike revenue $11.02B (-11%), EPS $0.37 vs $0.39 expected, Greater China -29% — consumer/chip leadership both tested today.",
+      "source": "Investopedia",
+      "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-18-2026-12388745"
      },
      {
       "tag": "CENTRAL BANKS",
-      "title": "BoE surprise hold at 4.00% (5-4); ECB hikes to 2.75% as expected",
-      "detail": "Markets had priced roughly an 80-84% BoE hike; the Bank cut its peak inflation forecast to about 4% and left a February hike possible. ECB raised the deposit rate 25bp to 2.75%, its third hike of 2026, with 2027 guidance the swing factor. Sterling slipped toward $1.27-1.28.",
-      "source": "Barron's",
-      "url": "https://www.barrons.com/articles/ecb-bank-england-interest-rates-inflation-fed-8a3be218"
+      "title": "BoJ hikes 25bp to 1.50% (7-2), highest since 1995, as expected",
+      "detail": "Third hike of 2026; November core CPI 2.6% y/y. Yen firmed only slightly, Nikkei closed higher — no carry shock so far, but the Bank signalled more hikes if activity/prices track, keeping global-rates pressure on.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/"
      },
      {
-      "tag": "US DATA",
-      "title": "Claims 181K beat; housing starts/permits 1.191M, Philly Fed 2.3 miss",
-      "detail": "Initial claims fell to 181K vs 195K expected, four-week average 187K \u2014 tight labor keeps a January Fed hike live. But November starts fell to 1.191M, permits dropped 8.2% to 1.191M (lowest since April 2020), and Philly Fed eased to 2.3 vs 12.3 expected: cooling activity, no labor crack.",
-      "source": "InvestingLive",
-      "url": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/"
+      "tag": "FED / RATES",
+      "title": "10Y about 4.97-4.98%, near 5%; DXY about 106.11 firm",
+      "detail": "Yields did not confirm Thursday's rip — 10Y held near 4.97% at the close and about 4.983% premarket in some indications. A push through 5% is the ceiling risk for a vertical bounce; dollar firm near multi-month highs pressures gold/crypto.",
+      "source": "Investopedia",
+      "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-18-2026-12388745"
+     },
+     {
+      "tag": "EVENTS",
+      "title": "Quad witching Fri; Michigan final 7:00 AM PT; PCE Dec 23",
+      "detail": "Quarterly expiry plus index rebalance close = heavy volume and possible sharp moves at open/close. Michigan final sentiment forecast about 55.7 with 1-year inflation expectations watched; next week Nov PCE + Q3 GDP third estimate Wed Dec 23 5:30 AM PT, early close Dec 24, closed Dec 25.",
+      "source": "Orderflow futures session",
+      "url": "https://orderflowfutures.com/en/sessions/es/2026-12-18"
+     },
+     {
+      "tag": "GAMMA / CROSS-ASSET",
+      "title": "SPY short gamma -$7.6bn/1%, flip 7,142 proxy (Dec 16, stale); VIX ~20.8, BTC ~$44.3K",
+      "detail": "Delayed Nasdaq chains Wed Dec 16 3:17 PM PT: SPY spot 696.09, flip 714.15, call wall 697, put wall 695, max pain 716; QQQ -$1.4bn/1%, flip 649.99. Refresh timed out Fri morning, so treat as context only. Premarket VIX about 20.82 (+2%), gold about $3,670 (-1.6%), WTI about $80.3-80.5, Brent about $88.9, BTC about $44,290 (-2.8% 24h). SPX-proxy = SPYx10.",
+      "source": "kgngoldie GEX desk (delayed Nasdaq chains)",
+      "url": "https://nagken.github.io/tview/letters/gex.html"
      }
     ]
    },
-   "updated": "2026-12-17T16:47:00-08:00"
+   "updated": "2026-12-18"
   },
   {
    "id": "2026-12-17",
    "planDate": "2026-12-17",
-   "planLabel": "Thu \u00b7 Dec 17, 2026 Plan",
-   "letterDate": "Dec 16, 2026 \u00b7 4:32 PM PT",
+   "planLabel": "Thu · Dec 17, 2026 Plan",
+   "letterDate": "Dec 16, 2026 · 4:32 PM PT",
    "title": "Bounce For SPX Today, But Will It Get Sold? Dec 17 Plan",
    "source": "S&P 500 (SPX/ES) Daily Battle Plan + kgngoldie intelligence",
    "bias": "BEARS IN CONTROL",
    "biasTone": "bear",
-   "lean": "Lean: the bounce follows through toward 7,079, then 7,135, then 7,195-7,200+ \u2014 but bears keep control until 7,135 (then 7,200 and 7,272/7,274-79) recovers, so this is an actionable bounce, not a confirmed bottom. Defend 7,010 first, 6,958-60 is the line that keeps the Failed Breakdown intact; bear case begins below 6,958.",
+   "lean": "Lean: the bounce follows through toward 7,079, then 7,135, then 7,195-7,200+ — but bears keep control until 7,135 (then 7,200 and 7,272/7,274-79) recovers, so this is an actionable bounce, not a confirmed bottom. Defend 7,010 first, 6,958-60 is the line that keeps the Failed Breakdown intact; bear case begins below 6,958.",
    "reference": 7010,
    "referenceLabel": "First support of interest (backtest long; flush + recover if knifing)",
    "kpis": [
@@ -765,36 +767,36 @@
     },
     {
      "k": "Reclaim triggers",
-     "v": "7079 \u00b7 7135",
+     "v": "7079 · 7135",
      "s": "7079 opens 7135; 7135 opens 7195-7200",
      "tone": "green"
     },
     {
      "k": "Bull defense",
-     "v": "6958\u201360",
+     "v": "6958–60",
      "s": "Failed Breakdown zone; bear case below 6958",
      "tone": "amber"
     },
     {
      "k": "Deep quality",
-     "v": "6849\u201354",
+     "v": "6849–54",
      "s": "Very high quality zone far below",
      "tone": "amber"
     },
     {
      "k": "Event / roll",
-     "v": "BoE hold \u00b7 ECB hike",
-     "s": "Micron/Nike after close \u00b7 March contract",
+     "v": "BoE hold · ECB hike",
+     "s": "Micron/Nike after close · March contract",
      "tone": "blue"
     }
    ],
    "summary": [
-    "Morning update Thu Dec 17, ~6:09 AM PT: the bounce is climbing the ladder \u2014 S&P 500 futures were up about +1.2% near 7,117-7,123 and Nasdaq-100 futures about +1.8-1.9% in premarket indications (delayed, not real-time ES), reclaiming 7,079 overnight and pressing toward the 7,135 bull/bear line, but 7,135 has not recovered in cash hours, so bears still own control and levels are unchanged. The Bank of England surprised with a 5-4 hold at 4.00% (about 80-84% had priced a hike; February hike left possible), while the ECB hiked 25bp to 2.75% as expected. U.S. data at 5:30 AM PT split: jobless claims fell to 181K vs 195K expected (tight labor, keeps January Fed hike live, ~85.8% priced), but housing starts/permits both fell to 1.191M and Philly Fed eased to 2.3 vs 12.3 expected. Defend 7,010 on any backtest, 6,958-60 stays the Failed Breakdown defense; reclaim and hold 7,135 to flip toward 7,195-7,200.",
-    "Tuesday evening delivered the textbook sequence: elevator down through the November 20 major low at 6,960 into the 6,920s, then a Failed Breakdown recovery that ripped. Wednesday followed through \u2014 cash S&P 500 +1.17% at 6,974.08, Nasdaq Composite +1.48%, Dow +0.43% snapping a five-session slide, VIX down to 23.77 \u2014 with semiconductors leading (+5.99% index, Micron about +7.8%, AMD about +9.3%) on the chip-export headline. Cash still closed under 7,000 for a third session.",
-    "A Failed Breakdown gives an actionable trade, not a sustained low. For a bottom, the lost shelves must recover in order: 7,079, then 7,135 (the Sunday/Monday shelf whose failure started the slide), then 7,195-7,200 (where rallies kept stalling), then 7,272/7,274-79 (lost last Thursday, started the leg lower). None has recovered yet, so bounces stay sellable until 7,135 is back \u2014 Thursday's question is whether this bounce gets sold or keeps climbing the ladder.",
-    "Actionable entries: 7,010 is first support of interest \u2014 a major resistance shelf Tuesday night into Wednesday that broke out Wednesday morning, so a backtest long works there, but if price is knifing down, wait for it to flush and recover. 6,987 is next; do not buy it direct \u2014 wait for a flush to 6,980 or 6,975 and a recovery. Below there is empty space until 6,958.",
-    "6,958-60 is critical: it is where the November 20 low Failed Breakdown fired Tuesday evening, and Wednesday morning's retest defended. Trade it via the Failed Breakdown of Wednesday's 11:10 AM ET 6,948 low \u2014 wait for both 6,948 and 6,958 to recover before longing. Below, 6,923 (Tuesday's low of day) is a highly actionable Failed Breakdown, bonus if 6,911 or 6,897 tags first; 6,897 is strong support, but supports mostly fail while bears control every shelf above.",
-    "Under 6,897 there is a dead zone with no supports until 6,849-54, a very high quality zone even by bearish standards \u2014 if knifing into it at full speed, wait for a flush and recovery or a defended bounce, never a blind catch; 6,832 below gets the same drill. Bear case begins below 6,958; breakdown shorts trap about 80% of the time and stay an advanced, low-win-rate play (backtest shorts only at 7,135, 7,195-7,200, 7,274-79, or 7,380 on a full rip).",
+    "Morning update Thu Dec 17, ~6:09 AM PT: the bounce is climbing the ladder — S&P 500 futures were up about +1.2% near 7,117-7,123 and Nasdaq-100 futures about +1.8-1.9% in premarket indications (delayed, not real-time ES), reclaiming 7,079 overnight and pressing toward the 7,135 bull/bear line, but 7,135 has not recovered in cash hours, so bears still own control and levels are unchanged. The Bank of England surprised with a 5-4 hold at 4.00% (about 80-84% had priced a hike; February hike left possible), while the ECB hiked 25bp to 2.75% as expected. U.S. data at 5:30 AM PT split: jobless claims fell to 181K vs 195K expected (tight labor, keeps January Fed hike live, ~85.8% priced), but housing starts/permits both fell to 1.191M and Philly Fed eased to 2.3 vs 12.3 expected. Defend 7,010 on any backtest, 6,958-60 stays the Failed Breakdown defense; reclaim and hold 7,135 to flip toward 7,195-7,200.",
+    "Tuesday evening delivered the textbook sequence: elevator down through the November 20 major low at 6,960 into the 6,920s, then a Failed Breakdown recovery that ripped. Wednesday followed through — cash S&P 500 +1.17% at 6,974.08, Nasdaq Composite +1.48%, Dow +0.43% snapping a five-session slide, VIX down to 23.77 — with semiconductors leading (+5.99% index, Micron about +7.8%, AMD about +9.3%) on the chip-export headline. Cash still closed under 7,000 for a third session.",
+    "A Failed Breakdown gives an actionable trade, not a sustained low. For a bottom, the lost shelves must recover in order: 7,079, then 7,135 (the Sunday/Monday shelf whose failure started the slide), then 7,195-7,200 (where rallies kept stalling), then 7,272/7,274-79 (lost last Thursday, started the leg lower). None has recovered yet, so bounces stay sellable until 7,135 is back — Thursday's question is whether this bounce gets sold or keeps climbing the ladder.",
+    "Actionable entries: 7,010 is first support of interest — a major resistance shelf Tuesday night into Wednesday that broke out Wednesday morning, so a backtest long works there, but if price is knifing down, wait for it to flush and recover. 6,987 is next; do not buy it direct — wait for a flush to 6,980 or 6,975 and a recovery. Below there is empty space until 6,958.",
+    "6,958-60 is critical: it is where the November 20 low Failed Breakdown fired Tuesday evening, and Wednesday morning's retest defended. Trade it via the Failed Breakdown of Wednesday's 11:10 AM ET 6,948 low — wait for both 6,948 and 6,958 to recover before longing. Below, 6,923 (Tuesday's low of day) is a highly actionable Failed Breakdown, bonus if 6,911 or 6,897 tags first; 6,897 is strong support, but supports mostly fail while bears control every shelf above.",
+    "Under 6,897 there is a dead zone with no supports until 6,849-54, a very high quality zone even by bearish standards — if knifing into it at full speed, wait for a flush and recovery or a defended bounce, never a blind catch; 6,832 below gets the same drill. Bear case begins below 6,958; breakdown shorts trap about 80% of the time and stay an advanced, low-win-rate play (backtest shorts only at 7,135, 7,195-7,200, 7,274-79, or 7,380 on a full rip).",
     "Levels are March 2027 contract (roll Mon Dec 14). Check your platform basis/back-adjust before comparing to December-contract charts."
    ],
    "zones": [
@@ -807,129 +809,129 @@
     {
      "from": 7135,
      "to": 7380,
-     "label": "CONTESTED \u2014 shelf recovery zone",
+     "label": "CONTESTED — shelf recovery zone",
      "tone": "warn"
     },
     {
      "from": 6958,
      "to": 7135,
-     "label": "BEAR CONTROL \u2014 bounce / reclaim zone",
+     "label": "BEAR CONTROL — bounce / reclaim zone",
      "tone": "bear"
     },
     {
      "from": 6757,
      "to": 6958,
-     "label": "DEEP \u2014 thin support, violent risk",
+     "label": "DEEP — thin support, violent risk",
      "tone": "bear"
     }
    ],
    "markers": [
     {
      "price": 7380,
-     "label": "7380 \u00b7 major gateway higher",
+     "label": "7380 · major gateway higher",
      "tone": "green"
     },
     {
      "price": 7276.5,
-     "label": "7274\u201379 \u00b7 lost shelf",
+     "label": "7274–79 · lost shelf",
      "tone": "red"
     },
     {
      "price": 7197.5,
-     "label": "7195\u20137200 \u00b7 stall shelf",
+     "label": "7195–7200 · stall shelf",
      "tone": "amber"
     },
     {
      "price": 7135,
-     "label": "7135 \u00b7 BULLS NEED THIS BACK",
+     "label": "7135 · BULLS NEED THIS BACK",
      "tone": "red"
     },
     {
      "price": 7079,
-     "label": "7079 \u00b7 reclaim gate",
+     "label": "7079 · reclaim gate",
      "tone": "amber"
     },
     {
      "price": 7010,
-     "label": "7010 \u00b7 first support / backtest",
+     "label": "7010 · first support / backtest",
      "tone": "green"
     },
     {
      "price": 6987,
-     "label": "6987 \u00b7 flush to 6980/6975, recover",
+     "label": "6987 · flush to 6980/6975, recover",
      "tone": "amber"
     },
     {
      "price": 6958,
-     "label": "6958\u201360 \u00b7 FB defense, bear case below",
+     "label": "6958–60 · FB defense, bear case below",
      "tone": "red"
     },
     {
      "price": 6923,
-     "label": "6923 \u00b7 Tue low, FB highly actionable",
+     "label": "6923 · Tue low, FB highly actionable",
      "tone": "green"
     },
     {
      "price": 6851.5,
-     "label": "6849\u201354 \u00b7 deep quality",
+     "label": "6849–54 · deep quality",
      "tone": "amber"
     }
    ],
    "setups": [
     {
-     "trigger": "7010 backtest (flush \u2192 recover if knifing)",
-     "type": "Backtest / Failed Breakdown \u00b7 Long",
+     "trigger": "7010 backtest (flush → recover if knifing)",
+     "type": "Backtest / Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Broken resistance shelf; never catch a knife direct",
-     "targets": "7022 \u2192 7040 \u2192 7057",
+     "targets": "7022 → 7040 → 7057",
      "notes": "First actionable"
     },
     {
-     "trigger": "6987 flush to 6980/6975 \u2192 recover",
-     "type": "Failed Breakdown \u00b7 Long",
+     "trigger": "6987 flush to 6980/6975 → recover",
+     "type": "Failed Breakdown · Long",
      "quality": "B",
      "protocol": "Do not buy 6987 direct; flush first, then recover",
-     "targets": "7010 \u2192 7022 \u2192 7040",
+     "targets": "7010 → 7022 → 7040",
      "notes": "Shelf below"
     },
     {
      "trigger": "6948 Failed Breakdown + 6958 recover",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Wait for BOTH 6948 and 6958 to recover",
-     "targets": "6987 \u2192 7010 \u2192 7022",
+     "targets": "6987 → 7010 → 7022",
      "notes": "Critical defense"
     },
     {
      "trigger": "7079 reclaim",
-     "type": "Level Reclaim \u00b7 Long",
+     "type": "Level Reclaim · Long",
      "quality": "B",
      "protocol": "Add on strength only; opens 7135 test",
-     "targets": "7096 \u2192 7116 \u2192 7135",
+     "targets": "7096 → 7116 → 7135",
      "notes": "Strength add"
     },
     {
      "trigger": "7135 reclaim",
-     "type": "Level Reclaim \u00b7 Long",
+     "type": "Level Reclaim · Long",
      "quality": "B",
      "protocol": "Control flips only above here; expect a fight",
-     "targets": "7147 \u2192 7165 \u2192 7195-7200",
+     "targets": "7147 → 7165 → 7195-7200",
      "notes": "Bull control gate"
     },
     {
      "trigger": "6923 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Tue low of day; bonus tag 6911/6897 first",
-     "targets": "6943 \u2192 6958 \u2192 6987",
+     "targets": "6943 → 6958 → 6987",
      "notes": "Deep trigger"
     },
     {
-     "trigger": "6849\u201354 flush \u2192 recover",
-     "type": "Failed Breakdown \u00b7 Long",
+     "trigger": "6849–54 flush → recover",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Very high quality; never knife-catch at full speed",
-     "targets": "6897 \u2192 6911 \u2192 6958",
+     "targets": "6897 → 6911 → 6958",
      "notes": "Deep quality"
     }
    ],
@@ -941,10 +943,10 @@
     "7079",
     "7135",
     "7165",
-    "7195\u20137200",
+    "7195–7200",
     "7232",
     "7244",
-    "7274\u201379",
+    "7274–79",
     "7380"
    ],
    "bearPath": [
@@ -955,8 +957,8 @@
     "6911",
     "6897",
     "6874",
-    "6849\u201354",
-    "6835\u201330"
+    "6849–54",
+    "6835–30"
    ],
    "timeline": [
     {
@@ -1093,7 +1095,7 @@
     },
     {
      "price": 6851.5,
-     "label": "6849\u20136854",
+     "label": "6849–6854",
      "major": true
     },
     {
@@ -1103,7 +1105,7 @@
     },
     {
      "price": 6832.5,
-     "label": "6835\u20136830",
+     "label": "6835–6830",
      "major": true
     },
     {
@@ -1235,7 +1237,7 @@
     },
     {
      "price": 7197.5,
-     "label": "7195\u20137200",
+     "label": "7195–7200",
      "major": true
     },
     {
@@ -1275,7 +1277,7 @@
     },
     {
      "price": 7276.5,
-     "label": "7274\u20137279",
+     "label": "7274–7279",
      "major": true
     },
     {
@@ -1423,12 +1425,12 @@
     "March 2027 contract levels; December contract ceases Friday 5 PM PT, most volume rolled by Tuesday.",
     "Profit-protection: lock ~75% at first level up, more at second, leave ~10% runner; never let green go red.",
     "No prediction: plan zones, wait for Failed Breakdown/reclaim triggers, manage level to level.",
-    "Updated evening with fresh structure levels \u00b7 Wed Dec 16, 2026 ~5:35 PM PT.",
+    "Updated evening with fresh structure levels · Wed Dec 16, 2026 ~5:35 PM PT.",
     "Gamma (delayed Nasdaq chains, Wed Dec 16 ~3:17 PM PT): SPY spot 696.09, net GEX about -$7.6bn per 1% (short gamma), flip 714.15 (7,142 SPX-proxy, SPYx10), call wall 697 (6,970 proxy), put wall 695 (6,950 proxy), max pain 716; QQQ net GEX about -$1.4bn per 1%, flip 649.99, call/put walls both 640, max pain 650. Delayed/proxy, basis excluded, not real-time ES. Education only, not financial advice.",
     "kgngoldie intelligence morning update Thu Dec 17, 2026 ~6:09 AM PT: overnight futures reclaim of 7,079 toward 7,135, BoE surprise hold / ECB hike, and split U.S. data (claims 181K, housing/Philly misses) reviewed; levels unchanged because 7,135 has not recovered in cash hours and 7,010/6,958 defenses remain the structure below."
    ],
    "macro": {
-    "asOf": "Thu Dec 17, 2026 \u00b7 ~6:09 AM PT (premarket indications + Wed closes, delayed, not real-time ES)",
+    "asOf": "Thu Dec 17, 2026 · ~6:09 AM PT (premarket indications + Wed closes, delayed, not real-time ES)",
     "items": [
      {
       "tag": "TAPE",
@@ -1447,28 +1449,28 @@
      {
       "tag": "US DATA",
       "title": "Claims 181K beat; housing starts/permits 1.191M, Philly Fed 2.3 miss",
-      "detail": "Initial claims fell to 181K vs 195K expected, four-week average 187K \u2014 tight labor keeps a January Fed hike live. But November starts fell to 1.191M, permits dropped 8.2% to 1.191M (lowest since April 2020), and Philly Fed eased to 2.3 vs 12.3 expected: cooling activity, no labor crack.",
+      "detail": "Initial claims fell to 181K vs 195K expected, four-week average 187K — tight labor keeps a January Fed hike live. But November starts fell to 1.191M, permits dropped 8.2% to 1.191M (lowest since April 2020), and Philly Fed eased to 2.3 vs 12.3 expected: cooling activity, no labor crack.",
       "source": "InvestingLive",
       "url": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/"
      },
      {
       "tag": "FED / RATES",
       "title": "10Y about 4.93%, Jan hike about 85.8% priced; DXY easing to about 106.15-106.26",
-      "detail": "Yields rose into the bounce again \u2014 10Y about 4.933% premarket vs 4.895% Wednesday \u2014 so rates are not confirming a bottom. The dollar eased about -0.33 to -0.42% off its 21-month high after the BoE hold, a small tailwind if it holds.",
+      "detail": "Yields rose into the bounce again — 10Y about 4.933% premarket vs 4.895% Wednesday — so rates are not confirming a bottom. The dollar eased about -0.33 to -0.42% off its 21-month high after the BoE hold, a small tailwind if it holds.",
       "source": "Barchart",
       "url": "https://www.barchart.com/story/news/9325831/u-s-futures-rally-as-ai-rebound-rolls-on-micron-earnings-on-tap"
      },
      {
       "tag": "CHIPS / EARNINGS",
       "title": "Micron + Nike after close; export-control hearing Thu 6:00 AM PT",
-      "detail": "Micron consensus is about $38.3 EPS on about $62B revenue vs guidance $61.5B +/- $1.5B, options implying roughly an 8-11% move \u2014 tonight decides whether chip leadership survives. The Senate Banking export-control hearing this morning is headline risk on the same group.",
+      "detail": "Micron consensus is about $38.3 EPS on about $62B revenue vs guidance $61.5B +/- $1.5B, options implying roughly an 8-11% move — tonight decides whether chip leadership survives. The Senate Banking export-control hearing this morning is headline risk on the same group.",
       "source": "Orderflow futures session",
       "url": "https://orderflowfutures.com/en/sessions/es/2026-12-17"
      },
      {
       "tag": "GAMMA / CROSS-ASSET",
       "title": "SPY short gamma -$7.6bn/1%, flip 7,142 proxy; VIX about 22.12, BTC about $45.7K",
-      "detail": "Delayed Nasdaq chains Wed Dec 16 3:17 PM PT: SPY spot 696.09, flip 714.15, call wall 697, put wall 695, max pain 716; QQQ -$1.4bn/1%, flip 649.99, walls 640. Premarket VIX about 22.12 (-6.9%), BTC about $45,691 (+3.9% 24h), gold about $3,700 (+1.7%), Brent about $87.83 (+1.9%) \u2014 cross-asset finally confirming, oil still a tax. SPX-proxy = SPYx10.",
+      "detail": "Delayed Nasdaq chains Wed Dec 16 3:17 PM PT: SPY spot 696.09, flip 714.15, call wall 697, put wall 695, max pain 716; QQQ -$1.4bn/1%, flip 649.99, walls 640. Premarket VIX about 22.12 (-6.9%), BTC about $45,691 (+3.9% 24h), gold about $3,700 (+1.7%), Brent about $87.83 (+1.9%) — cross-asset finally confirming, oil still a tax. SPX-proxy = SPYx10.",
       "source": "kgngoldie GEX desk (delayed Nasdaq chains)",
       "url": "https://nagken.github.io/tview/letters/gex.html"
      }
@@ -1479,13 +1481,13 @@
   {
    "id": "2026-12-16",
    "planDate": "2026-12-16",
-   "planLabel": "Wed \u00b7 Dec 16, 2026 Plan",
-   "letterDate": "Dec 15, 2026 \u00b7 11:53 AM PT",
+   "planLabel": "Wed · Dec 16, 2026 Plan",
+   "letterDate": "Dec 15, 2026 · 11:53 AM PT",
    "title": "What Will Trigger A Rally In SPX? Dec 16 Plan",
    "source": "S&P 500 (SPX/ES) Daily Battle Plan + kgngoldie intelligence",
    "bias": "BEARS IN CONTROL",
    "biasTone": "bear",
-   "lean": "Lean: ES can reclaim and defend 7,010, then see 7,079; above that 7,135, then 7,195-7,200. 7,135 must recover for bulls to take control \u2014 until then bounces are actionable trades, not a sustained low. Lose 6,988/6,986 and the map thins into a dead zone toward the Nov 20 low near 6,960, then 6,897 and deep quality 6,849-54.",
+   "lean": "Lean: ES can reclaim and defend 7,010, then see 7,079; above that 7,135, then 7,195-7,200. 7,135 must recover for bulls to take control — until then bounces are actionable trades, not a sustained low. Lose 6,988/6,986 and the map thins into a dead zone toward the Nov 20 low near 6,960, then 6,897 and deep quality 6,849-54.",
    "reference": 7010,
    "referenceLabel": "Key support (sweep toward 6996, then recover 7010)",
    "kpis": [
@@ -1497,41 +1499,41 @@
     },
     {
      "k": "First actionable",
-     "v": "6996 \u2192 7010",
-     "s": "Sweep 7010, recover it \u2014 no direct re-buy",
+     "v": "6996 → 7010",
+     "s": "Sweep 7010, recover it — no direct re-buy",
      "tone": "green"
     },
     {
      "k": "Reclaim triggers",
-     "v": "7079 \u00b7 7135",
+     "v": "7079 · 7135",
      "s": "7079 opens 7135; 7135 opens 7195-7200",
      "tone": "green"
     },
     {
      "k": "Bull defense",
-     "v": "7010 \u00b7 6986",
+     "v": "7010 · 6986",
      "s": "7010 shelf; 6986 was Tue low of day",
      "tone": "amber"
     },
     {
      "k": "Deep quality",
-     "v": "6849\u201354",
+     "v": "6849–54",
      "s": "Very high quality zone far below",
      "tone": "amber"
     },
     {
      "k": "Event / roll",
-     "v": "Retail flat \u00b7 core +0.7%",
-     "s": "Flash PMIs 6:45 AM PT \u00b7 March contract",
+     "v": "Retail flat · core +0.7%",
+     "s": "Flash PMIs 6:45 AM PT · March contract",
      "tone": "blue"
     }
    ],
    "summary": [
-    "Morning update Wed Dec 16, ~6:09 AM PT: futures are trying the reclaim \u2014 S&P 500 futures about +0.5% near 6,994-6,999 and Nasdaq-100 futures about +1.0% in premarket indications (delayed, not real-time ES), led by chips after Beijing said the U.S. offered more chip exports, with no licence or chip list confirmed. November retail sales printed flat 0.0% m/m at 5:30 AM PT, in line, but core/control sales rose +0.7% vs +0.4% expected as gasoline receipts fell \u2014 consumer resilience that keeps a January Fed hike live (~80-82% priced). Overnight indications straddle the 7,010 shelf but have not reclaimed 7,079 or the 7,135 bull/bear line, so levels are unchanged this morning: defend/recover 7,010, then 7,079, then 7,135 flips control; lose 6,988/6,986 and the dead zone below still opens.",
-    "Tuesday repeated the cycle: elevator down to 6,986, Failed Breakdowns at 7,024 and then the 7,010 shelf, and a late 7,010 reclaim \u2014 but none of the lost shelves above recovered. Cash closed weaker anyway: S&P 500 -1.30% at 6,893.46, Dow -1.62%, Nasdaq Composite -0.87%, VIX 25.40, even with Oracle +9.9%. That is a second straight close under 7,000, so Wednesday is a reclaim test, not a bottom call.",
+    "Morning update Wed Dec 16, ~6:09 AM PT: futures are trying the reclaim — S&P 500 futures about +0.5% near 6,994-6,999 and Nasdaq-100 futures about +1.0% in premarket indications (delayed, not real-time ES), led by chips after Beijing said the U.S. offered more chip exports, with no licence or chip list confirmed. November retail sales printed flat 0.0% m/m at 5:30 AM PT, in line, but core/control sales rose +0.7% vs +0.4% expected as gasoline receipts fell — consumer resilience that keeps a January Fed hike live (~80-82% priced). Overnight indications straddle the 7,010 shelf but have not reclaimed 7,079 or the 7,135 bull/bear line, so levels are unchanged this morning: defend/recover 7,010, then 7,079, then 7,135 flips control; lose 6,988/6,986 and the dead zone below still opens.",
+    "Tuesday repeated the cycle: elevator down to 6,986, Failed Breakdowns at 7,024 and then the 7,010 shelf, and a late 7,010 reclaim — but none of the lost shelves above recovered. Cash closed weaker anyway: S&P 500 -1.30% at 6,893.46, Dow -1.62%, Nasdaq Composite -0.87%, VIX 25.40, even with Oracle +9.9%. That is a second straight close under 7,000, so Wednesday is a reclaim test, not a bottom call.",
     "The rally trigger is shelf recovery, in order: defend/reclaim 7,010, then 7,079 (Tuesday morning's lost major low), then 7,135 (the Sunday/Monday shelf whose failure started the slide), then 7,195-7,200 (last Wednesday's low, where rallies kept stalling), then 7,272/7,274-79. Each recovery shifts control from bears toward bulls; 7,135 is the line that matters most.",
     "Actionable longs are Failed Breakdowns, not knife catches: sweep 7,010 (ideally toward 6,996) and recover it; a Failed Breakdown of Tuesday's 6,986 low; and, deeper, the November 20 low near 6,960, which is highly actionable on recovery. Add-on-strength reclaims: 7,010, 7,022, 7,044 and 7,079.",
-    "Below 6,986 the map thins fast \u2014 a dead zone with little support for a long way. 6,897 is only a flush-and-recover or hard-bounce spot, not a rush-in bid. The next very high quality zone is 6,849-54; if price is knifing into it, wait for a flush and recovery or a defended bounce first.",
+    "Below 6,986 the map thins fast — a dead zone with little support for a long way. 6,897 is only a flush-and-recover or hard-bounce spot, not a rush-in bid. The next very high quality zone is 6,849-54; if price is knifing into it, wait for a flush and recovery or a defended bounce first.",
     "Bear case begins under 6,988. Breakdown shorts trap most of the time in this tape, so they stay an advanced, low-win-rate play; the plan's edge remains long Failed Breakdowns managed level to level.",
     "Levels are March 2027 contract (roll Mon Dec 14). Check your platform basis/back-adjust before comparing to December-contract charts."
    ],
@@ -1545,116 +1547,116 @@
     {
      "from": 7135,
      "to": 7380,
-     "label": "CONTESTED \u2014 shelf recovery zone",
+     "label": "CONTESTED — shelf recovery zone",
      "tone": "warn"
     },
     {
      "from": 6960,
      "to": 7135,
-     "label": "BEAR CONTROL \u2014 bounce / reclaim zone",
+     "label": "BEAR CONTROL — bounce / reclaim zone",
      "tone": "bear"
     },
     {
      "from": 6835,
      "to": 6960,
-     "label": "DEEP \u2014 thin support, violent risk",
+     "label": "DEEP — thin support, violent risk",
      "tone": "bear"
     }
    ],
    "markers": [
     {
      "price": 7380,
-     "label": "7380 \u00b7 major gateway higher",
+     "label": "7380 · major gateway higher",
      "tone": "green"
     },
     {
      "price": 7276.5,
-     "label": "7274\u201379 \u00b7 lost shelf",
+     "label": "7274–79 · lost shelf",
      "tone": "red"
     },
     {
      "price": 7197.5,
-     "label": "7195\u20137200 \u00b7 stall shelf",
+     "label": "7195–7200 · stall shelf",
      "tone": "amber"
     },
     {
      "price": 7135,
-     "label": "7135 \u00b7 BULLS NEED THIS BACK",
+     "label": "7135 · BULLS NEED THIS BACK",
      "tone": "red"
     },
     {
      "price": 7079,
-     "label": "7079 \u00b7 reclaim gate",
+     "label": "7079 · reclaim gate",
      "tone": "amber"
     },
     {
      "price": 7010,
-     "label": "7010 \u00b7 key support",
+     "label": "7010 · key support",
      "tone": "green"
     },
     {
      "price": 6986,
-     "label": "6986 \u00b7 Tue low, FB spot",
+     "label": "6986 · Tue low, FB spot",
      "tone": "amber"
     },
     {
      "price": 6960,
-     "label": "6960 \u00b7 Nov 20 low FB",
+     "label": "6960 · Nov 20 low FB",
      "tone": "green"
     },
     {
      "price": 6851.5,
-     "label": "6849\u201354 \u00b7 deep quality",
+     "label": "6849–54 · deep quality",
      "tone": "amber"
     }
    ],
    "setups": [
     {
-     "trigger": "7010 sweep (\u21926996) \u2192 recover 7010",
-     "type": "Failed Breakdown \u00b7 Long",
+     "trigger": "7010 sweep (→6996) → recover 7010",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Do not re-buy 7010 direct; sweep it, then recover",
-     "targets": "7022 \u2192 7040 \u2192 7046",
+     "targets": "7022 → 7040 → 7046",
      "notes": "First actionable"
     },
     {
      "trigger": "6986 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Flush Tue low of day, recover it; dead zone below",
-     "targets": "7010 \u2192 7022 \u2192 7040",
+     "targets": "7010 → 7022 → 7040",
      "notes": "Defense setup"
     },
     {
      "trigger": "7022 / 7044 / 7079 reclaims",
-     "type": "Level Reclaim \u00b7 Long",
+     "type": "Level Reclaim · Long",
      "quality": "B",
      "protocol": "Add on strength only with momentum confirmation",
-     "targets": "7079 \u2192 7096 \u2192 7135",
+     "targets": "7079 → 7096 → 7135",
      "notes": "Strength adds"
     },
     {
      "trigger": "7135 reclaim",
-     "type": "Level Reclaim \u00b7 Long",
+     "type": "Level Reclaim · Long",
      "quality": "B",
      "protocol": "Control flips only above here; expect a fight",
-     "targets": "7147 \u2192 7165 \u2192 7195-7200",
+     "targets": "7147 → 7165 → 7195-7200",
      "notes": "Bull control gate"
     },
     {
      "trigger": "6960 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Nov 20 major low; highly actionable on recovery",
-     "targets": "6988 \u2192 7010 \u2192 7022",
+     "targets": "6988 → 7010 → 7022",
      "notes": "Deep trigger"
     },
     {
-     "trigger": "6849\u201354 flush \u2192 recover",
-     "type": "Failed Breakdown \u00b7 Long",
+     "trigger": "6849–54 flush → recover",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Very high quality; never knife-catch at full speed",
-     "targets": "6897 \u2192 6911 \u2192 6960",
+     "targets": "6897 → 6911 → 6960",
      "notes": "Deep quality"
     }
    ],
@@ -1665,10 +1667,10 @@
     "7079",
     "7135",
     "7165",
-    "7195\u20137200",
+    "7195–7200",
     "7232",
     "7244",
-    "7274\u201379",
+    "7274–79",
     "7380"
    ],
    "bearPath": [
@@ -1679,7 +1681,7 @@
     "6911",
     "6897",
     "6874",
-    "6849\u201354",
+    "6849–54",
     "6835"
    ],
    "timeline": [
@@ -1689,7 +1691,7 @@
      "detail": "Lost 7200, flushed the Nov 25 low zone to 7058, recovered and ripped."
     },
     {
-     "t": "Sun\u2013Mon PT",
+     "t": "Sun–Mon PT",
      "label": "7200 backtest fails",
      "detail": "Rallied to 7200, dipped hard; bears kept control, sold to 7039 Mon."
     },
@@ -1709,7 +1711,7 @@
      "detail": "Nov retail 0.0% m/m in line; core/control +0.7% beat +0.4% exp. Flash PMIs 6:45 AM PT."
     },
     {
-     "t": "Thu\u2013Fri PT",
+     "t": "Thu–Fri PT",
      "label": "Banks + Micron + witching",
      "detail": "BoE/ECB Thu, Micron/Nike Thu close, BoJ + quad witching Fri."
     }
@@ -1807,7 +1809,7 @@
     },
     {
      "price": 6851.5,
-     "label": "6849\u20136854",
+     "label": "6849–6854",
      "major": true
     },
     {
@@ -1914,7 +1916,7 @@
     },
     {
      "price": 7197.5,
-     "label": "7195\u20137200",
+     "label": "7195–7200",
      "major": true
     },
     {
@@ -1954,7 +1956,7 @@
     },
     {
      "price": 7276.5,
-     "label": "7274\u20137279",
+     "label": "7274–7279",
      "major": true
     },
     {
@@ -2102,17 +2104,17 @@
     "March 2027 contract levels; December contract ceases Friday 5 PM PT, most volume rolled by Tuesday.",
     "Profit-protection: lock ~75% at first level up, more at second, leave ~10% runner; never let green go red.",
     "No prediction: plan zones, wait for Failed Breakdown/reclaim triggers, manage level to level.",
-    "Updated afternoon with fresh structure levels \u00b7 Tue Dec 15, 2026 ~2:45 PM PT.",
+    "Updated afternoon with fresh structure levels · Tue Dec 15, 2026 ~2:45 PM PT.",
     "kgngoldie intelligence morning update Wed Dec 16, 2026 ~6:09 AM PT: overnight futures bounce (+0.5% S&P, +1.0% Nasdaq-100 indications, delayed) and flat retail/core +0.7% reviewed; levels unchanged because 7,079/7,135 have not reclaimed and 7,010 defense is unproven in cash hours.",
     "Gamma (delayed Nasdaq chains, Tue Dec 15, 2026 3:17 PM PT): SPY spot 688.54, net GEX about -$11.2bn per 1% (short gamma), flip 718.37 (7,184 SPX-proxy, SPYx10), call wall and put wall both 700 (7,000 proxy), max pain 720; QQQ spot 626.34, net GEX about -$5.8bn per 1%, flip 650.61, call wall 650, put wall 625, max pain 655. Nearest expiry Dec 16 max pain SPY 707 / QQQ 643. Delayed/proxy, basis excluded, not real-time ES. Education only, not financial advice."
    ],
    "macro": {
-    "asOf": "Wed Dec 16, 2026 \u00b7 ~6:09 AM PT (premarket indications + Tue closes, delayed, not real-time ES)",
+    "asOf": "Wed Dec 16, 2026 · ~6:09 AM PT (premarket indications + Tue closes, delayed, not real-time ES)",
     "items": [
      {
       "tag": "TAPE",
       "title": "Futures bounce: S&P +0.5% near 6,994-6,999, Nasdaq-100 +1.0%",
-      "detail": "Chip-led rebound after Tuesday SPX -1.30% at 6,893.46, Dow -1.62%, Nasdaq -0.87%, VIX 25.40. Dow futures only about +0.1-0.3%, Europe softer \u2014 narrow, not breadth. Indications straddle 7,010; 7,079/7,135 still unreclaimed, so bears keep control.",
+      "detail": "Chip-led rebound after Tuesday SPX -1.30% at 6,893.46, Dow -1.62%, Nasdaq -0.87%, VIX 25.40. Dow futures only about +0.1-0.3%, Europe softer — narrow, not breadth. Indications straddle 7,010; 7,079/7,135 still unreclaimed, so bears keep control.",
       "source": "Capitalist Labs morning movers",
       "url": "https://capitalistlabs.com/2026/12/16/market-movers-december-16-2026/"
      },
@@ -2126,7 +2128,7 @@
      {
       "tag": "FED / RATES",
       "title": "January 25bp hike ~80-82% priced; 10Y ~4.84%, 2Y ~4.68%",
-      "detail": "After core PPI +0.4% Tuesday and Williams signalling more tightening in 2027, retail core strength does not argue for a pause. Yields little changed premarket \u2014 no rates tailwind for a sustained reclaim yet.",
+      "detail": "After core PPI +0.4% Tuesday and Williams signalling more tightening in 2027, retail core strength does not argue for a pause. Yields little changed premarket — no rates tailwind for a sustained reclaim yet.",
       "source": "Morningstar / Dow Jones",
       "url": "https://www.morningstar.com/news/dow-jones/202612161928/us-futures-rebound-as-investor-sentiment-remains-mixed"
      },
@@ -2146,7 +2148,7 @@
      },
      {
       "tag": "WEEK AHEAD",
-      "title": "PMIs Wed \u00b7 BoE/ECB Thu \u00b7 Micron/Nike Thu \u00b7 BoJ + quad witching Fri",
+      "title": "PMIs Wed · BoE/ECB Thu · Micron/Nike Thu · BoJ + quad witching Fri",
       "detail": "BoE Thu 4:00 AM PT and ECB Thu 5:15 AM PT expected to hike 25bp, U.S. claims/housing/Philly Fed Thu 5:30 AM PT, Micron/Nike Thu after close, BoJ Fri (exp. to 1.5%) plus quad witching and index rebalance. Event stack argues level-to-level.",
       "source": "Week-ahead calendar",
       "url": "https://cranesfinancialnews.com/2026/12/stock-market-week-ahead-december-14-18-2026/"
@@ -2158,8 +2160,8 @@
   {
    "id": "2026-12-15",
    "planDate": "2026-12-15",
-   "planLabel": "Tue \u00b7 Dec 15, 2026 Plan",
-   "letterDate": "Dec 14, 2026 \u00b7 12:37 PM PT",
+   "planLabel": "Tue · Dec 15, 2026 Plan",
+   "letterDate": "Dec 14, 2026 · 12:37 PM PT",
    "title": "Santa Rally Or Another Dead Cat? Dec 15 Plan",
    "source": "S&P 500 (SPX/ES) Daily Battle Plan + kgngoldie intelligence",
    "bias": "BEARS IN CONTROL",
@@ -2170,48 +2172,48 @@
    "kpis": [
     {
      "k": "Bull / Bear line",
-     "v": "7274\u201379",
+     "v": "7274–79",
      "s": "Bears firmly control below; 7200 first reclaim",
      "tone": "red"
     },
     {
      "k": "First actionable",
-     "v": "7095 \u2192 7106",
-     "s": "Futures back here Tue \u2014 hold/recover, no chase",
+     "v": "7095 → 7106",
+     "s": "Futures back here Tue — hold/recover, no chase",
      "tone": "green"
     },
     {
      "k": "Reclaim triggers",
-     "v": "7135 \u00b7 7200",
+     "v": "7135 · 7200",
      "s": "7135 FB shelf; 7200 opens 7232/7244",
      "tone": "green"
     },
     {
      "k": "Bull defense",
-     "v": "7079 \u00b7 7068",
-     "s": "Lost Mon close \u2014 reclaim gates Tue",
+     "v": "7079 · 7068",
+     "s": "Lost Mon close — reclaim gates Tue",
      "tone": "amber"
     },
     {
      "k": "Deep quality",
-     "v": "6849\u201354",
+     "v": "6849–54",
      "s": "Next top-tier support, 100+ pts down",
      "tone": "amber"
     },
     {
      "k": "Event / roll",
      "v": "PPI printed 5:30 AM PT",
-     "s": "Headline -0.1%, core +0.4% \u00b7 retail Wed",
+     "s": "Headline -0.1%, core +0.4% · retail Wed",
      "tone": "blue"
     }
    ],
    "summary": [
-    "Morning update (Tue Dec 15, ~6:15 AM PT, delayed indications, not real-time ES): Monday's repair failed \u2014 the S&P 500 closed down 1.15% at 6,984.58, below 7,000, with VIX 24.61. Overnight Oracle beat ($22.09B revenue, $2.04 EPS, cloud infrastructure +146%) and November PPI printed split: headline -0.1% m/m (+5.7% y/y) but core +0.4% m/m, twice the +0.2% expected. Futures rebounded about +0.5% to +0.8% in delayed snapshots after PPI, back toward the 7,095-7,106 actionable zone, while Asia sold chips (Kospi about -2.4% to -3.5%, Nikkei about -0.8%) and Europe opened lower. Bears still control below 7,274-79; 7,079/7,068 are reclaim gates now, not holds, then 7,135 and the 7,200 + gamma-flip ~7,233 gate. Lose 7,046 and the map thins to 7,024, 6,964, deep 6,849-54.",
+    "Morning update (Tue Dec 15, ~6:15 AM PT, delayed indications, not real-time ES): Monday's repair failed — the S&P 500 closed down 1.15% at 6,984.58, below 7,000, with VIX 24.61. Overnight Oracle beat ($22.09B revenue, $2.04 EPS, cloud infrastructure +146%) and November PPI printed split: headline -0.1% m/m (+5.7% y/y) but core +0.4% m/m, twice the +0.2% expected. Futures rebounded about +0.5% to +0.8% in delayed snapshots after PPI, back toward the 7,095-7,106 actionable zone, while Asia sold chips (Kospi about -2.4% to -3.5%, Nikkei about -0.8%) and Europe opened lower. Bears still control below 7,274-79; 7,079/7,068 are reclaim gates now, not holds, then 7,135 and the 7,200 + gamma-flip ~7,233 gate. Lose 7,046 and the map thins to 7,024, 6,964, deep 6,849-54.",
     "Monday close correction: the intraday tech repair faded into a -1.15% close below 7,000 (Nasdaq Composite -1.18%, SOX about -3.1%, Nvidia -3.1% on China chip-shipment headlines). That makes Tuesday's Oracle/PPI bounce a reclaim test, not a fresh uptrend, until 7,135 and 7,200 recover.",
     "Context unchanged: two major shelves were lost last week, 7380 and 7274-79, after a range that trapped both sides. Bears stay in control until those shelves recover; Failed Breakdowns are what trigger rips back toward them.",
     "Friday's flush swept the November 25 low zone, recovered, and ripped; Sunday/Monday backtested 7200 and dipped. 7200 recovery is the first gate, then 7232, 7244, and the 7274-79 shelf.",
     "Defense: bulls want 7079 to hold, or only a quick trap below today's 7068 low that recovers both 7068 and 7079. Deeper Failed Breakdowns: 7058, then 7046, then a possible bid zone at 7024 (bonus tag 7010), 6989-84, and November lows near 6964.",
-    "Below that the map thins fast: no other top-tier support until 6849-54, over 100 points lower. If knifing, do not rush in \u2014 let price react, flush, and recover.",
+    "Below that the map thins fast: no other top-tier support until 6849-54, over 100 points lower. If knifing, do not rush in — let price react, flush, and recover.",
     "Levels from here are March 2027 contract (roll Mon Dec 14). Check your platform basis/back-adjust before comparing to December-contract charts."
    ],
    "zones": [
@@ -2224,116 +2226,116 @@
     {
      "from": 7279,
      "to": 7380,
-     "label": "CONTESTED \u2014 shelf recovery zone",
+     "label": "CONTESTED — shelf recovery zone",
      "tone": "warn"
     },
     {
      "from": 6964,
      "to": 7274,
-     "label": "BEAR CONTROL \u2014 bounce / reclaim zone",
+     "label": "BEAR CONTROL — bounce / reclaim zone",
      "tone": "bear"
     },
     {
      "from": 6835,
      "to": 6964,
-     "label": "DEEP \u2014 thin support, violent risk",
+     "label": "DEEP — thin support, violent risk",
      "tone": "bear"
     }
    ],
    "markers": [
     {
      "price": 7380,
-     "label": "7380 \u00b7 major gateway higher",
+     "label": "7380 · major gateway higher",
      "tone": "green"
     },
     {
      "price": 7276.5,
-     "label": "7274\u201379 \u00b7 BEARS CONTROL BELOW",
+     "label": "7274–79 · BEARS CONTROL BELOW",
      "tone": "red"
     },
     {
      "price": 7200,
-     "label": "7200 \u00b7 first reclaim gate",
+     "label": "7200 · first reclaim gate",
      "tone": "amber"
     },
     {
      "price": 7135,
-     "label": "7135 \u00b7 morning shelf FB",
+     "label": "7135 · morning shelf FB",
      "tone": "green"
     },
     {
      "price": 7106,
-     "label": "7106 \u00b7 first support",
+     "label": "7106 · first support",
      "tone": "green"
     },
     {
      "price": 7079,
-     "label": "7079 \u00b7 bull defense",
+     "label": "7079 · bull defense",
      "tone": "amber"
     },
     {
      "price": 7066,
-     "label": "7066 \u00b7 bear case below",
+     "label": "7066 · bear case below",
      "tone": "red"
     },
     {
      "price": 6964,
-     "label": "6964 \u00b7 November lows FB",
+     "label": "6964 · November lows FB",
      "tone": "amber"
     },
     {
      "price": 6851.5,
-     "label": "6849\u201354 \u00b7 deep quality",
+     "label": "6849–54 · deep quality",
      "tone": "amber"
     }
    ],
    "setups": [
     {
-     "trigger": "7095 flush \u2192 7106 recover",
-     "type": "Failed Breakdown / Reclaim \u00b7 Long",
+     "trigger": "7095 flush → 7106 recover",
+     "type": "Failed Breakdown / Reclaim · Long",
      "quality": "A",
      "protocol": "Do not buy 7106 blind (well tested); flush to 7095 then recover",
-     "targets": "7116 \u2192 7130 \u2192 7135",
+     "targets": "7116 → 7130 → 7135",
      "notes": "First actionable"
     },
     {
-     "trigger": "7068 FB \u2192 recover 7068 + 7079",
-     "type": "Failed Breakdown \u00b7 Long",
+     "trigger": "7068 FB → recover 7068 + 7079",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Safer entry: flush today's low, recover both levels",
-     "targets": "7089 \u2192 7095 \u2192 7106",
+     "targets": "7089 → 7095 → 7106",
      "notes": "Defense setup"
     },
     {
      "trigger": "7135 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "B",
      "protocol": "Morning shelf of lows; add-on-strength spot",
-     "targets": "7147 \u2192 7166 \u2192 7194/7200",
+     "targets": "7147 → 7166 → 7194/7200",
      "notes": "Strength add"
     },
     {
      "trigger": "7200 reclaim",
-     "type": "Level Reclaim \u00b7 Long",
+     "type": "Level Reclaim · Long",
      "quality": "B",
-     "protocol": "Trappy \u2014 need momentum / non-acceptance confirmation",
-     "targets": "7219 \u2192 7232 \u2192 7244",
+     "protocol": "Trappy — need momentum / non-acceptance confirmation",
+     "targets": "7219 → 7232 → 7244",
      "notes": "Opens shelf backtest"
     },
     {
      "trigger": "7024 bid / 7010 flush tag",
-     "type": "Support bid \u00b7 Long",
+     "type": "Support bid · Long",
      "quality": "B",
      "protocol": "Only if not knifing; skip at full speed, wait flush-recover",
-     "targets": "7040 \u2192 7046 \u2192 7056",
+     "targets": "7040 → 7046 → 7056",
      "notes": "Higher risk, bears control"
     },
     {
      "trigger": "6964 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "November lows; highly actionable on recovery",
-     "targets": "6989 \u2192 7010 \u2192 7024",
+     "targets": "6989 → 7010 → 7024",
      "notes": "Deep trigger"
     }
    ],
@@ -2345,7 +2347,7 @@
     "7200",
     "7232",
     "7244",
-    "7274\u201379",
+    "7274–79",
     "7380"
    ],
    "bearPath": [
@@ -2353,10 +2355,10 @@
     "7058",
     "7046",
     "7024",
-    "6989\u201384",
+    "6989–84",
     "6964",
     "6922",
-    "6849\u201354"
+    "6849–54"
    ],
    "timeline": [
     {
@@ -2370,7 +2372,7 @@
      "detail": "November 25 low zone swept, recovered, ripped back toward 7200."
     },
     {
-     "t": "Sun\u2013Mon PT",
+     "t": "Sun–Mon PT",
      "label": "7200 backtest, dip",
      "detail": "Backtested 7200, dipped; Monday repair led by tech, dollar at highs."
     },
@@ -2794,15 +2796,15 @@
     "Profit-protection: lock ~75% at first level up, more at second, leave ~10% runner; never let green go red.",
     "No prediction: plan zones, wait for Failed Breakdown/reclaim triggers, manage level to level.",
     "Education only, not financial advice.",
-    "kgngoldie intelligence morning update (Tue Dec 15, 2026 ~6:15 AM PT): levels carried unchanged from the Dec 15 plan \u2014 delayed futures rebound returned price to the 7,095-7,106 actionable zone, so no overnight basis to move March levels; Monday's cash close below 7,079/7,068 converts defense into reclaim gates (stated reason, no silent level drop). Gamma (delayed Nasdaq chains, Mon Dec 14 ~3:17 PM PT): SPY spot 697.44, net GEX about -$10.4bn per 1% (short gamma), flip 723.26 (7,233 SPX-proxy, SPYx10), call wall and put wall both 700 (7,000 proxy), max pain 723; QQQ net GEX about -$5.0bn per 1%, flip 651.91, call wall 650, put wall 630, max pain 660; nearest SPY expiry Dec 15 max pain 714. Delayed/proxy, basis excluded, not real-time ES. Education only, not financial advice."
+    "kgngoldie intelligence morning update (Tue Dec 15, 2026 ~6:15 AM PT): levels carried unchanged from the Dec 15 plan — delayed futures rebound returned price to the 7,095-7,106 actionable zone, so no overnight basis to move March levels; Monday's cash close below 7,079/7,068 converts defense into reclaim gates (stated reason, no silent level drop). Gamma (delayed Nasdaq chains, Mon Dec 14 ~3:17 PM PT): SPY spot 697.44, net GEX about -$10.4bn per 1% (short gamma), flip 723.26 (7,233 SPX-proxy, SPYx10), call wall and put wall both 700 (7,000 proxy), max pain 723; QQQ net GEX about -$5.0bn per 1%, flip 651.91, call wall 650, put wall 630, max pain 660; nearest SPY expiry Dec 15 max pain 714. Delayed/proxy, basis excluded, not real-time ES. Education only, not financial advice."
    ],
    "macro": {
-    "asOf": "Tue Dec 15, 2026 \u00b7 ~6:15 AM PT (delayed indications, not real-time ES)",
+    "asOf": "Tue Dec 15, 2026 · ~6:15 AM PT (delayed indications, not real-time ES)",
     "items": [
      {
       "tag": "TAPE / PPI",
       "title": "Futures +~0.5-0.8% delayed after PPI; Mon SPX -1.15% at 6,984.58, VIX 24.61",
-      "detail": "November PPI headline -0.1% m/m, +5.7% y/y (energy -6.8%, gasoline -15.6%), but core +0.4% m/m vs +0.2% expected and services +0.5% \u2014 a split print. Futures did not flinch in delayed snapshots, but core heat keeps January hike odds high; the bounce still has to reclaim 7,106/7,135, then 7,200.",
+      "detail": "November PPI headline -0.1% m/m, +5.7% y/y (energy -6.8%, gasoline -15.6%), but core +0.4% m/m vs +0.2% expected and services +0.5% — a split print. Futures did not flinch in delayed snapshots, but core heat keeps January hike odds high; the bounce still has to reclaim 7,106/7,135, then 7,200.",
       "source": "TipRanks / Reuters",
       "url": "https://www.tipranks.com/news/u-s-stock-futures-track-oracles-strong-earnings-and-november-ppi-report"
      },
@@ -2816,28 +2818,28 @@
      {
       "tag": "ASIA / EUROPE",
       "title": "Asia sold chips: Kospi ~-2.4% to -3.5%, Nikkei ~-0.8%, Hang Seng ~-1%; Europe lower early",
-      "detail": "Nvidia China-compliant chip shipment suspension headlines hit Korean/Taiwan chip names despite Oracle; Chinese data missed. No overnight risk-on confirmation outside U.S. futures \u2014 a U.S.-only bounce into a hot core PPI is fragile until levels reclaim.",
+      "detail": "Nvidia China-compliant chip shipment suspension headlines hit Korean/Taiwan chip names despite Oracle; Chinese data missed. No overnight risk-on confirmation outside U.S. futures — a U.S.-only bounce into a hot core PPI is fragile until levels reclaim.",
       "source": "Saxo Market Quick Take",
       "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---risk-sentiment-brightens-on-oracle-earnings---15-december-2026-15122026"
      },
      {
       "tag": "FED / DOLLAR",
       "title": "Fed 4.00-4.25%, Jan hike odds ~80-85%; DXY ~106 (21-mo high), 10Y ~4.87%",
-      "detail": "St. Louis Fed's Musalem backed further hikes after last week's move; core PPI +0.4% does not help doves. Dollar at cycle highs plus yields near 4.9% is the headwind that capped Monday's repair \u2014 watch both on any push to 7,200.",
+      "detail": "St. Louis Fed's Musalem backed further hikes after last week's move; core PPI +0.4% does not help doves. Dollar at cycle highs plus yields near 4.9% is the headwind that capped Monday's repair — watch both on any push to 7,200.",
       "source": "Saxo / FXStreet",
       "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335"
      },
      {
       "tag": "GAMMA",
       "title": "SPY short gamma -$10.4bn/1%, flip 7,233 proxy; walls 7,000; QQQ -$5.0bn/1%",
-      "detail": "Delayed Nasdaq chains Mon Dec 14: SPY spot 697.44, flip 723.26, call/put walls both 700, max pain 723 (Dec 15 expiry max pain 714); QQQ flip 651.91, call wall 650, put wall 630. Short gamma amplifies both ways below the flip \u2014 failed-breakdown/reclaim triggers over blind bids. SPX-proxy = SPYx10.",
+      "detail": "Delayed Nasdaq chains Mon Dec 14: SPY spot 697.44, flip 723.26, call/put walls both 700, max pain 723 (Dec 15 expiry max pain 714); QQQ flip 651.91, call wall 650, put wall 630. Short gamma amplifies both ways below the flip — failed-breakdown/reclaim triggers over blind bids. SPX-proxy = SPYx10.",
       "source": "kgngoldie GEX desk (delayed Nasdaq chains)",
       "url": "https://nagken.github.io/tview/letters/gex.html"
      },
      {
       "tag": "WEEK AHEAD",
-      "title": "Retail Wed 5:30 AM PT \u00b7 BoE/ECB Thu \u00b7 Micron/Nike Thu \u00b7 BoJ + quad witching Fri",
-      "detail": "Trump-Xi G20 dinner Tue evening in Miami (no joint statement expected; trade truce expires Jan 10). BoE Thu 4:00 AM PT, ECB Thu 5:15 AM PT, BoJ Fri \u2014 all expected to hike 25bp \u2014 then expiry/rebalance Friday. Event stack argues level-to-level, smaller size.",
+      "title": "Retail Wed 5:30 AM PT · BoE/ECB Thu · Micron/Nike Thu · BoJ + quad witching Fri",
+      "detail": "Trump-Xi G20 dinner Tue evening in Miami (no joint statement expected; trade truce expires Jan 10). BoE Thu 4:00 AM PT, ECB Thu 5:15 AM PT, BoJ Fri — all expected to hike 25bp — then expiry/rebalance Friday. Event stack argues level-to-level, smaller size.",
       "source": "Week-ahead calendar",
       "url": "https://cranesfinancialnews.com/2026/12/stock-market-week-ahead-december-14-18-2026/"
      }
@@ -2847,60 +2849,60 @@
   {
    "id": "2026-12-14",
    "planDate": "2026-12-14",
-   "planLabel": "Mon \u00b7 Dec 14, 2026 Plan",
-   "letterDate": "Dec 11, 2026 \u00b7 11:21 AM PT",
+   "planLabel": "Mon · Dec 14, 2026 Plan",
+   "letterDate": "Dec 11, 2026 · 11:21 AM PT",
    "title": "Is Today's Bounce A Dead Cat Bounce For SPX?",
    "source": "S&P 500 (SPX/ES) Daily Battle Plan",
    "bias": "BEARS IN CONTROL",
    "biasTone": "bear",
-   "lean": "Lean: ES can take a crack at 7108 / 7136, which must recover to see 7210\u201315+. Bulls want to defend 7015 ideally \u2014 no lower than a Failed Breakdown of the 6994 overnight low.",
+   "lean": "Lean: ES can take a crack at 7108 / 7136, which must recover to see 7210–15+. Bulls want to defend 7015 ideally — no lower than a Failed Breakdown of the 6994 overnight low.",
    "reference": 7085,
    "referenceLabel": "First support down as of writing (test, then recover 7096)",
    "kpis": [
     {
      "k": "Bull / Bear line",
-     "v": "7210\u201315",
+     "v": "7210–15",
      "s": "Bears fully control below; 7316 above",
      "tone": "red"
     },
     {
      "k": "First actionable",
-     "v": "7085 \u2192 7096",
+     "v": "7085 → 7096",
      "s": "Test 7085, recover 7096 to get long",
      "tone": "green"
     },
     {
      "k": "Reclaim triggers",
-     "v": "7108 \u00b7 7136",
-     "s": "Must recover to backtest 7210\u201315",
+     "v": "7108 · 7136",
+     "s": "Must recover to backtest 7210–15",
      "tone": "green"
     },
     {
      "k": "Bull defense",
-     "v": "7015 \u00b7 6994",
+     "v": "7015 · 6994",
      "s": "Hold 7015; 6994 FB is the line in sand",
      "tone": "amber"
     },
     {
      "k": "Deep quality",
-     "v": "6785\u201390",
+     "v": "6785–90",
      "s": "No very high quality support until here",
      "tone": "amber"
     },
     {
      "k": "Contract roll",
-     "v": "Dec 14 \u00b7 3 PM PT",
-     "s": "ESZ2026 \u2192 ESH2027 (ES1!)",
+     "v": "Dec 14 · 3 PM PT",
+     "s": "ESZ2026 → ESH2027 (ES1!)",
      "tone": "blue"
     }
    ],
    "summary": [
     "Morning update (Mon Dec 14, ~6:10 AM PT, delayed indications): U.S. futures faded from about +0.6% early to about +0.2% (S&P) / +0.1% (Nasdaq) after a tech-led Asia rebound (Nikkei +1.9%, Kospi +1.3%) and a flat Europe open. That is repair, not a reclaim: bears still control below 7,210-15, bulls must recover 7,108 then 7,136, and Oracle after today's close is the first AI-financing test of a week stacked with PPI, retail sales, three central banks and Friday expiry. Do not chase shorts into 7,085 support; wait for flush-and-recover.",
     "Friday's bounce came off a textbook sequence: elevator down overnight to 6994, a Failed Breakdown of the Nov 25 low at 7002, then a rip back through 7108 late morning.",
-    "That does not flip control. The 7210\u201315 shelf that supported all week failed Thursday, so bears fully control below it, with 7316 still overhead as the broader bull/bear line.",
-    "Bulls need 7108 and then 7136 to recover to earn a backtest of 7210\u201315; that shelf then has to clear to open 7274 and 7316.",
-    "On defense, bulls want 7015 to hold. If selling deepens, the Failed Breakdowns that matter are 6994 (overnight low) and 6982 (Nov 25 low) \u2014 below that, structure thins fast toward the November lows near 6900.",
-    "There is no very high quality support until 6785\u201390, over 100 points down. Do not knife-catch supports while bears control; wait for flush-and-recover triggers."
+    "That does not flip control. The 7210–15 shelf that supported all week failed Thursday, so bears fully control below it, with 7316 still overhead as the broader bull/bear line.",
+    "Bulls need 7108 and then 7136 to recover to earn a backtest of 7210–15; that shelf then has to clear to open 7274 and 7316.",
+    "On defense, bulls want 7015 to hold. If selling deepens, the Failed Breakdowns that matter are 6994 (overnight low) and 6982 (Nov 25 low) — below that, structure thins fast toward the November lows near 6900.",
+    "There is no very high quality support until 6785–90, over 100 points down. Do not knife-catch supports while bears control; wait for flush-and-recover triggers."
    ],
    "zones": [
     {
@@ -2912,176 +2914,176 @@
     {
      "from": 7215,
      "to": 7316,
-     "label": "CONTESTED \u2014 shelf recovery zone",
+     "label": "CONTESTED — shelf recovery zone",
      "tone": "warn"
     },
     {
      "from": 6982,
      "to": 7210,
-     "label": "BEAR CONTROL \u2014 bounce / reclaim zone",
+     "label": "BEAR CONTROL — bounce / reclaim zone",
      "tone": "hole"
     },
     {
      "from": 6740,
      "to": 6982,
-     "label": "DEEP VALUE \u2014 Nov lows to 6785\u201390",
+     "label": "DEEP VALUE — Nov lows to 6785–90",
      "tone": "deep"
     }
    ],
    "markers": [
     {
      "price": 7316,
-     "label": "7316 \u00b7 broader bull/bear line",
+     "label": "7316 · broader bull/bear line",
      "tone": "red"
     },
     {
      "price": 7212.5,
-     "label": "7210\u201315 \u00b7 BEARS CONTROL BELOW",
+     "label": "7210–15 · BEARS CONTROL BELOW",
      "tone": "red"
     },
     {
      "price": 7136,
-     "label": "7136 \u00b7 Wed low \u2014 reclaim trigger",
+     "label": "7136 · Wed low — reclaim trigger",
      "tone": "green"
     },
     {
      "price": 7108,
-     "label": "7108 \u00b7 reclaim trigger",
+     "label": "7108 · reclaim trigger",
      "tone": "green"
     },
     {
      "price": 7085,
-     "label": "7085 \u00b7 first support \u2014 recover 7096",
+     "label": "7085 · first support — recover 7096",
      "tone": "green"
     },
     {
      "price": 7042,
-     "label": "7042 \u00b7 flush 7031, recover both",
+     "label": "7042 · flush 7031, recover both",
      "tone": "green"
     },
     {
      "price": 7015,
-     "label": "7015 \u00b7 bull defense / FB re-test",
+     "label": "7015 · bull defense / FB re-test",
      "tone": "amber"
     },
     {
      "price": 6994,
-     "label": "6994 \u00b7 overnight low \u2014 FB actionable",
+     "label": "6994 · overnight low — FB actionable",
      "tone": "green"
     },
     {
      "price": 6982,
-     "label": "6982 \u00b7 Nov 25 low \u2014 FB",
+     "label": "6982 · Nov 25 low — FB",
      "tone": "green"
     },
     {
      "price": 6900,
-     "label": "~6900 \u00b7 Nov lows \u2014 highly actionable FB",
+     "label": "~6900 · Nov lows — highly actionable FB",
      "tone": "green"
     },
     {
      "price": 6787.5,
-     "label": "6785\u201390 \u00b7 extremely high quality support",
+     "label": "6785–90 · extremely high quality support",
      "tone": "blue"
     }
    ],
    "setups": [
     {
-     "trigger": "7085 test \u2192 7096 recover",
-     "type": "Failed Breakdown / Reclaim \u00b7 Long",
+     "trigger": "7085 test → 7096 recover",
+     "type": "Failed Breakdown / Reclaim · Long",
      "quality": "A",
      "protocol": "Do not buy 7085 blind; let it test, then recover 7096 to get long",
-     "targets": "7108 \u2192 7117 \u2192 7128",
+     "targets": "7108 → 7117 → 7128",
      "note": "First support down as of writing Friday."
     },
     {
      "trigger": "7108 reclaim",
-     "type": "Level Reclaim \u00b7 Long",
+     "type": "Level Reclaim · Long",
      "quality": "A",
      "protocol": "Recover + hold; non-acceptance = +5 (7113) held a few minutes",
-     "targets": "7117 \u2192 7128 \u2192 7136",
+     "targets": "7117 → 7128 → 7136",
      "note": "Thu 8:40 AM PT ~25-pt low; paid again Friday late morning."
     },
     {
      "trigger": "7136 reclaim",
-     "type": "Level Reclaim \u00b7 Long",
+     "type": "Level Reclaim · Long",
      "quality": "A",
      "protocol": "Recover Wednesday's low of day; +5 protocol = 7141",
-     "targets": "7150 \u2192 7168 \u2192 7210\u201315",
+     "targets": "7150 → 7168 → 7210–15",
      "note": "Opens the backtest of the lost shelf."
     },
     {
      "trigger": "7042 / 7031 flush-and-recover",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Flush the 7031 7 AM PT low, recover both 7031 and 7042",
-     "targets": "7052 \u2192 7066 \u2192 7085",
+     "targets": "7052 → 7066 → 7085",
      "note": "Safer than bidding 7042 direct."
     },
     {
      "trigger": "7015 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Flush the overnight low, recover; bidding 7015 direct is a higher-risk re-test",
-     "targets": "7025 \u2192 7042 \u2192 7066",
+     "targets": "7025 → 7042 → 7066",
      "note": "25-pt low Thu 7:15 PM PT, swept 12:15 AM PT Friday."
     },
     {
      "trigger": "6994 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A+",
      "protocol": "Flush overnight low, recover; +5 = 6999 held",
-     "targets": "7002 \u2192 7015 \u2192 7025",
+     "targets": "7002 → 7015 → 7025",
      "note": "Where it gets interesting. Bulls want no lower than this."
     },
     {
      "trigger": "6982 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A+",
      "protocol": "Flush Nov 25 low, recover; +5 = 6987",
-     "targets": "6992 \u2192 7002 \u2192 7015",
+     "targets": "6992 → 7002 → 7015",
      "note": "Last quality shelf before thin structure below."
     },
     {
      "trigger": "6960 / 6925 / ~6900 bids + FB",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Bids only if not knifing full speed; otherwise flush-and-recover. ~6900 FB highly actionable",
      "targets": "Level-to-level up",
-     "note": "Dangerous zone \u2014 gap with little strong support."
+     "note": "Dangerous zone — gap with little strong support."
     },
     {
-     "trigger": "6785\u201390 support",
-     "type": "Major Support \u00b7 Long",
+     "trigger": "6785–90 support",
+     "type": "Major Support · Long",
      "quality": "A+",
-     "protocol": "Extremely high quality, but still let price react \u2014 do not rush in on a full-speed knife",
-     "targets": "6800 \u2192 6810 \u2192 6825",
+     "protocol": "Extremely high quality, but still let price react — do not rush in on a full-speed knife",
+     "targets": "6800 → 6810 → 6825",
      "note": "No very high quality support until here, 100+ pts down."
     },
     {
      "trigger": "Below 7002 breakdown",
-     "type": "Breakdown \u00b7 Short (advanced)",
+     "type": "Breakdown · Short (advanced)",
      "quality": "C",
-     "protocol": "Final bounce / FB first, short under bounce lows \u22486994",
-     "targets": "6982 \u2192 6960 \u2192 6941",
+     "protocol": "Final bounce / FB first, short under bounce lows ≈6994",
+     "targets": "6982 → 6960 → 6941",
      "note": "Author does not take these: ~80% of breakdowns trap, >60% fail even well-traded."
     },
     {
-     "trigger": "7168 / 7195 / 7210\u201315 / 7316 backtest",
-     "type": "Backtest \u00b7 Short (high risk)",
+     "trigger": "7168 / 7195 / 7210–15 / 7316 backtest",
+     "type": "Backtest · Short (high risk)",
      "quality": "C",
      "protocol": "Only for shorts; lower win rate + lower R/R",
      "targets": "Level-to-level down",
-     "note": "SPX is structurally bullish \u2014 author has not shorted in over a year."
+     "note": "SPX is structurally bullish — author has not shorted in over a year."
     }
    ],
    "bullPath": [
     "7015 defend",
-    "7085 \u2192 7096",
+    "7085 → 7096",
     "7108",
     "7136",
     "7168",
-    "7210\u201315",
+    "7210–15",
     "7274",
     "7316"
    ],
@@ -3093,17 +3095,17 @@
     "6960",
     "6941",
     "~6900",
-    "6785\u201390"
+    "6785–90"
    ],
    "timeline": [
     {
      "t": "Wed PM PT",
      "label": "7168 Failed Breakdowns x2",
-     "detail": "Elevator down 100+ pts, recovered 7168 twice, ripped to 7300+ \u2014 but 7316 never recovered."
+     "detail": "Elevator down 100+ pts, recovered 7168 twice, ripped to 7300+ — but 7316 never recovered."
     },
     {
      "t": "Thu PT",
-     "label": "7210\u201315 shelf lost",
+     "label": "7210–15 shelf lost",
      "detail": "Week-long range cracked; selloff ran to the 7066 low, bears took full control."
     },
     {
@@ -3502,15 +3504,15 @@
     }
    ],
    "notes": [
-    "Author still holds the 10% long runner from Friday's 7108 Failed Breakdown \u2014 profit-protection mode.",
+    "Author still holds the 10% long runner from Friday's 7108 Failed Breakdown — profit-protection mode.",
     "Trade management: lock ~75% at first level up, more at the second, leave ~10% runner. Never let a green trade go back red.",
-    "Golden rule: ~90% of intraday moves do not follow through into trend days \u2014 trade level to level, leave runners for the 10%.",
+    "Golden rule: ~90% of intraday moves do not follow through into trend days — trade level to level, leave runners for the 10%.",
     "Acceptance before entry, or the non-acceptance protocol: recover the low by 5 points and hold a few minutes. The 5 points above a low is the danger zone.",
-    "Housekeeping: ES rolls Mon Dec 14 at 3 PM PT from ESZ2026 to ESH2027; Monday is the last full December-contract day. TradingView ticker stays ES1! \u2014 check back-adjust (b-adj) if your chart does not match.",
+    "Housekeeping: ES rolls Mon Dec 14 at 3 PM PT from ESZ2026 to ESH2027; Monday is the last full December-contract day. TradingView ticker stays ES1! — check back-adjust (b-adj) if your chart does not match.",
     "kgngoldie intelligence morning update (Mon Dec 14, 2026 ~6:10 AM PT): levels carried unchanged from the Dec 14 plan - overnight futures (+~0.2% delayed) repaired but did not reclaim 7,108/7,136 on a like-for-like December-contract basis, and ES rolls to March at 3:00 PM PT today, so check contract basis/back-adjust before comparing March prints to these December levels. Gamma (delayed Nasdaq chains, Fri Dec 11): SPY net GEX about -$7.9bn per 1% (short gamma), flip 7,233 SPX-proxy (SPYx10), call wall 7,200, put wall 7,000, max pain 7,250 proxy; QQQ also short gamma. Education only, not financial advice."
    ],
    "macro": {
-    "asOf": "Mon Dec 14, 2026 \u00b7 ~6:10 AM PT (delayed indications, not real-time ES)",
+    "asOf": "Mon Dec 14, 2026 · ~6:10 AM PT (delayed indications, not real-time ES)",
     "items": [
      {
       "tag": "OVERNIGHT",
@@ -3542,14 +3544,14 @@
      },
      {
       "tag": "WEEK AHEAD",
-      "title": "PPI Tue 5:30 AM PT \u00b7 retail Wed 5:30 AM PT \u00b7 BoE/ECB Thu \u00b7 BoJ + expiry Fri",
+      "title": "PPI Tue 5:30 AM PT · retail Wed 5:30 AM PT · BoE/ECB Thu · BoJ + expiry Fri",
       "detail": "Three central banks are expected to hike 25bp (BoE Thu 4:00 AM PT, ECB Thu 5:15 AM PT, BoJ Fri), with U.S. PPI and retail sales in front of them and triple/quad witching plus index rebalance Friday. Event risk argues for smaller size and level-to-level trading, not prediction.",
       "source": "SoFi week ahead",
       "url": "https://www.sofi.com/article/economy-markets/week-ahead-on-wall-street-triple-witching/"
      },
      {
       "tag": "CROSS-ASSET",
-      "title": "WTI ~$77.7-78.0 (+~1%) \u00b7 gold ~$3,720 (-0.6%) \u00b7 BTC ~$47-48K \u00b7 VIX 23.25 Fri",
+      "title": "WTI ~$77.7-78.0 (+~1%) · gold ~$3,720 (-0.6%) · BTC ~$47-48K · VIX 23.25 Fri",
       "detail": "Oil is bouncing modestly after Friday's war-premium drain, gold slips as hike expectations firm, Bitcoin steadies with ETF inflows but stays far below its highs - no clean risk-on confirmation. VIX above 20 keeps ranges wide; extreme-fear readings are contrarian fuel only after a level reclaims.",
       "source": "WSJ futures wrap",
       "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38"
@@ -3560,13 +3562,13 @@
   {
    "id": "2026-12-11",
    "planDate": "2026-12-11",
-   "planLabel": "Fri \u00b7 Dec 11, 2026 Plan",
-   "letterDate": "Dec 10, 2026 \u00b7 1:57 PM CST",
+   "planLabel": "Fri · Dec 11, 2026 Plan",
+   "letterDate": "Dec 10, 2026 · 1:57 PM CST",
    "title": "Will Bears Be Able To Sustain Today's SPX Sell?",
    "source": "S&P 500 (SPX/ES) Daily Battle Plan",
    "bias": "BEARS IN CONTROL",
    "biasTone": "bear",
-   "lean": "Lean: recover 7108 / 7136 \u2192 targets 7168, then 7210. The 7210\u201315 shelf must recover or bears keep full control.",
+   "lean": "Lean: recover 7108 / 7136 → targets 7168, then 7210. The 7210–15 shelf must recover or bears keep full control.",
    "reference": 7066,
    "referenceLabel": "Thu low of day (first actionable level)",
    "kpis": [
@@ -3578,8 +3580,8 @@
     },
     {
      "k": "Lost shelf",
-     "v": "7210\u201315",
-     "s": "Support all week \u2014 now resistance",
+     "v": "7210–15",
+     "s": "Support all week — now resistance",
      "tone": "amber"
     },
     {
@@ -3590,29 +3592,29 @@
     },
     {
      "k": "Deep actionable",
-     "v": "7002 \u00b7 6982",
+     "v": "7002 · 6982",
      "s": "Nov 25 lows, then 6898",
      "tone": "green"
     },
     {
      "k": "Black hole",
-     "v": "6982\u20137136",
-     "s": "Thin structure \u2014 vertical both ways",
+     "v": "6982–7136",
+     "s": "Thin structure — vertical both ways",
      "tone": "amber"
     },
     {
      "k": "Contract roll",
-     "v": "Dec 14 \u00b7 6 PM ET",
-     "s": "ESZ2026 \u2192 ESH2027 (ES1!)",
+     "v": "Dec 14 · 6 PM ET",
+     "s": "ESZ2026 → ESH2027 (ES1!)",
      "tone": "blue"
     }
    ],
    "summary": [
-    "ES broke the week-long 7210\u201315 \u2192 7272 range to the downside on Thursday after repeated FOMC-day traps above and below it.",
-    "Two shelves now sit overhead: 7210\u201315 and the 7316 bull/bear line. Until both recover, rallies are treated as sellable bounces, not a trend change.",
-    "Expect most supports to fail until a fast, high-momentum Failed Breakdown prints \u2014 do not buy supports blindly in this context.",
-    "The 6982\u20137136 zone is a technical black hole: price ripped through it on Nov 25, so it can retrace vertically with little to lean on.",
-    "Best long triggers are flush-and-recover setups at 7066, 7002, 6982 and the Nov 20 low at 6898 \u2014 or reclaims of 7108 and 7136 on the way back up."
+    "ES broke the week-long 7210–15 → 7272 range to the downside on Thursday after repeated FOMC-day traps above and below it.",
+    "Two shelves now sit overhead: 7210–15 and the 7316 bull/bear line. Until both recover, rallies are treated as sellable bounces, not a trend change.",
+    "Expect most supports to fail until a fast, high-momentum Failed Breakdown prints — do not buy supports blindly in this context.",
+    "The 6982–7136 zone is a technical black hole: price ripped through it on Nov 25, so it can retrace vertically with little to lean on.",
+    "Best long triggers are flush-and-recover setups at 7066, 7002, 6982 and the Nov 20 low at 6898 — or reclaims of 7108 and 7136 on the way back up."
    ],
    "zones": [
     {
@@ -3624,143 +3626,143 @@
     {
      "from": 7215,
      "to": 7316,
-     "label": "CONTESTED \u2014 shelf recovery zone",
+     "label": "CONTESTED — shelf recovery zone",
      "tone": "warn"
     },
     {
      "from": 6982,
      "to": 7136,
-     "label": "BLACK HOLE \u2014 thin structure",
+     "label": "BLACK HOLE — thin structure",
      "tone": "hole"
     },
     {
      "from": 6840,
      "to": 6982,
-     "label": "DEEP VALUE \u2014 Nov lows",
+     "label": "DEEP VALUE — Nov lows",
      "tone": "deep"
     }
    ],
    "markers": [
     {
      "price": 7316,
-     "label": "7316 \u00b7 BULL/BEAR LINE",
+     "label": "7316 · BULL/BEAR LINE",
      "tone": "red"
     },
     {
      "price": 7212,
-     "label": "7210\u201315 \u00b7 LOST SHELF",
+     "label": "7210–15 · LOST SHELF",
      "tone": "amber"
     },
     {
      "price": 7168,
-     "label": "7168 \u00b7 Nov 25 low / backtest short",
+     "label": "7168 · Nov 25 low / backtest short",
      "tone": "blue"
     },
     {
      "price": 7136,
-     "label": "7136 \u00b7 Wed low \u2014 reclaim trigger",
+     "label": "7136 · Wed low — reclaim trigger",
      "tone": "green"
     },
     {
      "price": 7108,
-     "label": "7108 \u00b7 reclaim trigger",
+     "label": "7108 · reclaim trigger",
      "tone": "green"
     },
     {
      "price": 7066,
-     "label": "7066 \u00b7 Thu low \u2014 1st actionable FB",
+     "label": "7066 · Thu low — 1st actionable FB",
      "tone": "green"
     },
     {
      "price": 7002,
-     "label": "7002 \u00b7 Nov 25 8:30 AM low \u2014 FB",
+     "label": "7002 · Nov 25 8:30 AM low — FB",
      "tone": "green"
     },
     {
      "price": 6982,
-     "label": "6982 \u00b7 Nov 25 low \u2014 FB (bonus 6975 tag)",
+     "label": "6982 · Nov 25 low — FB (bonus 6975 tag)",
      "tone": "green"
     },
     {
      "price": 6898,
-     "label": "6898 \u00b7 Nov 20 low \u2014 highly actionable FB",
+     "label": "6898 · Nov 20 low — highly actionable FB",
      "tone": "green"
     }
    ],
    "setups": [
     {
      "trigger": "7108 reclaim",
-     "type": "Level Reclaim \u00b7 Long",
+     "type": "Level Reclaim · Long",
      "quality": "A",
      "protocol": "Recover + hold; non-acceptance = +5 (7113) held a few minutes",
-     "targets": "7117 \u2192 7128 \u2192 7136",
+     "targets": "7117 → 7128 → 7136",
      "note": "Thu 11:40 AM ~25-pt low. First step of the bull path."
     },
     {
      "trigger": "7136 reclaim",
-     "type": "Level Reclaim \u00b7 Long",
+     "type": "Level Reclaim · Long",
      "quality": "A",
      "protocol": "Recover Wednesday's low of day; +5 protocol = 7141",
-     "targets": "7150 \u2192 7168 \u2192 7210",
-     "note": "Opens the backtest of the lost 7210\u201315 shelf."
+     "targets": "7150 → 7168 → 7210",
+     "note": "Opens the backtest of the lost 7210–15 shelf."
     },
     {
      "trigger": "7066 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A",
      "protocol": "Flush below 7066, recover it; +5 = 7071 held",
-     "targets": "7085 \u2192 7096 \u2192 7108",
+     "targets": "7085 → 7096 → 7108",
      "note": "First support of interest. Slow grind in = lower quality."
     },
     {
      "trigger": "7002 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A+",
      "protocol": "Flush the Nov 25 8:30 AM low, recover; +5 = 7007",
-     "targets": "7009 \u2192 7025 \u2192 7040",
+     "targets": "7009 → 7025 → 7040",
      "note": "Where it gets interesting below 7025."
     },
     {
      "trigger": "6982 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A+",
      "protocol": "Flush Nov 25 low (bonus tag 6975), recover; +5 = 6987",
-     "targets": "6992 \u2192 7002 \u2192 7025",
+     "targets": "6992 → 7002 → 7025",
      "note": "Last quality shelf before the gap to 6941."
     },
     {
      "trigger": "6898 Failed Breakdown",
-     "type": "Failed Breakdown \u00b7 Long",
+     "type": "Failed Breakdown · Long",
      "quality": "A+",
      "protocol": "Flush Nov 20 major low, recover; +5 = 6903",
-     "targets": "6911 \u2192 6925 \u2192 6941",
+     "targets": "6911 → 6925 → 6941",
      "note": "Clean drop into it from 6941. Below: thin air."
     },
     {
      "trigger": "Below 7066 breakdown",
-     "type": "Breakdown \u00b7 Short (advanced)",
+     "type": "Breakdown · Short (advanced)",
      "quality": "C",
-     "protocol": "Final bounce / FB first, short under bounce lows \u22487057",
-     "targets": "7052 \u2192 7040 \u2192 7025",
+     "protocol": "Final bounce / FB first, short under bounce lows ≈7057",
+     "targets": "7052 → 7040 → 7025",
      "note": "Author does not take these: ~80% of breakdowns trap, >60% fail even well-traded."
     },
     {
-     "trigger": "7168 / 7210\u201315 / 7316 backtest",
-     "type": "Backtest \u00b7 Short (high risk)",
+     "trigger": "7168 / 7210–15 / 7316 backtest",
+     "type": "Backtest · Short (high risk)",
      "quality": "C",
      "protocol": "Only for shorts; lower win rate + lower R/R",
      "targets": "Level-to-level down",
-     "note": "SPX is structurally bullish \u2014 author has not shorted in over a year."
+     "note": "SPX is structurally bullish — author has not shorted in over a year."
     }
    ],
    "bullPath": [
     "7108",
     "7136",
     "7168",
-    "7210\u201315",
+    "7210–15",
     "7272",
     "7316",
-    "7342 \u00b7 7370",
+    "7342 · 7370",
     "7416"
    ],
    "bearPath": [
@@ -3777,27 +3779,27 @@
     {
      "t": "Wed 3:20 PM",
      "label": "7168 Failed Breakdown #1",
-     "detail": "Elevator down 100+ pts to 7163, recovered 7168, long 7173 \u2192 ripped to 7280+ by 4 PM."
+     "detail": "Elevator down 100+ pts to 7163, recovered 7168, long 7173 → ripped to 7280+ by 4 PM."
     },
     {
      "t": "Wed 4:40 PM",
      "label": "7168 Failed Breakdown #2 (double dip)",
-     "detail": "Flush to 7137 in ~1 min, recovered 7168 again \u2192 back to 7300+ by 7 PM."
+     "detail": "Flush to 7137 in ~1 min, recovered 7168 again → back to 7300+ by 7 PM."
     },
     {
      "t": "Wed 8:50 PM",
      "label": "7168 Level Reclaim #3",
-     "detail": "Elevator down to 7163, recovered 7168, long 7173 \u2192 7223+."
+     "detail": "Elevator down to 7163, recovered 7168, long 7173 → 7223+."
     },
     {
      "t": "Thu 9:15 AM",
      "label": "Elevator down into 7180",
-     "detail": "Recovered 7210\u201315 by 9:30, long ~7220 \u2192 7234 / 7242 paid level-to-level."
+     "detail": "Recovered 7210–15 by 9:30, long ~7220 → 7234 / 7242 paid level-to-level."
     },
     {
      "t": "Thu late AM",
      "label": "Range breaks down",
-     "detail": "Elevator down again through 7136 / 7128 to the 7066 low. 7210\u201315 shelf lost."
+     "detail": "Elevator down again through 7136 / 7128 to the 7066 low. 7210–15 shelf lost."
     }
    ],
    "supports": [
@@ -4136,46 +4138,46 @@
    ],
    "notes": [
     "Trade management: lock ~75% at first level up, more at the second, leave ~10% runner. Never let a green trade go back red.",
-    "Golden rule: ~90% of intraday moves do not follow through into trend days \u2014 trade level to level, leave runners for the 10%.",
+    "Golden rule: ~90% of intraday moves do not follow through into trend days — trade level to level, leave runners for the 10%.",
     "Acceptance before entry, or the non-acceptance protocol: recover the low by 5 points and hold a few minutes. The 5 points above a low is the danger zone.",
     "Profit-protection mode after a win: sit on the runner; a second trade only if the runner stops out and a pre-planned setup triggers, risking only banked profits.",
-    "Housekeeping: ES rolls Dec 14 at 6 PM ET from ESZ2026 to ESH2027. TradingView ticker stays ES1! \u2014 check back-adjust (b-adj) if your chart does not match."
+    "Housekeeping: ES rolls Dec 14 at 6 PM ET from ESZ2026 to ESH2027. TradingView ticker stays ES1! — check back-adjust (b-adj) if your chart does not match."
    ],
    "macro": {
     "asOf": "Thu Dec 10, 2026 close",
     "items": [
      {
       "tag": "FED",
-      "title": "Fed hikes 25bp to 4.00\u20134.25%, dots jump hawkish",
-      "detail": "Unanimous Dec 9 hike; median end-2027 dot raised to 4.6% from 4.1% \u2014 two more hikes implied next year. Chair Warsh called it removing a second dose of accommodation. Next FOMC Jan 26\u201327.",
+      "title": "Fed hikes 25bp to 4.00–4.25%, dots jump hawkish",
+      "detail": "Unanimous Dec 9 hike; median end-2027 dot raised to 4.6% from 4.1% — two more hikes implied next year. Chair Warsh called it removing a second dose of accommodation. Next FOMC Jan 26–27.",
       "source": "AGNC / Fed report",
       "url": "https://agnc.com/the-fed-report-december-2026/"
      },
      {
       "tag": "TRUMP / CHINA",
       "title": "Trump: US will extend China trade truce",
-      "detail": "Truce was set to expire Jan 10; extension keeps tariff + critical-minerals deal alive ahead of a Trump\u2013Xi meeting at the G20 in Florida. Tariff cap stays 20% on top of first-term 25%.",
+      "detail": "Truce was set to expire Jan 10; extension keeps tariff + critical-minerals deal alive ahead of a Trump–Xi meeting at the G20 in Florida. Tariff cap stays 20% on top of first-term 25%.",
       "source": "Reuters via MWC",
       "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/10/trump-says-us-will-extend-trade-truce-with-china/1562000/?refer-section=business"
      },
      {
       "tag": "THU SELLOFF",
-      "title": "Thu: SPX \u22122.9%, Dow \u22123.1%, Nasdaq \u22123.0%, VIX 26.2",
-      "detail": "Inflation + AI-infrastructure funding worries drove the worst Dow day since November. 10Y yield eased to ~4.91\u20134.93% on safe-haven demand, dollar toward 106, gold fell $100+ off its post-Fed high, Bitcoin slipped below $47K.",
+      "title": "Thu: SPX −2.9%, Dow −3.1%, Nasdaq −3.0%, VIX 26.2",
+      "detail": "Inflation + AI-infrastructure funding worries drove the worst Dow day since November. 10Y yield eased to ~4.91–4.93% on safe-haven demand, dollar toward 106, gold fell $100+ off its post-Fed high, Bitcoin slipped below $47K.",
       "source": "CNBC TV18 via TradingView",
       "url": "https://www.tradingview.com/news/cnbctv:aef6be117094b:0/"
      },
      {
       "tag": "CROSS-ASSET",
-      "title": "10Y ~4.93% \u00b7 BTC ~$47.3K \u00b7 Gold ~$3.70K \u00b7 WTI ~$81",
-      "detail": "Rates stay restrictive, crypto and gold are de-risking with equities, oil is soft \u2014 a risk-off tape into Friday. Watch yields and DXY first: rising yields + rising dollar is the combo that squeezes ES hardest.",
+      "title": "10Y ~4.93% · BTC ~$47.3K · Gold ~$3.70K · WTI ~$81",
+      "detail": "Rates stay restrictive, crypto and gold are de-risking with equities, oil is soft — a risk-off tape into Friday. Watch yields and DXY first: rising yields + rising dollar is the combo that squeezes ES hardest.",
       "source": "Markets snapshot",
       "url": "https://www.coinscribed.com/markets"
      },
      {
       "tag": "WATCH NEXT",
-      "title": "G20 Trump\u2013Xi meeting \u00b7 ES contract roll Dec 14",
-      "detail": "Trade-truce details from the Florida G20, plus ES rolls ESZ2026 \u2192 ESH2027 Monday Dec 14 at 6 PM ET. Levels on this page are December-contract ES until the roll.",
+      "title": "G20 Trump–Xi meeting · ES contract roll Dec 14",
+      "detail": "Trade-truce details from the Florida G20, plus ES rolls ESZ2026 → ESH2027 Monday Dec 14 at 6 PM ET. Levels on this page are December-contract ES until the roll.",
       "source": "Reuters / letter housekeeping",
       "url": "https://srnnews.com/trump-says-us-will-extend-trade-truce-with-china-2/"
      }
